@@ -1,0 +1,552 @@
+{
+  "kpi": {
+    "total_sales": 243960.06292,
+    "total_profit": 28009.23292,
+    "profit_margin": 0.11481073002176122,
+    "orders": 979,
+    "customers": 654,
+    "units": 3388,
+    "countries": 90,
+    "products": 960,
+    "aov": 249.19311840653728,
+    "median_order_value": 85.23,
+    "avg_discount": 0.1435,
+    "shipping_cost": 26919.788,
+    "shipping_pct_sales": 0.11034506089969162,
+    "loss_lines_pct": 0.255,
+    "loss_amount": -20722.565,
+    "avg_ship_days": 3.906,
+    "repeat_customer_rate": 0.35015290519877673
+  },
+  "yearly": [
+    {
+      "year": 2011,
+      "sales": 58763.3057,
+      "profit": 4823.781,
+      "margin": 0.0821,
+      "sales_yoy": NaN,
+      "orders": 175
+    },
+    {
+      "year": 2012,
+      "sales": 41834.3039,
+      "profit": 5973.8736,
+      "margin": 0.1428,
+      "sales_yoy": -0.2881,
+      "orders": 218
+    },
+    {
+      "year": 2013,
+      "sales": 70490.2381,
+      "profit": 11375.7283,
+      "margin": 0.1614,
+      "sales_yoy": 0.685,
+      "orders": 265
+    },
+    {
+      "year": 2014,
+      "sales": 72872.2152,
+      "profit": 5835.85,
+      "margin": 0.0801,
+      "sales_yoy": 0.0338,
+      "orders": 321
+    }
+  ],
+  "cagr_sales": 0.07436516306374141,
+  "best_month": {
+    "month": "2014-11-01",
+    "sales": 13878.4116
+  },
+  "worst_month": {
+    "month": "2012-02-01",
+    "sales": 983.2094
+  },
+  "anomaly_months": [
+    "2014-11-01"
+  ],
+  "peak_months": [
+    11,
+    9,
+    12
+  ],
+  "q4_share": 0.31775174957804525,
+  "category": [
+    {
+      "category": "Furniture",
+      "sales": 86018.562,
+      "profit": 10773.654,
+      "margin": 0.1252
+    },
+    {
+      "category": "Office Supplies",
+      "sales": 76812.0916,
+      "profit": 5296.8665,
+      "margin": 0.069
+    },
+    {
+      "category": "Technology",
+      "sales": 81129.4093,
+      "profit": 11938.7124,
+      "margin": 0.1472
+    }
+  ],
+  "top_subcat_profit": [
+    {
+      "sub_category": "Phones",
+      "profit": 7616.0
+    },
+    {
+      "sub_category": "Chairs",
+      "profit": 4848.0
+    },
+    {
+      "sub_category": "Bookcases",
+      "profit": 4447.0
+    }
+  ],
+  "loss_subcats": [
+    {
+      "sub_category": "Binders",
+      "profit": -2088.968,
+      "margin": -0.15
+    },
+    {
+      "sub_category": "Tables",
+      "profit": -2.882,
+      "margin": -0.0
+    }
+  ],
+  "abc": [
+    {
+      "abc_class": "A",
+      "products": 265,
+      "sales": 195248.7841,
+      "profit": 26677.9883,
+      "sales_share": 0.8003,
+      "margin": 0.1366
+    },
+    {
+      "abc_class": "B",
+      "products": 283,
+      "sales": 36575.8949,
+      "profit": 783.0895,
+      "sales_share": 0.1499,
+      "margin": 0.0214
+    },
+    {
+      "abc_class": "C",
+      "products": 412,
+      "sales": 12135.3839,
+      "profit": 548.1551,
+      "sales_share": 0.0497,
+      "margin": 0.0452
+    }
+  ],
+  "top20pct_products_sales_share": 0.7209404178489462,
+  "market": [
+    {
+      "market": "APAC",
+      "sales": 60995.5761,
+      "profit": 6579.6261,
+      "margin": 0.1079
+    },
+    {
+      "market": "Africa",
+      "sales": 16464.003,
+      "profit": 2176.923,
+      "margin": 0.1322
+    },
+    {
+      "market": "Canada",
+      "sales": 6454.86,
+      "profit": 2292.54,
+      "margin": 0.3552
+    },
+    {
+      "market": "EMEA",
+      "sales": 17307.36,
+      "profit": 1819.5,
+      "margin": 0.1051
+    },
+    {
+      "market": "EU",
+      "sales": 59021.7975,
+      "profit": 8636.2575,
+      "margin": 0.1463
+    },
+    {
+      "market": "LATAM",
+      "sales": 43002.3017,
+      "profit": 5933.2017,
+      "margin": 0.138
+    },
+    {
+      "market": "US",
+      "sales": 40714.1646,
+      "profit": 571.1846,
+      "margin": 0.014
+    }
+  ],
+  "top_countries_sales": [
+    {
+      "country": "United States",
+      "sales": 40714.0,
+      "profit": 571.0
+    },
+    {
+      "country": "France",
+      "sales": 22657.0,
+      "profit": 4920.0
+    },
+    {
+      "country": "India",
+      "sales": 14063.0,
+      "profit": 3201.0
+    },
+    {
+      "country": "Germany",
+      "sales": 12692.0,
+      "profit": 2475.0
+    },
+    {
+      "country": "China",
+      "sales": 12586.0,
+      "profit": 2777.0
+    }
+  ],
+  "loss_countries": [
+    {
+      "country": "Nigeria",
+      "profit": -2389.0
+    },
+    {
+      "country": "Pakistan",
+      "profit": -1810.0
+    },
+    {
+      "country": "Turkey",
+      "profit": -1513.0
+    },
+    {
+      "country": "Honduras",
+      "profit": -727.0
+    },
+    {
+      "country": "Argentina",
+      "profit": -488.0
+    }
+  ],
+  "n_loss_countries": 22,
+  "segment": [
+    {
+      "segment": "Consumer",
+      "sales": 128296.896,
+      "profit": 11856.2897,
+      "margin": 0.0924,
+      "customers": 343,
+      "aov": 242.0696
+    },
+    {
+      "segment": "Corporate",
+      "sales": 59768.5284,
+      "profit": 8645.2539,
+      "margin": 0.1446,
+      "customers": 183,
+      "aov": 228.9982
+    },
+    {
+      "segment": "Home Office",
+      "sales": 55894.6385,
+      "profit": 7507.6893,
+      "margin": 0.1343,
+      "customers": 128,
+      "aov": 295.7388
+    }
+  ],
+  "rfm": [
+    {
+      "rfm_segment": "Champions",
+      "customers": 73,
+      "sales": 78063.08,
+      "sales_share": 0.32
+    },
+    {
+      "rfm_segment": "Loyal Customers",
+      "customers": 68,
+      "sales": 38322.76,
+      "sales_share": 0.1571
+    },
+    {
+      "rfm_segment": "At Risk",
+      "customers": 74,
+      "sales": 36894.45,
+      "sales_share": 0.1512
+    },
+    {
+      "rfm_segment": "Potential Loyalists",
+      "customers": 62,
+      "sales": 25667.95,
+      "sales_share": 0.1052
+    },
+    {
+      "rfm_segment": "Needs Attention",
+      "customers": 38,
+      "sales": 23734.42,
+      "sales_share": 0.0973
+    },
+    {
+      "rfm_segment": "Can't Lose Them",
+      "customers": 17,
+      "sales": 19740.54,
+      "sales_share": 0.0809
+    },
+    {
+      "rfm_segment": "Hibernating / Lost",
+      "customers": 171,
+      "sales": 11817.84,
+      "sales_share": 0.0484
+    },
+    {
+      "rfm_segment": "New / Recent Customers",
+      "customers": 95,
+      "sales": 5632.97,
+      "sales_share": 0.0231
+    },
+    {
+      "rfm_segment": "About to Sleep",
+      "customers": 56,
+      "sales": 4086.1,
+      "sales_share": 0.0167
+    }
+  ],
+  "top20pct_customers_sales_share": 0.6986205654686743,
+  "top10_customers": [
+    {
+      "customer_name": "Odella Nelson",
+      "segment": "Corporate",
+      "total_sales": 4918.0,
+      "total_profit": 1911.0
+    },
+    {
+      "customer_name": "Barry Franz",
+      "segment": "Home Office",
+      "total_sales": 4614.0,
+      "total_profit": 664.0
+    },
+    {
+      "customer_name": "Greg Tran",
+      "segment": "Consumer",
+      "total_sales": 4534.0,
+      "total_profit": 62.0
+    },
+    {
+      "customer_name": "Sean O'Donnell",
+      "segment": "Consumer",
+      "total_sales": 4100.0,
+      "total_profit": 1200.0
+    },
+    {
+      "customer_name": "Joy Bell-",
+      "segment": "Consumer",
+      "total_sales": 3949.0,
+      "total_profit": 1185.0
+    },
+    {
+      "customer_name": "Stuart Van",
+      "segment": "Corporate",
+      "total_sales": 3864.0,
+      "total_profit": 1159.0
+    },
+    {
+      "customer_name": "Alex Grayson",
+      "segment": "Consumer",
+      "total_sales": 3740.0,
+      "total_profit": 1124.0
+    },
+    {
+      "customer_name": "Corey Roper",
+      "segment": "Home Office",
+      "total_sales": 3499.0,
+      "total_profit": 595.0
+    },
+    {
+      "customer_name": "Gary Hwang",
+      "segment": "Consumer",
+      "total_sales": 3335.0,
+      "total_profit": 1085.0
+    },
+    {
+      "customer_name": "Todd Sumrall",
+      "segment": "Corporate",
+      "total_sales": 3098.0,
+      "total_profit": 739.0
+    }
+  ],
+  "repeat_rate_by_cohort_year_after": {
+    "2011": 0.1497005988023952,
+    "2012": 0.22285714285714286,
+    "2013": 0.2037037037037037
+  },
+  "discount_bands": [
+    {
+      "discount_band": "No discount",
+      "lines": 564,
+      "sales": 145756.86,
+      "profit": 36971.7657,
+      "margin": 0.2537,
+      "loss_rate": 0.0
+    },
+    {
+      "discount_band": "1-20%",
+      "lines": 208,
+      "sales": 62581.7296,
+      "profit": 10073.6541,
+      "margin": 0.161,
+      "loss_rate": 0.2308
+    },
+    {
+      "discount_band": "21-40%",
+      "lines": 92,
+      "sales": 16546.7086,
+      "profit": -2904.2494,
+      "margin": -0.1755,
+      "loss_rate": 0.7935
+    },
+    {
+      "discount_band": "41-60%",
+      "lines": 91,
+      "sales": 12558.5511,
+      "profit": -7464.5659,
+      "margin": -0.5944,
+      "loss_rate": 0.978
+    },
+    {
+      "discount_band": ">60%",
+      "lines": 45,
+      "sales": 6516.2136,
+      "profit": -8667.3716,
+      "margin": -1.3301,
+      "loss_rate": 1.0
+    }
+  ],
+  "spearman_discount_margin": {
+    "rho": -0.6767940597245344,
+    "p": 6.559466684865518e-135
+  },
+  "loss": {
+    "lines": 255,
+    "pct_lines": 0.255,
+    "amount": -20722.565,
+    "share_with_discount_over_30pct": 0.7607843137254902,
+    "profit_lost_vs_total_profit": 0.739847644495935
+  },
+  "discount_by_year": [
+    {
+      "year": 2011,
+      "avg_discount": 0.1284,
+      "share_lines_over_30": 0.1534,
+      "loss_rate": 0.2159
+    },
+    {
+      "year": 2012,
+      "avg_discount": 0.138,
+      "share_lines_over_30": 0.1947,
+      "loss_rate": 0.2168
+    },
+    {
+      "year": 2013,
+      "avg_discount": 0.1497,
+      "share_lines_over_30": 0.2243,
+      "loss_rate": 0.2757
+    },
+    {
+      "year": 2014,
+      "avg_discount": 0.1503,
+      "share_lines_over_30": 0.2362,
+      "loss_rate": 0.2853
+    }
+  ],
+  "whatif_cap30": {
+    "sales_share_over30": 0.12550560298076513,
+    "lines_over_30pct": 209,
+    "loss_on_those_lines": 18728.861,
+    "profit_on_over30": -18242.9804
+  },
+  "ship_mode": [
+    {
+      "ship_mode": "Same Day",
+      "orders": 54,
+      "avg_days": 0.0,
+      "ship_pct_sales": 0.1714,
+      "margin": 0.0593
+    },
+    {
+      "ship_mode": "First Class",
+      "orders": 157,
+      "avg_days": 2.1852,
+      "ship_pct_sales": 0.1682,
+      "margin": 0.092
+    },
+    {
+      "ship_mode": "Second Class",
+      "orders": 192,
+      "avg_days": 3.1624,
+      "ship_pct_sales": 0.1333,
+      "margin": 0.1953
+    },
+    {
+      "ship_mode": "Standard Class",
+      "orders": 577,
+      "avg_days": 5.0068,
+      "ship_pct_sales": 0.0848,
+      "margin": 0.0996
+    }
+  ],
+  "priority": [
+    {
+      "order_priority": "Critical",
+      "orders": 81,
+      "avg_days": 1.9518,
+      "ship_pct_sales": 0.229
+    },
+    {
+      "order_priority": "High",
+      "orders": 284,
+      "avg_days": 3.0244,
+      "ship_pct_sales": 0.133
+    },
+    {
+      "order_priority": "Medium",
+      "orders": 583,
+      "avg_days": 4.4599,
+      "ship_pct_sales": 0.0803
+    },
+    {
+      "order_priority": "Low",
+      "orders": 31,
+      "avg_days": 6.5312,
+      "ship_pct_sales": 0.131
+    }
+  ],
+  "shipping_vs_sales_corr": 0.9188801681732156,
+  "kruskal_margin_by_segment": {
+    "H": 4.071257711324368,
+    "p": 0.1305983291766653
+  },
+  "kruskal_margin_by_shipmode": {
+    "H": 1.30135178349493,
+    "p": 0.7288121069232807
+  },
+  "mannwhitney_profit_discount_vs_none": {
+    "median_no_discount": 17.397,
+    "median_discount": -3.393,
+    "p": 3.855845903276969e-60
+  },
+  "forecast_backtest_2014": {
+    "mape_trend_seasonal": 0.24509711559646585,
+    "mape_seasonal_naive": 0.23583587709371012,
+    "mape_flat_mean": 0.3238479636467768
+  },
+  "forecast_2015_total": 85451.01082195417,
+  "actual_2014_total": 72872.21522
+}

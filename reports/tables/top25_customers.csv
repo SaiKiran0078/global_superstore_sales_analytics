@@ -1,0 +1,26 @@
+customer_id,customer_name,segment,total_orders,total_sales,total_profit,rfm_segment
+ON-18715,Odella Nelson,Corporate,3,4917.72,1911.27,Champions
+BF-11005,Barry Franz,Home Office,3,4614.48,664.4,Champions
+GT-14710,Greg Tran,Consumer,6,4534.36,61.54,Champions
+SO-20335,Sean O'Donnell,Consumer,3,4100.44,1199.98,Loyal Customers
+JB-16000,Joy Bell-,Consumer,2,3949.38,1184.67,Can't Lose Them
+SV-10815,Stuart Van,Corporate,1,3863.88,1159.02,Potential Loyalists
+AG-10330,Alex Grayson,Consumer,4,3739.57,1123.9,Champions
+CR-2625,Corey Roper,Home Office,1,3498.72,594.72,Potential Loyalists
+GH-14425,Gary Hwang,Consumer,3,3334.54,1085.06,Loyal Customers
+TS-21370,Todd Sumrall,Corporate,3,3098.17,739.34,Champions
+JH-15910,Jonathan Howell,Consumer,1,2888.76,173.25,Needs Attention
+AJ-960,Astrea Jones,Consumer,1,2544.6,1246.8,At Risk
+BS-11665,Brian Stugart,Consumer,2,2493.67,671.44,Can't Lose Them
+NZ-18565,Nick Zandusky,Home Office,1,2432.16,513.36,Needs Attention
+LS-17245,Lynn Smith,Consumer,3,2383.36,793.55,Champions
+DW-3480,Dianna Wilson,Home Office,2,2281.41,1115.82,Loyal Customers
+AP-10720,Anne Pryor,Home Office,4,2263.47,436.11,Champions
+JC-16105,Julie Creighton,Corporate,2,2224.41,127.47,Champions
+TS-21340,Toby Swindell,Consumer,2,2184.8,388.1,Champions
+LF-17185,Luke Foster,Consumer,1,2177.58,-3701.89,At Risk
+JW-16075,Julia West,Consumer,2,2133.04,490.96,Champions
+MG-17890,Michael Granlund,Home Office,1,2117.22,-1736.28,Needs Attention
+PB-18805,Patrick Bzostek,Home Office,2,2104.51,610.8,Champions
+RK-19300,Ralph Kennedy,Consumer,2,1987.44,-78.81,Champions
+MD-7860,Michael Dominguez,Corporate,1,1904.4,761.76,Needs Attention

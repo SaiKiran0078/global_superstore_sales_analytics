@@ -1,0 +1,7 @@
+expression DataFolder = "C:\Users\sajja\Downloads\global-superstore-sales-analytics-powerbi-fixed\global-superstore-sales-analytics\data\processed\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 5a882750-a941-5625-8110-58f9ca253ffb
+
+	annotation PBI_ResultType = Text
+
+	annotation PBI_NavigationStepName = Navigation
+

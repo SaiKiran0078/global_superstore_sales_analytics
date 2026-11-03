@@ -1,0 +1,190 @@
+table dim_customer
+	lineageTag: a76c8c48-8a0d-58e3-89a3-b572586475c3
+
+	column 'Customer ID'
+		dataType: string
+		isKey
+		lineageTag: 4cf5b313-e64a-58c7-8420-0cb49eb73118
+		summarizeBy: none
+		sourceColumn: customer_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Name'
+		dataType: string
+		lineageTag: b1c58b79-aa30-5b51-91c4-b1ee05f0e63f
+		summarizeBy: none
+		sourceColumn: customer_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column Segment
+		dataType: string
+		lineageTag: 98e28f8b-197a-52a5-97f2-b6780f7e7f37
+		summarizeBy: none
+		sourceColumn: segment
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'First Order Date'
+		dataType: dateTime
+		formatString: dd-mmm-yyyy
+		lineageTag: fea614a9-8cc3-5643-8896-505be5b758d5
+		summarizeBy: none
+		sourceColumn: first_order_date
+
+		variation Variation
+			isDefault
+			relationship: dbcce895-e55d-4758-b9ce-04ab5fceb0dd
+			defaultHierarchy: LocalDateTable_c54ea0da-7fd5-492e-bf5e-4318f4579cc1.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Last Order Date'
+		dataType: dateTime
+		formatString: dd-mmm-yyyy
+		lineageTag: b86a8a92-35bc-59ff-af1e-050197133f12
+		summarizeBy: none
+		sourceColumn: last_order_date
+
+		variation Variation
+			isDefault
+			relationship: 2bd554d9-526d-45b5-9294-de26935c783a
+			defaultHierarchy: LocalDateTable_aa4da0d9-0434-422f-8053-8eeb208a987a.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Total Orders'
+		dataType: int64
+		formatString: #,0
+		lineageTag: 0e3d2a3b-f20b-5cb5-bf87-7c83bb8e8df8
+		summarizeBy: sum
+		sourceColumn: total_orders
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Total Quantity'
+		dataType: int64
+		isHidden
+		formatString: #,0
+		lineageTag: aca5c900-5309-517d-a48c-0e1f54637e1f
+		summarizeBy: sum
+		sourceColumn: total_quantity
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Lifetime Sales'
+		dataType: double
+		formatString: \$#,0
+		lineageTag: ad666d64-49a7-59b0-9bbf-066af27a4bbc
+		summarizeBy: sum
+		sourceColumn: total_sales
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Lifetime Profit'
+		dataType: double
+		formatString: \$#,0
+		lineageTag: 728d3310-8537-57c3-aec6-3f64746d142b
+		summarizeBy: sum
+		sourceColumn: total_profit
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Recency (Days)'
+		dataType: int64
+		formatString: #,0
+		lineageTag: b7840a6e-34b6-590c-b473-84475ff8e1c4
+		summarizeBy: sum
+		sourceColumn: recency_days
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer AOV'
+		dataType: double
+		formatString: \$#,0
+		lineageTag: 5a70b89d-853f-5736-8d1b-fabfc2dbf042
+		summarizeBy: sum
+		sourceColumn: avg_order_value
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'R Score'
+		dataType: int64
+		formatString: 0
+		lineageTag: a2cdb8fb-a79d-516b-8067-177ba5024917
+		summarizeBy: sum
+		sourceColumn: r_score
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'F Score'
+		dataType: int64
+		formatString: 0
+		lineageTag: a28655fa-31fe-5ae9-95bd-2e2b4f58d668
+		summarizeBy: sum
+		sourceColumn: f_score
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'M Score'
+		dataType: int64
+		formatString: 0
+		lineageTag: 866b77b2-8f58-557e-a202-34e30aeed619
+		summarizeBy: sum
+		sourceColumn: m_score
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'RFM Score'
+		dataType: string
+		lineageTag: 637d622b-a251-5a64-8a91-26077cddd569
+		summarizeBy: none
+		sourceColumn: rfm_score
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'RFM Segment'
+		dataType: string
+		lineageTag: fc8e01b3-f739-5256-91cf-023833fda8e5
+		summarizeBy: none
+		sourceColumn: rfm_segment
+		sortByColumn: 'RFM Segment Order'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'RFM Segment Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 99ee2d86-a35d-5023-8e1e-292260b2f244
+		summarizeBy: sum
+		sourceColumn: rfm_segment_order
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Type'
+		dataType: string
+		lineageTag: 055bad31-fa63-5c87-a116-a70a758a98d4
+		summarizeBy: none
+		sourceColumn: customer_type
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_customer = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "dim_customer.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+					Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+					Selected = Table.SelectColumns(Headers, {"customer_id", "customer_name", "segment", "first_order_date", "last_order_date", "total_orders", "total_quantity", "total_sales", "total_profit", "recency_days", "avg_order_value", "r_score", "f_score", "m_score", "rfm_score", "rfm_segment", "rfm_segment_order", "customer_type"}),
+					Typed = Table.TransformColumnTypes(Selected, {{"customer_id", type text}, {"customer_name", type text}, {"segment", type text}, {"first_order_date", type date}, {"last_order_date", type date}, {"total_orders", Int64.Type}, {"total_quantity", Int64.Type}, {"total_sales", type number}, {"total_profit", type number}, {"recency_days", Int64.Type}, {"avg_order_value", type number}, {"r_score", Int64.Type}, {"f_score", Int64.Type}, {"m_score", Int64.Type}, {"rfm_score", type text}, {"rfm_segment", type text}, {"rfm_segment_order", Int64.Type}, {"customer_type", type text}}, "en-US")
+				in
+					Typed
+
+	annotation PBI_ResultType = Table
+

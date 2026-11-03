@@ -1,0 +1,186 @@
+table dim_date
+	lineageTag: 0098b01c-497f-59da-a31f-ede2677f83d6
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: dd-mmm-yyyy
+		lineageTag: a044bd99-69aa-564c-94f2-df645e66709a
+		summarizeBy: none
+		sourceColumn: date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: 939db9c1-4f3a-5740-a5ca-4a9f9a28ba51
+		summarizeBy: none
+		sourceColumn: year
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Quarter Num'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: c8485841-b5c1-5709-bb59-8c461eb97fb2
+		summarizeBy: none
+		sourceColumn: quarter_num
+
+		annotation SummarizationSetBy = Automatic
+
+	column Quarter
+		dataType: string
+		lineageTag: 2afe07cf-11f7-54d3-8853-d514a9399eae
+		summarizeBy: none
+		sourceColumn: quarter_name
+		sortByColumn: 'Quarter Num'
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year-Quarter
+		dataType: string
+		lineageTag: 22c2d00b-4051-5305-aa87-62aa160dd800
+		summarizeBy: none
+		sourceColumn: year_quarter
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month Num'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 966060c8-439c-5150-8a3b-14bd5e13941d
+		summarizeBy: none
+		sourceColumn: month_num
+
+		annotation SummarizationSetBy = Automatic
+
+	column Month
+		dataType: string
+		lineageTag: 9adcc00e-d8ef-5934-b934-b9401e61852a
+		summarizeBy: none
+		sourceColumn: month_name
+		sortByColumn: 'Month Num'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month Short'
+		dataType: string
+		lineageTag: 4aed23b8-41d9-5220-9870-e87b59f72c23
+		summarizeBy: none
+		sourceColumn: month_short
+		sortByColumn: 'Month Num'
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year-Month
+		dataType: string
+		lineageTag: 69bdee51-56ee-538b-94b8-7716072af34e
+		summarizeBy: none
+		sourceColumn: year_month
+		sortByColumn: 'Year-Month Sort'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Year-Month Sort'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 67be2e2a-f1ee-5418-bc40-1b541bcc5eec
+		summarizeBy: none
+		sourceColumn: year_month_sort
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Week of Year'
+		dataType: int64
+		formatString: 0
+		lineageTag: a945b103-db01-5050-bfcd-8213c287d22b
+		summarizeBy: none
+		sourceColumn: week_of_year
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Day of Month'
+		dataType: int64
+		formatString: 0
+		lineageTag: 45443d79-3aa2-5ffc-b69a-095d69e3228b
+		summarizeBy: none
+		sourceColumn: day_of_month
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Weekday Num'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: f2635a63-0641-5ed9-ad96-e1b9bc25be8b
+		summarizeBy: none
+		sourceColumn: weekday_num
+
+		annotation SummarizationSetBy = Automatic
+
+	column Weekday
+		dataType: string
+		lineageTag: 0b1661ad-7663-5275-b545-82c923230054
+		summarizeBy: none
+		sourceColumn: weekday_name
+		sortByColumn: 'Weekday Num'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Weekday Short'
+		dataType: string
+		lineageTag: 3cab30a1-655e-5574-80ba-7c8062302d4b
+		summarizeBy: none
+		sourceColumn: weekday_short
+		sortByColumn: 'Weekday Num'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Is Weekend'
+		dataType: int64
+		formatString: 0
+		lineageTag: bc701968-1117-55c9-b70e-54ce2ef1ed36
+		summarizeBy: none
+		sourceColumn: is_weekend
+
+		annotation SummarizationSetBy = Automatic
+
+	hierarchy 'Calendar Hierarchy'
+		lineageTag: 34de4bfc-5ef3-5b6d-9559-37b50d67c41d
+
+		level Year
+			lineageTag: 325929ca-e44f-5a1f-b7d3-fb77a72d49e2
+			column: Year
+
+		level Quarter
+			lineageTag: a8435d06-9678-55c5-bef9-6c3dc9bf5013
+			column: Quarter
+
+		level Month
+			lineageTag: c2d07658-6933-5255-bf92-d489edec2450
+			column: Month
+
+		level Date
+			lineageTag: 0480d460-1a54-5eff-9249-a42d5693598f
+			column: Date
+
+	partition dim_date = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "dim_date.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+					Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+					Selected = Table.SelectColumns(Headers, {"date", "year", "quarter_num", "quarter_name", "year_quarter", "month_num", "month_name", "month_short", "year_month", "year_month_sort", "week_of_year", "day_of_month", "weekday_num", "weekday_name", "weekday_short", "is_weekend"}),
+					Typed = Table.TransformColumnTypes(Selected, {{"date", type date}, {"year", Int64.Type}, {"quarter_num", Int64.Type}, {"quarter_name", type text}, {"year_quarter", type text}, {"month_num", Int64.Type}, {"month_name", type text}, {"month_short", type text}, {"year_month", type text}, {"year_month_sort", Int64.Type}, {"week_of_year", Int64.Type}, {"day_of_month", Int64.Type}, {"weekday_num", Int64.Type}, {"weekday_name", type text}, {"weekday_short", type text}, {"is_weekend", Int64.Type}}, "en-US")
+				in
+					Typed
+
+	annotation PBI_ResultType = Table
+

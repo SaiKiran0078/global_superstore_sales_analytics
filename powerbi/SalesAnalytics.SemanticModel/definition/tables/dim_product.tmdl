@@ -1,0 +1,112 @@
+table dim_product
+	lineageTag: f1c4d6d2-0ab4-54f1-a136-954dd759484a
+
+	column 'Product Key'
+		dataType: int64
+		isHidden
+		isKey
+		formatString: 0
+		lineageTag: 81995b4e-ce6b-54ed-8590-3a6a73784e48
+		summarizeBy: none
+		sourceColumn: product_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product ID'
+		dataType: string
+		lineageTag: 93070ac8-ac56-5e89-b4cd-dcbec507e552
+		summarizeBy: none
+		sourceColumn: product_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product Name'
+		dataType: string
+		lineageTag: a5a0ef48-d499-5d92-9e4c-65099241123e
+		summarizeBy: none
+		sourceColumn: product_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column Category
+		dataType: string
+		lineageTag: 0891ff75-318d-5bec-8724-62030af5790c
+		summarizeBy: none
+		sourceColumn: category
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sub-Category
+		dataType: string
+		lineageTag: 0d06796d-5365-508f-9572-1d512f69c726
+		summarizeBy: none
+		sourceColumn: sub_category
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product Total Sales'
+		dataType: double
+		isHidden
+		formatString: \$#,0
+		lineageTag: a4f133b1-1a87-5768-b389-46a3ca83b57f
+		summarizeBy: none
+		sourceColumn: total_sales
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product Total Profit'
+		dataType: double
+		isHidden
+		formatString: \$#,0
+		lineageTag: 03b09043-255a-5c2a-b8fd-e07991d4edf7
+		summarizeBy: none
+		sourceColumn: total_profit
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Cumulative Sales Share'
+		dataType: double
+		isHidden
+		formatString: 0.0%
+		lineageTag: 57bebb27-7567-5708-9a15-4028d7184a2a
+		summarizeBy: none
+		sourceColumn: cum_sales_share
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'ABC Class'
+		dataType: string
+		lineageTag: 5a828f73-23c4-50b4-b19f-68631cee5eb0
+		summarizeBy: none
+		sourceColumn: abc_class
+
+		annotation SummarizationSetBy = Automatic
+
+	hierarchy 'Product Hierarchy'
+		lineageTag: a88eabfa-b219-5784-8f44-501633954b1b
+
+		level Category
+			lineageTag: 6aa911e6-07c9-5ac4-a41a-37394795729c
+			column: Category
+
+		level Sub-Category
+			lineageTag: 48d815fe-860f-50d6-b832-9789ae1123d7
+			column: Sub-Category
+
+		level 'Product Name'
+			lineageTag: 38e9990c-a204-566c-b3e7-bab5f278c3ab
+			column: 'Product Name'
+
+	partition dim_product = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "dim_product.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+					Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+					Selected = Table.SelectColumns(Headers, {"product_key", "product_id", "product_name", "category", "sub_category", "total_sales", "total_profit", "cum_sales_share", "abc_class"}),
+					Typed = Table.TransformColumnTypes(Selected, {{"product_key", Int64.Type}, {"product_id", type text}, {"product_name", type text}, {"category", type text}, {"sub_category", type text}, {"total_sales", type number}, {"total_profit", type number}, {"cum_sales_share", type number}, {"abc_class", type text}}, "en-US")
+				in
+					Typed
+
+	annotation PBI_ResultType = Table
+

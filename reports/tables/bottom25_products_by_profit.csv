@@ -1,0 +1,26 @@
+product_key,product_name,category,orders,customers,quantity,sales,profit,avg_discount,shipping_cost,loss_lines,lines,margin,loss_rate,aov
+399,GBC DocuBind P400 Electric Binding System,Office Supplies,2,2,11,5443.96,-2640.3206,0.5,365.27,1,2,-0.485,0.5,2721.98
+227,"Breville Microwave, Silver",Office Supplies,1,1,14,2117.22,-1736.28,0.5,223.13,1,1,-0.8200753818686769,1.0,2117.22
+321,GBC Ibimaster 500 Manual ProClick Binding System,Office Supplies,1,1,5,1141.47,-760.98,0.7,166.97,1,1,-0.6666666666666666,1.0,1141.47
+862,"Hewlett Wireless Fax, Color",Technology,1,1,6,1144.89,-686.97,0.5,170.11,1,1,-0.6000314440688624,1.0,1144.89
+871,"HP Wireless Fax, Color",Technology,1,1,2,216.99,-499.11,0.7,18.22,1,1,-2.300152080741048,1.0,216.99
+185,"Bevis Training Table, Adjustable Height",Furniture,1,1,5,1095.8025,-421.5975,0.35,147.62,1,1,-0.38473858199812466,1.0,1095.8025
+171,"Lesro Wood Table, Adjustable Height",Furniture,1,1,3,986.202,-408.618,0.3,78.44,1,1,-0.4143349942506708,1.0,986.202
+888,Panasonic KX MC6040 Color Laser Multifunction Printer,Technology,1,1,2,269.97,-386.957,0.7,18.05,1,1,-1.4333333333333331,1.0,269.97
+181,"Lesro Training Table, Rectangular",Furniture,1,1,6,319.644,-319.716,0.7,38.348,1,1,-1.0002252505912828,1.0,319.644
+52,"Hon Executive Leather Armchair, Red",Furniture,1,1,3,1102.536,-275.634,0.2,122.67,1,1,-0.25,1.0,1102.536
+665,"Fellowes File Cart, Single Width",Office Supplies,1,1,4,274.68,-274.68,0.5,35.46,1,1,-1.0,1.0,274.68
+159,"Ikea Library with Doors, Pine",Furniture,1,1,2,218.844,-269.916,0.7,15.96,1,1,-1.2333717168393925,1.0,218.844
+853,"HP Fax Machine, High-Speed",Technology,1,1,6,713.15088,-264.84912,0.402,94.466,1,1,-0.37137880275769974,1.0,713.15088
+827,"Apple Speaker Phone, with Caller ID",Technology,1,1,6,295.92,-259.02,0.6,34.26,1,1,-0.8753041362530413,1.0,295.92
+889,"Epson Card Printer, Wireless",Technology,1,1,3,101.97,-234.57,0.7,8.2,1,1,-2.300382465431009,1.0,101.97
+161,"Novimex Swivel Stool, Adjustable",Furniture,1,1,2,100.17,-207.03,0.7,26.36,1,1,-2.0667864630128783,1.0,100.17
+788,"SanDisk Keyboard, Programmable",Technology,2,2,10,497.88,-199.32,0.25,47.79,1,2,-0.40033743070619426,0.5,248.94
+717,"Tenex Lockers, Blue",Office Supplies,1,1,4,408.3,-196.02,0.5,37.61,1,1,-0.4800881704628949,1.0,408.3
+186,"Bevis Coffee Table, Fully Assembled",Furniture,1,1,3,623.3175,-191.8125,0.35,41.04,1,1,-0.30772840486589903,1.0,623.3175
+904,"Apple Signal Booster, Cordless",Technology,1,1,6,334.8,-189.72,0.4,22.512,1,1,-0.5666666666666667,1.0,334.8
+173,Chromcraft Rectangular Conference Tables,Furniture,1,1,3,355.455,-184.8366,0.5,34.69,1,1,-0.52,1.0,355.455
+900,"Okidata Printer, Red",Technology,1,1,1,79.695,-183.315,0.7,17.6,1,1,-2.3002070393374745,1.0,79.695
+97,"Novimex Swivel Stool, Adjustable",Furniture,1,1,4,267.12,-178.08,0.4,6.569,1,1,-0.6666666666666667,1.0,267.12
+654,"Smead File Cart, Blue",Office Supplies,2,2,3,203.952,-174.678,0.35,19.5,1,2,-0.8564662273476112,0.5,101.976
+99,"Dania Classic Bookcase, Mobile",Furniture,1,1,1,165.312,-173.598,0.6,14.51,1,1,-1.0501234030197444,1.0,165.312

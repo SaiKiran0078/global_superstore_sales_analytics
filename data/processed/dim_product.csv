@@ -1,0 +1,961 @@
+product_key,product_id,product_name,category,sub_category,total_sales,total_profit,cum_sales_share,abc_class
+1,FUR-ADV-10002601,"Advantus Photo Frame, Erganomic",Furniture,Furnishings,309.6,148.5,0.7287,A
+2,FUR-ADV-10004223,"Advantus Clock, Black",Furniture,Furnishings,15.42,-21.09,0.9954,C
+3,FUR-BAR-10000831,"Barricks Training Table, Fully Assembled",Furniture,Tables,319.77,121.5,0.7209,A
+4,FUR-BEV-10000326,"Bevis Wood Table, Rectangular",Furniture,Tables,531.18,90.3,0.5912,A
+5,FUR-BO-10000002,"Bush Classic Bookcase, Mobile",Furniture,Bookcases,2076.0,103.8,0.2444,A
+6,FUR-BO-10000208,"Bush Stackable Bookrack, Mobile",Furniture,Bookcases,185.26,-81.58,0.8345,B
+7,FUR-BO-10000210,"Ikea Library with Doors, Pine",Furniture,Bookcases,729.48,218.82,0.4858,A
+8,FUR-BO-10000746,"Ikea Corner Shelving, Mobile",Furniture,Bookcases,251.16,107.94,0.7719,A
+9,FUR-BO-10001147,"Bush Floating Shelf Set, Metal",Furniture,Bookcases,512.19,133.11,0.6018,A
+10,FUR-BO-10001212,"Safco Classic Bookcase, Mobile",Furniture,Bookcases,1586.41,17.53,0.3081,A
+11,FUR-BO-10001370,"Sauder Classic Bookcase, Mobile",Furniture,Bookcases,263.11,-122.78,0.7646,A
+12,FUR-BO-10001501,"Bush Classic Bookcase, Metal",Furniture,Bookcases,535.78,65.92,0.5846,A
+13,FUR-BO-10001558,"Safco 3-Shelf Cabinet, Pine",Furniture,Bookcases,340.38,37.44,0.7007,A
+14,FUR-BO-10001646,"Safco Library with Doors, Pine",Furniture,Bookcases,782.28,312.9,0.4701,A
+15,FUR-BO-10001679,"Ikea 3-Shelf Cabinet, Traditional",Furniture,Bookcases,264.94,99.7,0.7624,A
+16,FUR-BO-10001749,"Bush Classic Bookcase, Traditional",Furniture,Bookcases,2888.76,173.25,0.1434,A
+17,FUR-BO-10001831,"Sauder Floating Shelf Set, Metal",Furniture,Bookcases,582.12,139.68,0.553,A
+18,FUR-BO-10002008,"Bush Stackable Bookrack, Traditional",Furniture,Bookcases,163.96,27.84,0.8596,B
+19,FUR-BO-10002213,DMI Eclipse Executive Suite Bookcases,Furniture,Bookcases,4007.84,-50.1,0.0759,A
+20,FUR-BO-10002277,"Bush Floating Shelf Set, Mobile",Furniture,Bookcases,521.37,26.01,0.5976,A
+21,FUR-BO-10002325,"Bush Classic Bookcase, Metal",Furniture,Bookcases,659.42,-0.04,0.5226,A
+22,FUR-BO-10002383,"Sauder Floating Shelf Set, Pine",Furniture,Bookcases,548.6,-64.04,0.5713,A
+23,FUR-BO-10002510,"Bush 3-Shelf Cabinet, Mobile",Furniture,Bookcases,563.14,55.42,0.56,A
+24,FUR-BO-10002781,"Sauder Floating Shelf Set, Traditional",Furniture,Bookcases,1167.48,431.82,0.372,A
+25,FUR-BO-10002968,"Bush Library with Doors, Metal",Furniture,Bookcases,727.56,116.4,0.4888,A
+26,FUR-BO-10003007,"Ikea Stackable Bookrack, Metal",Furniture,Bookcases,366.12,84.15,0.6791,A
+27,FUR-BO-10003028,"Sauder 3-Shelf Cabinet, Mobile",Furniture,Bookcases,304.56,104.88,0.7312,A
+28,FUR-BO-10003034,"Sauder Stackable Bookrack, Pine",Furniture,Bookcases,237.07,-102.77,0.789,A
+29,FUR-BO-10003112,"Sauder Floating Shelf Set, Traditional",Furniture,Bookcases,518.88,202.32,0.5997,A
+30,FUR-BO-10003159,"Dania Stackable Bookrack, Pine",Furniture,Bookcases,409.8,73.7,0.6504,A
+31,FUR-BO-10003706,"Sauder Stackable Bookrack, Pine",Furniture,Bookcases,148.17,-5.97,0.8736,B
+32,FUR-BO-10003779,"Ikea Library with Doors, Traditional",Furniture,Bookcases,726.78,319.74,0.4917,A
+33,FUR-BO-10003893,Sauder Camden County Collection Library,Furniture,Bookcases,586.4,34.49,0.5506,A
+34,FUR-BO-10004142,"Safco Classic Bookcase, Traditional",Furniture,Bookcases,876.3,359.28,0.4361,A
+35,FUR-BO-10004162,"Ikea Floating Shelf Set, Pine",Furniture,Bookcases,526.52,188.82,0.5933,A
+36,FUR-BO-10004218,"Bush Heritage Pine Collection 5-Shelf Bookcase, Albany Pine Finish, *Special Order",Furniture,Bookcases,383.47,-67.67,0.6715,A
+37,FUR-BO-10004254,"Ikea Classic Bookcase, Traditional",Furniture,Bookcases,370.58,115.28,0.6746,A
+38,FUR-BO-10004547,"Bush Stackable Bookrack, Traditional",Furniture,Bookcases,245.94,61.44,0.778,A
+39,FUR-BUS-10002040,"Bush Library with Doors, Mobile",Furniture,Bookcases,146.74,-102.74,0.8748,B
+40,FUR-BUS-10004121,"Bush 3-Shelf Cabinet, Mobile",Furniture,Bookcases,145.89,21.87,0.8778,B
+41,FUR-CH-10000015,Hon Multipurpose Stacking Arm Chairs,Furniture,Chairs,866.4,225.26,0.4432,A
+42,FUR-CH-10000187,"Hon Chairmat, Red",Furniture,Chairs,249.88,41.54,0.774,A
+43,FUR-CH-10000258,"Office Star Steel Folding Chair, Red",Furniture,Chairs,641.97,38.43,0.528,A
+44,FUR-CH-10000351,"Novimex Chairmat, Set of Two",Furniture,Chairs,42.77,5.84,0.9742,C
+45,FUR-CH-10000430,"SAFCO Swivel Stool, Red",Furniture,Chairs,503.82,196.47,0.6081,A
+46,FUR-CH-10000454,"Hon Deluxe Fabric Upholstered Stacking Chairs, Rounded Back",Furniture,Chairs,390.37,48.8,0.6651,A
+47,FUR-CH-10000479,"Harbour Creations Executive Leather Armchair, Adjustable",Furniture,Chairs,1272.19,551.2,0.3573,A
+48,FUR-CH-10000785,Global Ergonomic Managers Chair,Furniture,Chairs,977.29,173.74,0.4208,A
+49,FUR-CH-10000788,"Hon Rocking Chair, Adjustable",Furniture,Chairs,106.49,-67.47,0.909,B
+50,FUR-CH-10000836,"SAFCO Swivel Stool, Adjustable",Furniture,Chairs,681.72,20.4,0.5089,A
+51,FUR-CH-10000852,"Novimex Chairmat, Set of Two",Furniture,Chairs,46.87,4.67,0.9682,C
+52,FUR-CH-10000969,"Hon Executive Leather Armchair, Red",Furniture,Chairs,1102.54,-275.63,0.3951,A
+53,FUR-CH-10001150,"SAFCO Steel Folding Chair, Red",Furniture,Chairs,231.42,95.07,0.7938,A
+54,FUR-CH-10001237,"Hon Swivel Stool, Black",Furniture,Chairs,435.29,86.99,0.6384,A
+55,FUR-CH-10001797,"Harbour Creations Bag Chairs, Adjustable",Furniture,Chairs,128.22,48.72,0.893,B
+56,FUR-CH-10001819,"Office Star Chairmat, Set of Two",Furniture,Chairs,163.37,58.01,0.8602,B
+57,FUR-CH-10001972,"Hon Chairmat, Adjustable",Furniture,Chairs,69.62,-19.78,0.9483,B
+58,FUR-CH-10002024,HON 5400 Series Task Chairs for Big and Tall,Furniture,Chairs,1121.57,0.0,0.386,A
+59,FUR-CH-10002084,Hon Mobius Operator's Chair,Furniture,Chairs,664.15,88.55,0.5199,A
+60,FUR-CH-10002117,"Hon Steel Folding Chair, Red",Furniture,Chairs,178.31,26.84,0.8427,B
+61,FUR-CH-10002203,"SAFCO Executive Leather Armchair, Black",Furniture,Chairs,4544.1,1868.13,0.0409,A
+62,FUR-CH-10002250,"Office Star Executive Leather Armchair, Black",Furniture,Chairs,467.43,219.69,0.6201,A
+63,FUR-CH-10002291,"Hon Bag Chairs, Set of Two",Furniture,Chairs,151.68,17.04,0.8699,B
+64,FUR-CH-10002304,"Global Stack Chair without Arms, Black",Furniture,Chairs,127.3,-9.09,0.8935,B
+65,FUR-CH-10002412,"Hon Bag Chairs, Black",Furniture,Chairs,51.26,-33.34,0.9632,C
+66,FUR-CH-10002510,"Office Star Steel Folding Chair, Adjustable",Furniture,Chairs,343.83,89.43,0.6965,A
+67,FUR-CH-10002547,"Office Star Steel Folding Chair, Red",Furniture,Chairs,97.82,-11.02,0.9161,B
+68,FUR-CH-10002602,DMI Arturo Collection Mission-style Design Wood Chair,Furniture,Chairs,317.06,-18.12,0.7236,A
+69,FUR-CH-10002631,"Office Star Bag Chairs, Black",Furniture,Chairs,53.01,4.77,0.9611,C
+70,FUR-CH-10002880,"Global High-Back Leather Tilter, Burgundy",Furniture,Chairs,344.37,-93.47,0.6951,A
+71,FUR-CH-10002944,"Office Star Steel Folding Chair, Black",Furniture,Chairs,446.4,26.7,0.6294,A
+72,FUR-CH-10002966,"Harbour Creations Swivel Stool, Red",Furniture,Chairs,180.12,5.4,0.8412,B
+73,FUR-CH-10003062,"Novimex Chairmat, Red",Furniture,Chairs,101.41,22.51,0.9124,B
+74,FUR-CH-10003248,"SAFCO Bag Chairs, Black",Furniture,Chairs,253.85,19.67,0.7699,A
+75,FUR-CH-10003354,"Novimex Bag Chairs, Black",Furniture,Chairs,158.88,-56.67,0.8648,B
+76,FUR-CH-10003362,"Office Star Swivel Stool, Adjustable",Furniture,Chairs,1058.58,105.84,0.4128,A
+77,FUR-CH-10003379,Global Commerce Series High-Back Swivel/Tilt Chairs,Furniture,Chairs,1424.9,356.22,0.3139,A
+78,FUR-CH-10003581,"Hon Executive Leather Armchair, Adjustable",Furniture,Chairs,409.24,118.21,0.6521,A
+79,FUR-CH-10003623,"SAFCO Steel Folding Chair, Black",Furniture,Chairs,277.6,2.7,0.7492,A
+80,FUR-CH-10003746,"Novimex Executive Leather Armchair, Black",Furniture,Chairs,1236.46,302.18,0.3623,A
+81,FUR-CH-10003794,"SAFCO Bag Chairs, Set of Two",Furniture,Chairs,139.56,34.08,0.8836,B
+82,FUR-CH-10003844,"Office Star Rocking Chair, Black",Furniture,Chairs,369.28,99.68,0.6776,A
+83,FUR-CH-10003846,Hon Valutask Swivel Chairs,Furniture,Chairs,161.57,-8.08,0.8622,B
+84,FUR-CH-10003848,"Office Star Rocking Chair, Adjustable",Furniture,Chairs,172.08,-103.32,0.8499,B
+85,FUR-CH-10004047,"SAFCO Rocking Chair, Adjustable",Furniture,Chairs,769.44,153.72,0.4796,A
+86,FUR-CH-10004095,"SAFCO Executive Leather Armchair, Adjustable",Furniture,Chairs,618.56,235.04,0.5408,A
+87,FUR-CH-10004194,"Harbour Creations Steel Folding Chair, Set of Two",Furniture,Chairs,467.32,219.52,0.622,A
+88,FUR-CH-10004218,"Global Fabric Manager's Chair, Dark Gray",Furniture,Chairs,90.88,15.15,0.9258,B
+89,FUR-CH-10004312,"Hon Bag Chairs, Set of Two",Furniture,Chairs,94.8,22.74,0.9228,B
+90,FUR-CH-10004339,"SAFCO Steel Folding Chair, Red",Furniture,Chairs,154.28,17.12,0.8681,B
+91,FUR-CH-10004478,"Hon Steel Folding Chair, Adjustable",Furniture,Chairs,492.27,39.07,0.6162,A
+92,FUR-CH-10004606,"Hon Rocking Chair, Red",Furniture,Chairs,391.86,31.32,0.6635,A
+93,FUR-CH-10004698,"Padded Folding Chairs, Black, 4/Carton",Furniture,Chairs,64.78,6.48,0.953,C
+94,FUR-CH-10004755,"Novimex Swivel Stool, Red",Furniture,Chairs,197.35,-13.19,0.8266,B
+95,FUR-CH-10004783,"Novimex Chairmat, Red",Furniture,Chairs,60.1,-4.54,0.9558,C
+96,FUR-CH-10004810,"Hon Swivel Stool, Set of Two",Furniture,Chairs,497.7,104.49,0.6142,A
+97,FUR-CH-10004844,"Novimex Swivel Stool, Adjustable",Furniture,Chairs,267.12,-178.08,0.7592,A
+98,FUR-CH-10004997,Hon Every-Day Series Multi-Task Chairs,Furniture,Chairs,657.93,-93.99,0.5253,A
+99,FUR-DAN-10002028,"Dania Classic Bookcase, Mobile",Furniture,Bookcases,165.31,-173.6,0.8582,B
+100,FUR-DEF-10002865,"Deflect-O Light Bulb, Erganomic",Furniture,Furnishings,17.61,8.79,0.9942,C
+101,FUR-FU-10000012,"Tenex Stacking Tray, Black",Furniture,Furnishings,30.35,-9.13,0.9854,C
+102,FUR-FU-10000110,"Deflect-O Door Stop, Black",Furniture,Furnishings,123.06,-82.04,0.8955,B
+103,FUR-FU-10000222,"Seth Thomas 16"" Steel Case Clock",Furniture,Furnishings,103.94,16.89,0.9099,B
+104,FUR-FU-10000350,"Rubbermaid Light Bulb, Duo Pack",Furniture,Furnishings,45.36,2.16,0.9703,C
+105,FUR-FU-10000394,"Rubbermaid Photo Frame, Durable",Furniture,Furnishings,536.58,252.12,0.5824,A
+106,FUR-FU-10000550,Stacking Trays by OIC,Furniture,Furnishings,3.98,0.65,0.9999,C
+107,FUR-FU-10000714,"Tenex Light Bulb, Black",Furniture,Furnishings,69.09,-11.46,0.9489,B
+108,FUR-FU-10000723,"Deflect-o EconoMat Studded, No Bevel Mat for Low Pile Carpeting",Furniture,Furnishings,66.11,-84.29,0.9511,C
+109,FUR-FU-10000783,"Advantus Light Bulb, Durable",Furniture,Furnishings,51.3,13.32,0.963,C
+110,FUR-FU-10001169,"Rubbermaid Clock, Duo Pack",Furniture,Furnishings,100.44,16.02,0.9137,B
+111,FUR-FU-10001196,DAX Cubicle Frames - 8x10,Furniture,Furnishings,63.47,19.04,0.954,C
+112,FUR-FU-10001246,"Advantus Frame, Durable",Furniture,Furnishings,324.45,68.13,0.7157,A
+113,FUR-FU-10001317,"Eldon Photo Frame, Erganomic",Furniture,Furnishings,113.46,22.68,0.9028,B
+114,FUR-FU-10001438,"Rubbermaid Frame, Duo Pack",Furniture,Furnishings,439.8,48.36,0.6366,A
+115,FUR-FU-10001468,Tenex Antistatic Computer Chair Mats,Furniture,Furnishings,547.14,-68.39,0.5736,A
+116,FUR-FU-10001473,"Eldon Executive Woodline II Desk Accessories, Mahogany",Furniture,Furnishings,20.1,1.76,0.9932,C
+117,FUR-FU-10001546,Dana Swing-Arm Lamps,Furniture,Furnishings,17.09,1.07,0.9946,C
+118,FUR-FU-10001588,"Deflect-o SuperTray Unbreakable Stackable Tray, Letter, Black",Furniture,Furnishings,145.9,62.74,0.8766,B
+119,FUR-FU-10001591,Advantus Panel Wall Certificate Holder - 8.5x11,Furniture,Furnishings,24.4,10.25,0.9906,C
+120,FUR-FU-10001619,"Advantus Clock, Erganomic",Furniture,Furnishings,200.04,78.0,0.8242,B
+121,FUR-FU-10001718,"Eldon Door Stop, Duo Pack",Furniture,Furnishings,200.88,62.16,0.8234,B
+122,FUR-FU-10001861,"Floodlight Indoor Halogen Bulbs, 1 Bulb per Pack, 60 Watts",Furniture,Furnishings,58.2,28.52,0.9572,C
+123,FUR-FU-10002116,"Tenex Carpeted, Granite-Look or Clear Contemporary Contour Shape Chair Mats",Furniture,Furnishings,56.57,-74.95,0.9582,C
+124,FUR-FU-10002157,Artistic Insta-Plaque,Furniture,Furnishings,47.04,18.35,0.968,C
+125,FUR-FU-10002253,"Howard Miller 13"" Diameter Pewter Finish Round Wall Clock",Furniture,Furnishings,68.7,16.32,0.9494,B
+126,FUR-FU-10002364,"Eldon Expressions Wood Desk Accessories, Oak",Furniture,Furnishings,14.76,4.28,0.9955,C
+127,FUR-FU-10002803,"Deflect-O Stacking Tray, Erganomic",Furniture,Furnishings,150.63,-3.51,0.8712,B
+128,FUR-FU-10002928,"Rubbermaid Clock, Durable",Furniture,Furnishings,70.78,9.4,0.9477,B
+129,FUR-FU-10002937,"Rubbermaid Light Bulb, Durable",Furniture,Furnishings,126.96,50.64,0.894,B
+130,FUR-FU-10003276,"Rubbermaid Light Bulb, Durable",Furniture,Furnishings,31.74,8.88,0.9845,C
+131,FUR-FU-10003535,Howard Miller Distant Time Traveler Alarm Clock,Furniture,Furnishings,274.2,112.42,0.7525,A
+132,FUR-FU-10003605,"Eldon Light Bulb, Durable",Furniture,Furnishings,40.01,15.53,0.9776,C
+133,FUR-FU-10003608,"Advantus Light Bulb, Black",Furniture,Furnishings,40.14,-8.06,0.9774,C
+134,FUR-FU-10003623,"DataProducts Ampli Magnifier Task Lamp, Black,",Furniture,Furnishings,64.94,6.49,0.9527,C
+135,FUR-FU-10003662,"Tenex Door Stop, Erganomic",Furniture,Furnishings,85.02,13.56,0.9309,B
+136,FUR-FU-10003664,"Tenex Frame, Erganomic",Furniture,Furnishings,325.8,107.46,0.713,A
+137,FUR-FU-10003694,"Rubbermaid Clock, Duo Pack",Furniture,Furnishings,100.44,16.02,0.9132,B
+138,FUR-FU-10003708,"Tenex Traditional Chairmats for Medium Pile Carpet, Standard Lip, 36"" x 48""",Furniture,Furnishings,97.04,1.21,0.9189,B
+139,FUR-FU-10003724,Westinghouse Clip-On Gooseneck Lamps,Furniture,Furnishings,25.11,6.53,0.9899,C
+140,FUR-FU-10003826,"Eldon Door Stop, Duo Pack",Furniture,Furnishings,150.66,54.18,0.8706,B
+141,FUR-FU-10003829,Stackable Trays,Furniture,Furnishings,6.16,1.97,0.9996,C
+142,FUR-FU-10004097,"Advantus Door Stop, Duo Pack",Furniture,Furnishings,157.82,-54.14,0.8668,B
+143,FUR-FU-10004137,"Tenex Light Bulb, Erganomic",Furniture,Furnishings,17.55,0.87,0.9943,C
+144,FUR-FU-10004139,"Tenex Photo Frame, Duo Pack",Furniture,Furnishings,41.52,-1.4,0.9756,C
+145,FUR-FU-10004152,"Eldon Photo Frame, Erganomic",Furniture,Furnishings,119.13,6.72,0.899,B
+146,FUR-FU-10004464,"Deflect-O Clock, Durable",Furniture,Furnishings,142.02,2.79,0.8813,B
+147,FUR-FU-10004516,"Deflect-O Frame, Black",Furniture,Furnishings,550.2,241.95,0.5668,A
+148,FUR-FU-10004549,"Advantus Frame, Erganomic",Furniture,Furnishings,240.33,36.21,0.787,A
+149,FUR-FU-10004622,Eldon Advantage Foldable Chair Mats for Low Pile Carpets,Furniture,Furnishings,162.6,34.15,0.8616,B
+150,FUR-FU-10004778,"Deflect-O Light Bulb, Duo Pack",Furniture,Furnishings,45.72,-4.59,0.9697,C
+151,FUR-FU-10004848,"Howard Miller 13-3/4"" Diameter Brushed Chrome Round Wall Clock",Furniture,Furnishings,155.25,46.58,0.8674,B
+152,FUR-FU-10004954,"Tenex Clock, Duo Pack",Furniture,Furnishings,402.48,152.88,0.6571,A
+153,FUR-HAR-10002223,"Harbour Creations Chairmat, Set of Two",Furniture,Chairs,148.5,19.26,0.8724,B
+154,FUR-HAR-10002873,"Harbour Creations Executive Leather Armchair, Adjustable",Furniture,Chairs,2475.72,190.44,0.164,A
+155,FUR-HAR-10004129,"Harbour Creations Swivel Stool, Set of Two",Furniture,Chairs,182.37,52.86,0.8398,B
+156,FUR-HON-10001343,"Hon Coffee Table, Fully Assembled",Furniture,Tables,634.74,215.76,0.5306,A
+157,FUR-HON-10001504,"Hon Rocking Chair, Black",Furniture,Chairs,307.66,-169.34,0.73,A
+158,FUR-HON-10003593,"Hon Steel Folding Chair, Adjustable",Furniture,Chairs,83.91,15.09,0.9336,B
+159,FUR-IKE-10000649,"Ikea Library with Doors, Pine",Furniture,Bookcases,218.84,-269.92,0.8021,B
+160,FUR-NOV-10002333,"Novimex Steel Folding Chair, Black",Furniture,Chairs,79.8,13.56,0.9397,B
+161,FUR-NOV-10002655,"Novimex Swivel Stool, Adjustable",Furniture,Chairs,100.17,-207.03,0.9141,B
+162,FUR-OFF-10002511,"Office Star Steel Folding Chair, Black",Furniture,Chairs,357.12,0.0,0.6865,A
+163,FUR-OFF-10003104,"Office Star Bag Chairs, Red",Furniture,Chairs,16.63,-27.74,0.9949,C
+164,FUR-RUB-10001094,"Rubbermaid Door Stop, Duo Pack",Furniture,Furnishings,43.86,3.06,0.9719,C
+165,FUR-RUB-10002945,"Rubbermaid Photo Frame, Duo Pack",Furniture,Furnishings,51.81,18.63,0.9626,C
+166,FUR-SAF-10002940,"Safco Corner Shelving, Mobile",Furniture,Bookcases,911.88,401.22,0.4325,A
+167,FUR-SAF-10003160,"SAFCO Rocking Chair, Adjustable",Furniture,Chairs,274.8,98.88,0.7503,A
+168,FUR-SAU-10002255,"Sauder Classic Bookcase, Pine",Furniture,Bookcases,3498.72,594.72,0.1061,A
+169,FUR-SAU-10004137,"Sauder Floating Shelf Set, Traditional",Furniture,Bookcases,389.16,143.94,0.6667,A
+170,FUR-SAU-10004653,"Sauder Classic Bookcase, Traditional",Furniture,Bookcases,1743.96,714.96,0.2671,A
+171,FUR-TA-10001494,"Lesro Wood Table, Adjustable Height",Furniture,Tables,986.2,-408.62,0.4168,A
+172,FUR-TA-10001520,"Lesro Sheffield Collection Coffee Table, End Table, Center Table, Corner Table",Furniture,Tables,214.11,36.4,0.8039,B
+173,FUR-TA-10001539,Chromcraft Rectangular Conference Tables,Furniture,Tables,355.46,-184.84,0.688,A
+174,FUR-TA-10001771,"Bush Cubix Conference Tables, Fully Assembled",Furniture,Tables,138.59,-34.65,0.8848,B
+175,FUR-TA-10001786,"Chromcraft Computer Table, with Bottom Storage",Furniture,Tables,1330.29,292.59,0.3362,A
+176,FUR-TA-10002351,"Hon Training Table, Adjustable Height",Furniture,Tables,669.78,214.32,0.5172,A
+177,FUR-TA-10002467,"Lesro Conference Table, Adjustable Height",Furniture,Tables,1676.55,309.45,0.288,A
+178,FUR-TA-10003307,"Barricks Conference Table, Fully Assembled",Furniture,Tables,1938.24,-96.96,0.2524,A
+179,FUR-TA-10003527,"Chromcraft Wood Table, with Bottom Storage",Furniture,Tables,627.28,-135.14,0.5331,A
+180,FUR-TA-10003748,Bevis 36 x 72 Conference Tables,Furniture,Tables,298.78,7.47,0.7374,A
+181,FUR-TA-10003782,"Lesro Training Table, Rectangular",Furniture,Tables,319.64,-319.72,0.7223,A
+182,FUR-TA-10004086,KI Adjustable-Height Table,Furniture,Tables,206.35,5.16,0.8142,B
+183,FUR-TA-10004154,"Riverside Furniture Oval Coffee Table, Oval End Table, End Table with Drawer",Furniture,Tables,286.85,63.11,0.7445,A
+184,FUR-TA-10004484,"Barricks Wood Table, Adjustable Height",Furniture,Tables,363.38,-98.65,0.6836,A
+185,FUR-TA-10004634,"Bevis Training Table, Adjustable Height",Furniture,Tables,1095.8,-421.6,0.3996,A
+186,FUR-TA-10004748,"Bevis Coffee Table, Fully Assembled",Furniture,Tables,623.32,-191.81,0.5383,A
+187,FUR-TA-10004801,"Hon Conference Table, Rectangular",Furniture,Tables,1838.1,533.04,0.2599,A
+188,FUR-TEN-10002448,"Tenex Stacking Tray, Erganomic",Furniture,Furnishings,89.04,39.96,0.9266,B
+189,FUR-TEN-10003349,"Tenex Photo Frame, Durable",Furniture,Furnishings,48.87,16.59,0.9653,C
+190,OFF-ACC-10000102,"Acco Binding Machine, Clear",Office Supplies,Binders,20.22,-24.78,0.9929,C
+191,OFF-ACC-10001028,"Accos Push Pins, Metal",Office Supplies,Fasteners,14.64,2.46,0.9956,C
+192,OFF-ACC-10002680,"Acco Binding Machine, Recycled",Office Supplies,Binders,205.8,51.36,0.815,B
+193,OFF-ACC-10003422,"Acco Binder, Durable",Office Supplies,Binders,6.66,-5.34,0.9994,C
+194,OFF-ACC-10003788,"Acco Hole Reinforcements, Clear",Office Supplies,Binders,6.12,0.24,0.9996,C
+195,OFF-ACC-10004871,"Acco Binder Covers, Economy",Office Supplies,Binders,4.0,-3.86,0.9999,C
+196,OFF-ADV-10003050,"Advantus Rubber Bands, Bulk Pack",Office Supplies,Fasteners,33.18,10.92,0.9833,C
+197,OFF-ADV-10004241,"Advantus Thumb Tacks, 12 Pack",Office Supplies,Fasteners,26.04,1.02,0.9891,C
+198,OFF-AME-10000870,"Ames Peel and Seal, Recycled",Office Supplies,Envelopes,17.49,6.12,0.9944,C
+199,OFF-AME-10001179,"Ames Mailers, Set of 50",Office Supplies,Envelopes,35.85,5.01,0.9806,C
+200,OFF-AME-10004759,"Ames Manila Envelope, with clear poly window",Office Supplies,Envelopes,169.38,72.72,0.8548,B
+201,OFF-AP-10000043,"Cuisinart Toaster, Silver",Office Supplies,Appliances,108.42,43.32,0.9068,B
+202,OFF-AP-10000172,"Cuisinart Toaster, Silver",Office Supplies,Appliances,81.32,-43.96,0.9377,B
+203,OFF-AP-10000358,Fellowes Basic Home/Office Series Surge Protectors,Office Supplies,Appliances,90.86,26.35,0.9262,B
+204,OFF-AP-10000415,"KitchenAid Toaster, Red",Office Supplies,Appliances,537.52,220.84,0.5802,A
+205,OFF-AP-10000576,Belkin 7 Outlet SurgeMaster II,Office Supplies,Appliances,236.88,66.33,0.79,A
+206,OFF-AP-10001005,Honeywell Quietcare HEPA Air Cleaner,Office Supplies,Appliances,393.25,129.77,0.6603,A
+207,OFF-AP-10001394,Harmony Air Purifier,Office Supplies,Appliances,189.0,68.04,0.833,B
+208,OFF-AP-10001606,"KitchenAid Toaster, Black",Office Supplies,Appliances,84.75,7.62,0.9319,B
+209,OFF-AP-10001617,"KitchenAid Blender, Silver",Office Supplies,Appliances,65.9,17.78,0.9513,C
+210,OFF-AP-10001670,"Hoover Coffee Grinder, White",Office Supplies,Appliances,166.66,-26.12,0.8569,B
+211,OFF-AP-10001916,"Breville Blender, Black",Office Supplies,Appliances,358.68,14.28,0.685,A
+212,OFF-AP-10001947,Acco 6 Outlet Guardian Premium Plus Surge Suppressor,Office Supplies,Appliances,29.31,-74.75,0.9861,C
+213,OFF-AP-10001956,"Breville Refrigerator, Black",Office Supplies,Appliances,1722.28,539.44,0.2741,A
+214,OFF-AP-10002090,"Hamilton Beach Refrigerator, Red",Office Supplies,Appliances,3000.78,1080.18,0.1316,A
+215,OFF-AP-10002104,"Hoover Microwave, Red",Office Supplies,Appliances,1666.66,18.4,0.2949,A
+216,OFF-AP-10002118,"1.7 Cubic Foot Compact ""Cube"" Office Refrigerators",Office Supplies,Appliances,208.16,56.2,0.8108,B
+217,OFF-AP-10002229,"KitchenAid Coffee Grinder, Red",Office Supplies,Appliances,211.41,35.91,0.8065,B
+218,OFF-AP-10002239,"Hoover Toaster, White",Office Supplies,Appliances,122.67,-44.19,0.896,B
+219,OFF-AP-10002457,"Eureka The Boss Plus 12-Amp Hard Box Upright Vacuum, Red",Office Supplies,Appliances,167.44,14.65,0.8555,B
+220,OFF-AP-10002536,"Hoover Refrigerator, White",Office Supplies,Appliances,699.2,104.88,0.5033,A
+221,OFF-AP-10002552,"Hamilton Beach Stove, White",Office Supplies,Appliances,2432.16,513.36,0.174,A
+222,OFF-AP-10002578,"Fellowes Premier Superior Surge Suppressor, 10-Outlet, With Phone and Remote",Office Supplies,Appliances,146.76,38.16,0.8742,B
+223,OFF-AP-10002753,"Cuisinart Toaster, Red",Office Supplies,Appliances,71.28,4.96,0.9471,B
+224,OFF-AP-10003598,"Breville Refrigerator, Red",Office Supplies,Appliances,2077.32,581.64,0.2359,A
+225,OFF-AP-10003622,"Bravo II Megaboss 12-Amp Hard Body Upright, Replacement Belts, 2 Belts per Pack",Office Supplies,Appliances,2.6,0.29,1.0,C
+226,OFF-AP-10003850,"Hoover Blender, White",Office Supplies,Appliances,235.01,-86.23,0.7909,A
+227,OFF-AP-10003963,"Breville Microwave, Silver",Office Supplies,Appliances,2117.22,-1736.28,0.2189,A
+228,OFF-AP-10004527,"Hamilton Beach Toaster, White",Office Supplies,Appliances,178.08,17.76,0.8434,B
+229,OFF-AP-10004540,"Eureka The Boss Lite 10-Amp Upright Vacuum, Blue",Office Supplies,Appliances,160.32,44.89,0.8635,B
+230,OFF-AP-10004711,"Breville Refrigerator, Silver",Office Supplies,Appliances,2080.32,603.24,0.2274,A
+231,OFF-AP-10004958,"KitchenAid Stove, Black",Office Supplies,Appliances,2278.32,751.8,0.1833,A
+232,OFF-AR-10000097,"BIC Sketch Pad, Blue",Office Supplies,Art,160.58,-122.74,0.8629,B
+233,OFF-AR-10000127,Newell 321,Office Supplies,Art,20.99,2.36,0.9925,C
+234,OFF-AR-10000319,"Binney & Smith Canvas, Fluorescent",Office Supplies,Art,157.86,-12.66,0.8661,B
+235,OFF-AR-10000380,"Hunt PowerHouse Electric Pencil Sharpener, Blue",Office Supplies,Art,227.88,68.36,0.7975,A
+236,OFF-AR-10000387,"Sanford Highlighters, Water Color",Office Supplies,Art,37.86,16.98,0.9797,C
+237,OFF-AR-10000444,"BIC Highlighters, Blue",Office Supplies,Art,37.86,-7.62,0.9795,C
+238,OFF-AR-10000462,Sanford Pocket Accent Highlighters,Office Supplies,Art,3.2,1.38,0.9999,C
+239,OFF-AR-10000505,"Binney & Smith Pens, Easy-Erase",Office Supplies,Art,12.21,0.0,0.9974,C
+240,OFF-AR-10000539,"Boston Markers, Easy-Erase",Office Supplies,Art,126.81,-71.43,0.8945,B
+241,OFF-AR-10000584,"Sanford Pencil Sharpener, Water Color",Office Supplies,Art,43.52,-33.98,0.9732,C
+242,OFF-AR-10000603,"Boston Highlighters, Water Color",Office Supplies,Art,88.2,6.96,0.9284,B
+243,OFF-AR-10000655,"Stanley Sketch Pad, Blue",Office Supplies,Art,118.48,10.64,0.8995,B
+244,OFF-AR-10000681,"Binney & Smith Sketch Pad, Water Color",Office Supplies,Art,54.45,-30.69,0.9602,C
+245,OFF-AR-10000703,"BIC Pens, Water Color",Office Supplies,Art,34.92,14.28,0.9814,C
+246,OFF-AR-10000715,"Boston Markers, Blue",Office Supplies,Art,131.85,54.0,0.8898,B
+247,OFF-AR-10000720,"Binney & Smith Markers, Fluorescent",Office Supplies,Art,50.7,10.14,0.9636,C
+248,OFF-AR-10000814,"Binney & Smith Canvas, Fluorescent",Office Supplies,Art,189.43,-22.25,0.8322,B
+249,OFF-AR-10000904,"Sanford Sketch Pad, Blue",Office Supplies,Art,181.92,9.0,0.8405,B
+250,OFF-AR-10000953,"Stanley Pencil Sharpener, Easy-Erase",Office Supplies,Art,78.12,26.55,0.9423,B
+251,OFF-AR-10000980,"Sanford Pencil Sharpener, Water Color",Office Supplies,Art,182.7,47.46,0.8383,B
+252,OFF-AR-10001072,"Sanford Pens, Fluorescent",Office Supplies,Art,41.2,5.7,0.9761,C
+253,OFF-AR-10001149,"Sanford Colorific Colored Pencils, 12/Box",Office Supplies,Art,25.92,7.78,0.9893,C
+254,OFF-AR-10001192,"Binney & Smith Canvas, Fluorescent",Office Supplies,Art,35.08,12.62,0.9813,C
+255,OFF-AR-10001216,"BIC Pencil Sharpener, Easy-Erase",Office Supplies,Art,58.56,2.88,0.957,C
+256,OFF-AR-10001246,Newell 317,Office Supplies,Art,5.88,1.71,0.9997,C
+257,OFF-AR-10001315,Newell 310,Office Supplies,Art,1.41,0.16,1.0,C
+258,OFF-AR-10001386,"Sanford Sketch Pad, Easy-Erase",Office Supplies,Art,228.75,107.4,0.7966,A
+259,OFF-AR-10001461,"BIC Canvas, Water Color",Office Supplies,Art,113.76,1.08,0.9023,B
+260,OFF-AR-10001473,Newell 313,Office Supplies,Art,9.84,2.66,0.9986,C
+261,OFF-AR-10001482,"Stanley Markers, Easy-Erase",Office Supplies,Art,44.94,0.0,0.9708,C
+262,OFF-AR-10001533,"Sanford Sketch Pad, Easy-Erase",Office Supplies,Art,91.5,42.06,0.9251,B
+263,OFF-AR-10001678,"Binney & Smith Sketch Pad, Easy-Erase",Office Supplies,Art,55.91,9.29,0.9591,C
+264,OFF-AR-10001708,"Boston Sketch Pad, Blue",Office Supplies,Art,97.2,20.4,0.9185,B
+265,OFF-AR-10001720,"Stanley Canvas, Blue",Office Supplies,Art,148.41,23.67,0.873,B
+266,OFF-AR-10001813,"Stanley Markers, Fluorescent",Office Supplies,Art,93.84,34.68,0.9236,B
+267,OFF-AR-10002022,"Stanley Sketch Pad, Water Color",Office Supplies,Art,95.22,16.14,0.9216,B
+268,OFF-AR-10002094,"Boston Pencil Sharpener, Water Color",Office Supplies,Art,131.49,4.29,0.8903,B
+269,OFF-AR-10002111,"Sanford Highlighters, Easy-Erase",Office Supplies,Art,48.06,1.89,0.9661,C
+270,OFF-AR-10002153,"Sanford Pens, Fluorescent",Office Supplies,Art,16.48,-19.02,0.9949,C
+271,OFF-AR-10002165,"Boston Sketch Pad, Fluorescent",Office Supplies,Art,99.72,0.0,0.9145,B
+272,OFF-AR-10002221,12 Colored Short Pencils,Office Supplies,Art,7.8,2.11,0.9992,C
+273,OFF-AR-10002335,"Sanford Canvas, Fluorescent",Office Supplies,Art,138.08,2.72,0.8854,B
+274,OFF-AR-10002380,"Boston Highlighters, Blue",Office Supplies,Art,75.48,10.56,0.9438,B
+275,OFF-AR-10002400,"Boston Highlighters, Water Color",Office Supplies,Art,32.19,-8.43,0.9843,C
+276,OFF-AR-10002485,"Boston Markers, Easy-Erase",Office Supplies,Art,47.95,-0.59,0.9668,C
+277,OFF-AR-10002513,"Sanford Sketch Pad, Blue",Office Supplies,Art,204.66,-15.99,0.8184,B
+278,OFF-AR-10002665,"Binney & Smith Markers, Easy-Erase",Office Supplies,Art,73.08,4.32,0.9456,B
+279,OFF-AR-10002747,"Boston Canvas, Fluorescent",Office Supplies,Art,109.8,43.92,0.9055,B
+280,OFF-AR-10002783,"Stanley Pencil Sharpener, Water Color",Office Supplies,Art,175.35,10.5,0.8471,B
+281,OFF-AR-10002816,"Boston Canvas, Blue",Office Supplies,Art,107.28,-53.64,0.9082,B
+282,OFF-AR-10002952,Stanley Contemporary Battery Pencil Sharpeners,Office Supplies,Art,106.8,10.68,0.9086,B
+283,OFF-AR-10003046,"Sanford Sketch Pad, Fluorescent",Office Supplies,Art,84.13,18.67,0.9333,B
+284,OFF-AR-10003066,"Sanford Markers, Water Color",Office Supplies,Art,185.01,16.59,0.8353,B
+285,OFF-AR-10003113,"Binney & Smith Pens, Blue",Office Supplies,Art,35.82,15.03,0.9807,C
+286,OFF-AR-10003384,"Boston Pens, Water Color",Office Supplies,Art,69.6,6.24,0.9486,B
+287,OFF-AR-10003481,Newell 348,Office Supplies,Art,7.87,0.89,0.9991,C
+288,OFF-AR-10003582,"Boston Electric Pencil Sharpener, Model 1818, Charcoal Black",Office Supplies,Art,56.3,15.76,0.9584,C
+289,OFF-AR-10003629,"Boston Canvas, Water Color",Office Supplies,Art,170.46,25.56,0.8527,B
+290,OFF-AR-10003684,"BIC Sketch Pad, Fluorescent",Office Supplies,Art,44.93,12.98,0.971,C
+291,OFF-AR-10003759,"Crayola Anti Dust Chalk, 12/Pack",Office Supplies,Art,12.74,5.73,0.997,C
+292,OFF-AR-10003774,"Stanley Sketch Pad, Fluorescent",Office Supplies,Art,45.69,18.72,0.9699,C
+293,OFF-AR-10004344,Bulldog Vacuum Base Pencil Sharpener,Office Supplies,Art,95.92,25.9,0.9205,B
+294,OFF-AR-10004360,"Boston Pens, Fluorescent",Office Supplies,Art,33.02,7.42,0.9834,C
+295,OFF-AR-10004486,"Sanford Canvas, Blue",Office Supplies,Art,90.94,16.12,0.9255,B
+296,OFF-AR-10004492,"BIC Canvas, Blue",Office Supplies,Art,268.5,21.45,0.7581,A
+297,OFF-AR-10004519,"Boston Canvas, Fluorescent",Office Supplies,Art,164.7,29.61,0.8589,B
+298,OFF-AR-10004594,"Sanford Canvas, Water Color",Office Supplies,Art,128.88,-51.6,0.8919,B
+299,OFF-AR-10004656,"Boston Sketch Pad, Easy-Erase",Office Supplies,Art,97.74,21.48,0.9165,B
+300,OFF-AR-10004691,Boston 1730 StandUp Electric Pencil Sharpener,Office Supplies,Art,42.76,11.12,0.9746,C
+301,OFF-AR-10004817,Colorific Watercolor Pencils,Office Supplies,Art,15.48,4.49,0.9953,C
+302,OFF-AR-10004825,"BIC Canvas, Fluorescent",Office Supplies,Art,54.96,19.23,0.9598,C
+303,OFF-AR-10004881,"Stanley Sketch Pad, Blue",Office Supplies,Art,444.3,146.4,0.633,A
+304,OFF-AR-10004999,Newell 315,Office Supplies,Art,11.96,2.99,0.9977,C
+305,OFF-AVE-10000357,"Avery Binder Covers, Clear",Office Supplies,Binders,84.24,19.2,0.9329,B
+306,OFF-AVE-10002102,"Avery 3-Hole Punch, Economy",Office Supplies,Binders,27.87,13.92,0.9877,C
+307,OFF-AVE-10003549,"Avery Binding Machine, Recycled",Office Supplies,Binders,98.4,42.3,0.9157,B
+308,OFF-AVE-10003740,"Avery Binding Machine, Clear",Office Supplies,Binders,96.6,11.58,0.9197,B
+309,OFF-AVE-10004251,"Avery Binding Machine, Economy",Office Supplies,Binders,97.68,11.7,0.9169,B
+310,OFF-AVE-10004570,"Avery Binder Covers, Economy",Office Supplies,Binders,11.07,3.42,0.9981,C
+311,OFF-AVE-10004708,"Avery Binder, Recycled",Office Supplies,Binders,13.26,6.09,0.9964,C
+312,OFF-AVE-10004909,"Avery 3-Hole Punch, Durable",Office Supplies,Binders,17.62,-20.6,0.9941,C
+313,OFF-BI-10000042,"Cardinal Index Tab, Clear",Office Supplies,Binders,21.78,7.56,0.9919,C
+314,OFF-BI-10000050,"Angle-D Binders with Locking Rings, Label Holders",Office Supplies,Binders,27.01,3.8,0.9883,C
+315,OFF-BI-10000106,"Cardinal Hole Reinforcements, Clear",Office Supplies,Binders,12.96,3.42,0.9968,C
+316,OFF-BI-10000282,"Ibico Binder, Durable",Office Supplies,Binders,33.96,0.96,0.9824,C
+317,OFF-BI-10000308,"Cardinal Binder Covers, Durable",Office Supplies,Binders,27.0,8.64,0.9884,C
+318,OFF-BI-10000315,Poly Designer Cover & Back,Office Supplies,Binders,113.94,54.69,0.9019,B
+319,OFF-BI-10000482,"Acco 3-Hole Punch, Recycled",Office Supplies,Binders,213.36,19.11,0.8048,B
+320,OFF-BI-10000542,"Wilson Jones 3-Hole Punch, Durable",Office Supplies,Binders,88.47,-51.39,0.928,B
+321,OFF-BI-10000545,GBC Ibimaster 500 Manual ProClick Binding System,Office Supplies,Binders,1141.47,-760.98,0.3814,A
+322,OFF-BI-10000591,Avery Binder Labels,Office Supplies,Binders,3.89,1.87,0.9999,C
+323,OFF-BI-10000756,Storex DuraTech Recycled Plastic Frosted Binders,Office Supplies,Binders,1.7,-2.54,1.0,C
+324,OFF-BI-10000773,Insertable Tab Post Binder Dividers,Office Supplies,Binders,7.22,-5.53,0.9993,C
+325,OFF-BI-10000778,GBC VeloBinder Electric Binding Machine,Office Supplies,Binders,72.59,-48.39,0.9465,B
+326,OFF-BI-10000813,"Cardinal Binding Machine, Economy",Office Supplies,Binders,298.62,35.82,0.7386,A
+327,OFF-BI-10000816,"Ibico 3-Hole Punch, Recycled",Office Supplies,Binders,41.08,13.96,0.9764,C
+328,OFF-BI-10000821,"Acco Hole Reinforcements, Durable",Office Supplies,Binders,27.2,8.7,0.9882,C
+329,OFF-BI-10000844,"Wilson Jones Hole Reinforcements, Economy",Office Supplies,Binders,18.12,9.0,0.9937,C
+330,OFF-BI-10000848,Angle-D Ring Binders,Office Supplies,Binders,18.05,0.33,0.9938,C
+331,OFF-BI-10000977,Ibico Plastic Spiral Binding Combs,Office Supplies,Binders,6.08,-10.34,0.9996,C
+332,OFF-BI-10001028,"Ibico 3-Hole Punch, Clear",Office Supplies,Binders,74.48,12.56,0.9447,B
+333,OFF-BI-10001049,"Ibico Index Tab, Clear",Office Supplies,Binders,21.38,-13.3,0.9923,C
+334,OFF-BI-10001119,"Wilson Jones Index Tab, Clear",Office Supplies,Binders,2.96,-2.44,0.9999,C
+335,OFF-BI-10001266,"Acco 3-Hole Punch, Economy",Office Supplies,Binders,243.97,13.39,0.7841,A
+336,OFF-BI-10001275,"Avery Index Tab, Durable",Office Supplies,Binders,5.35,-1.29,0.9998,C
+337,OFF-BI-10001286,"Ibico Hole Reinforcements, Durable",Office Supplies,Binders,33.96,6.72,0.9823,C
+338,OFF-BI-10001362,"Avery Binder, Clear",Office Supplies,Binders,16.48,3.44,0.995,C
+339,OFF-BI-10001544,"Wilson Jones Hole Reinforcements, Clear",Office Supplies,Binders,14.36,0.08,0.9959,C
+340,OFF-BI-10001622,"Acco 3-Hole Punch, Durable",Office Supplies,Binders,158.1,64.8,0.8655,B
+341,OFF-BI-10001636,Ibico Plastic and Wire Spiral Binding Combs,Office Supplies,Binders,33.72,15.51,0.9829,C
+342,OFF-BI-10001723,"Avery Binder, Clear",Office Supplies,Binders,12.36,1.23,0.9973,C
+343,OFF-BI-10001744,"Acco Binding Machine, Economy",Office Supplies,Binders,43.43,-2.05,0.9733,C
+344,OFF-BI-10001759,"Acco Pressboard Covers with Storage Hooks, 14 7/8"" x 11"", Dark Blue",Office Supplies,Binders,18.29,6.63,0.9935,C
+345,OFF-BI-10001833,"Ibico Hole Reinforcements, Recycled",Office Supplies,Binders,44.1,13.5,0.9716,C
+346,OFF-BI-10001900,"DXL Angle-View Binders with Locking Rings, Black",Office Supplies,Binders,62.3,21.02,0.9545,C
+347,OFF-BI-10002026,Avery Arch Ring Binders,Office Supplies,Binders,232.4,78.44,0.7919,A
+348,OFF-BI-10002071,Fellowes Black Plastic Comb Bindings,Office Supplies,Binders,12.2,-9.76,0.9975,C
+349,OFF-BI-10002172,"Acco Binding Machine, Recycled",Office Supplies,Binders,205.8,51.36,0.8159,B
+350,OFF-BI-10002225,"Cardinal Binding Machine, Durable",Office Supplies,Binders,102.54,35.88,0.9107,B
+351,OFF-BI-10002364,"Acco Binder, Durable",Office Supplies,Binders,33.3,8.94,0.9831,C
+352,OFF-BI-10002386,"Acco Index Tab, Clear",Office Supplies,Binders,35.61,-2.19,0.981,C
+353,OFF-BI-10002393,Binder Posts,Office Supplies,Binders,3.44,-2.76,0.9999,C
+354,OFF-BI-10002412,"Avery Hole Reinforcements, Economy",Office Supplies,Binders,8.82,0.0,0.9988,C
+355,OFF-BI-10002429,"Premier Elliptical Ring Binder, Black",Office Supplies,Binders,18.26,-13.39,0.9936,C
+356,OFF-BI-10002594,"Cardinal Binder Covers, Recycled",Office Supplies,Binders,41.04,12.84,0.9766,C
+357,OFF-BI-10002715,"Avery Index Tab, Clear",Office Supplies,Binders,12.66,0.72,0.9972,C
+358,OFF-BI-10002735,GBC Prestige Therm-A-Bind Covers,Office Supplies,Binders,82.34,27.79,0.936,B
+359,OFF-BI-10002853,"Avery Binder Covers, Recycled",Office Supplies,Binders,20.57,8.45,0.9928,C
+360,OFF-BI-10002986,"Avery Binder Covers, Recycled",Office Supplies,Binders,137.16,49.32,0.8865,B
+361,OFF-BI-10003022,"Cardinal 3-Hole Punch, Economy",Office Supplies,Binders,19.2,5.76,0.9933,C
+362,OFF-BI-10003124,"Cardinal Hole Reinforcements, Durable",Office Supplies,Binders,27.36,5.64,0.988,C
+363,OFF-BI-10003142,"Acco Binder Covers, Clear",Office Supplies,Binders,23.0,-2.56,0.991,C
+364,OFF-BI-10003184,"Avery Index Tab, Clear",Office Supplies,Binders,6.95,-0.37,0.9993,C
+365,OFF-BI-10003340,"Acco Index Tab, Durable",Office Supplies,Binders,26.82,6.12,0.9886,C
+366,OFF-BI-10003373,"Wilson Jones Binding Machine, Economy",Office Supplies,Binders,163.2,45.6,0.8609,B
+367,OFF-BI-10003440,"Avery Binder Covers, Economy",Office Supplies,Binders,77.49,23.94,0.9429,B
+368,OFF-BI-10003633,"Avery Binding Machine, Economy",Office Supplies,Binders,97.68,13.62,0.9173,B
+369,OFF-BI-10003642,"Wilson Jones Binder, Economy",Office Supplies,Binders,6.51,-2.49,0.9994,C
+370,OFF-BI-10003702,"Wilson Jones Binder Covers, Durable",Office Supplies,Binders,25.38,11.64,0.9896,C
+371,OFF-BI-10003708,"Cardinal Binder, Recycled",Office Supplies,Binders,42.57,8.91,0.9747,C
+372,OFF-BI-10003709,"Wilson Jones Binding Machine, Durable",Office Supplies,Binders,80.74,-11.12,0.9384,B
+373,OFF-BI-10003712,"Acco Pressboard Covers with Storage Hooks, 14 7/8"" x 11"", Light Blue",Office Supplies,Binders,34.37,16.84,0.982,C
+374,OFF-BI-10003724,"Cardinal Index Tab, Economy",Office Supplies,Binders,96.36,44.22,0.9201,B
+375,OFF-BI-10003727,Avery Durable Slant Ring Binders With Label Holder,Office Supplies,Binders,13.38,4.68,0.9964,C
+376,OFF-BI-10003899,"Avery 3-Hole Punch, Recycled",Office Supplies,Binders,282.3,0.0,0.7469,A
+377,OFF-BI-10003903,"Cardinal Binder, Economy",Office Supplies,Binders,46.1,22.5,0.969,C
+378,OFF-BI-10003910,DXL Angle-View Binders with Locking Rings by Samsill,Office Supplies,Binders,41.63,7.71,0.9753,C
+379,OFF-BI-10003952,"Acco Binding Machine, Recycled",Office Supplies,Binders,68.6,26.72,0.9497,B
+380,OFF-BI-10003975,"Cardinal Index Tab, Durable",Office Supplies,Binders,12.19,-0.05,0.9975,C
+381,OFF-BI-10003981,"Avery Durable Plastic 1"" Binders",Office Supplies,Binders,10.9,3.95,0.9982,C
+382,OFF-BI-10004098,"Acco 3-Hole Punch, Durable",Office Supplies,Binders,52.49,-10.15,0.9624,C
+383,OFF-BI-10004177,"Wilson Jones 3-Hole Punch, Durable",Office Supplies,Binders,47.18,13.52,0.9678,C
+384,OFF-BI-10004195,"Wilson Jones Binding Machine, Clear",Office Supplies,Binders,338.94,101.64,0.7049,A
+385,OFF-BI-10004227,"Avery Binding Machine, Economy",Office Supplies,Binders,244.2,29.25,0.7831,A
+386,OFF-BI-10004236,"XtraLife ClearVue Slant-D Ring Binder, White, 3""",Office Supplies,Binders,11.74,3.82,0.9977,C
+387,OFF-BI-10004275,"Wilson Jones Index Tab, Recycled",Office Supplies,Binders,13.62,6.48,0.9962,C
+388,OFF-BI-10004352,Wilson Jones DublLock D-Ring Binders,Office Supplies,Binders,33.75,16.88,0.9827,C
+389,OFF-BI-10004506,Wilson Jones data.warehouse D-Ring Binders with DublLock,Office Supplies,Binders,4.94,-3.62,0.9998,C
+390,OFF-BI-10004528,Cardinal Poly Pocket Divider Pockets for Ring Binders,Office Supplies,Binders,24.19,7.56,0.9908,C
+391,OFF-BI-10004541,"Wilson Jones Binder, Durable",Office Supplies,Binders,43.56,1.71,0.9726,C
+392,OFF-BI-10004584,GBC ProClick 150 Presentation Binding System,Office Supplies,Binders,189.59,-145.35,0.8314,B
+393,OFF-BI-10004589,"Avery Binding Machine, Economy",Office Supplies,Binders,131.87,5.78,0.8892,B
+394,OFF-BI-10004593,Ibico Laser Imprintable Binding System Covers,Office Supplies,Binders,209.6,68.12,0.8091,B
+395,OFF-BI-10004632,Ibico Hi-Tech Manual Binding System,Office Supplies,Binders,609.98,274.49,0.5433,A
+396,OFF-BI-10004700,"Cardinal Binder, Durable",Office Supplies,Binders,45.99,13.32,0.9691,C
+397,OFF-BI-10004903,"Ibico Hole Reinforcements, Durable",Office Supplies,Binders,4.24,-1.88,0.9998,C
+398,OFF-BI-10004970,"ACCOHIDE 3-Ring Binder, Blue, 1""",Office Supplies,Binders,8.26,3.88,0.999,C
+399,OFF-BI-10004995,GBC DocuBind P400 Electric Binding System,Office Supplies,Binders,5443.96,-2640.32,0.0223,A
+400,OFF-BIC-10001632,"BIC Pens, Easy-Erase",Office Supplies,Art,14.55,3.18,0.9957,C
+401,OFF-BIC-10001823,"BIC Canvas, Fluorescent",Office Supplies,Art,109.92,38.46,0.9051,B
+402,OFF-BIC-10003575,"BIC Markers, Easy-Erase",Office Supplies,Art,21.36,-17.1,0.9923,C
+403,OFF-BIN-10000170,"Binney & Smith Pencil Sharpener, Fluorescent",Office Supplies,Art,53.34,2.1,0.9606,C
+404,OFF-BIN-10000772,"Binney & Smith Pencil Sharpener, Water Color",Office Supplies,Art,29.85,6.84,0.9857,C
+405,OFF-BIN-10000837,"Binney & Smith Markers, Easy-Erase",Office Supplies,Art,194.88,77.76,0.8298,B
+406,OFF-BIN-10001257,"Binney & Smith Sketch Pad, Easy-Erase",Office Supplies,Art,93.18,13.92,0.9243,B
+407,OFF-BIN-10001621,"Binney & Smith Canvas, Fluorescent",Office Supplies,Art,52.62,9.99,0.9617,C
+408,OFF-BIN-10004512,"Binney & Smith Pens, Easy-Erase",Office Supplies,Art,21.98,-51.28,0.9916,C
+409,OFF-BOS-10000577,"Boston Highlighters, Blue",Office Supplies,Art,22.64,-34.0,0.9912,C
+410,OFF-BOS-10002472,"Boston Sketch Pad, Blue",Office Supplies,Art,388.8,167.04,0.6683,A
+411,OFF-BOS-10003478,"Boston Markers, Fluorescent",Office Supplies,Art,44.21,-49.75,0.9714,C
+412,OFF-BOS-10004262,"Boston Highlighters, Easy-Erase",Office Supplies,Art,30.62,-29.14,0.9852,C
+413,OFF-CAM-10002611,"Cameo Interoffice Envelope, Recycled",Office Supplies,Envelopes,46.23,19.41,0.9688,C
+414,OFF-CAR-10000687,"Cardinal Binder Covers, Economy",Office Supplies,Binders,48.0,1.92,0.9662,C
+415,OFF-CAR-10001577,"Cardinal Binding Machine, Economy",Office Supplies,Binders,49.77,13.92,0.9643,C
+416,OFF-CAR-10001746,"Cardinal Index Tab, Clear",Office Supplies,Binders,4.03,-3.77,0.9999,C
+417,OFF-CAR-10002931,"Cardinal Hole Reinforcements, Recycled",Office Supplies,Binders,11.4,4.74,0.9979,C
+418,OFF-CAR-10002942,"Cardinal 3-Hole Punch, Recycled",Office Supplies,Binders,174.96,50.58,0.8478,B
+419,OFF-CAR-10004229,"Cardinal Index Tab, Clear",Office Supplies,Binders,14.52,5.04,0.9957,C
+420,OFF-CUI-10000203,"Cuisinart Toaster, Black",Office Supplies,Appliances,52.89,19.02,0.9615,C
+421,OFF-CUI-10000682,"Cuisinart Stove, Silver",Office Supplies,Appliances,1078.08,323.4,0.4084,A
+422,OFF-CUI-10002314,"Cuisinart Coffee Grinder, Silver",Office Supplies,Appliances,39.36,7.86,0.9783,C
+423,OFF-EAT-10004908,"Eaton Message Books, Recycled",Office Supplies,Paper,49.18,-91.94,0.9651,C
+424,OFF-ELD-10001318,"Eldon Lockers, Industrial",Office Supplies,Storage,257.91,55.53,0.7678,A
+425,OFF-ELD-10002279,"Eldon Shelving, Industrial",Office Supplies,Storage,78.24,-111.6,0.9419,B
+426,OFF-ELD-10004625,"Eldon Trays, Blue",Office Supplies,Storage,47.97,8.61,0.9664,C
+427,OFF-EN-10000075,"GlobeWeis Interoffice Envelope, Security-Tint",Office Supplies,Envelopes,40.18,-6.06,0.9773,C
+428,OFF-EN-10000084,"Jiffy Manila Envelope, with clear poly window",Office Supplies,Envelopes,59.1,9.8,0.9567,C
+429,OFF-EN-10000258,"GlobeWeis Peel and Seal, with clear poly window",Office Supplies,Envelopes,29.92,-10.52,0.9855,C
+430,OFF-EN-10000274,"Kraft Business Envelopes, Recycled",Office Supplies,Envelopes,109.73,24.29,0.906,B
+431,OFF-EN-10000645,"Ames Mailers, Recycled",Office Supplies,Envelopes,18.36,-7.29,0.9934,C
+432,OFF-EN-10000673,"Cameo Business Envelopes, Recycled",Office Supplies,Envelopes,78.75,35.4,0.9413,B
+433,OFF-EN-10001476,"Ames Interoffice Envelope, Set of 50",Office Supplies,Envelopes,132.35,-89.41,0.8887,B
+434,OFF-EN-10001509,Poly String Tie Envelopes,Office Supplies,Envelopes,2.04,0.96,1.0,C
+435,OFF-EN-10001627,"Cameo Interoffice Envelope, with clear poly window",Office Supplies,Envelopes,254.85,30.45,0.7688,A
+436,OFF-EN-10001755,"Ames Interoffice Envelope, Set of 50",Office Supplies,Envelopes,18.05,-2.11,0.9939,C
+437,OFF-EN-10001771,"Kraft Mailers, Set of 50",Office Supplies,Envelopes,50.2,14.52,0.9638,C
+438,OFF-EN-10001882,"Jiffy Manila Envelope, with clear poly window",Office Supplies,Envelopes,177.3,86.76,0.8449,B
+439,OFF-EN-10001975,"Kraft Business Envelopes, Security-Tint",Office Supplies,Envelopes,32.88,4.26,0.9841,C
+440,OFF-EN-10001977,"Cameo Business Envelopes, Recycled",Office Supplies,Envelopes,31.5,6.9,0.9849,C
+441,OFF-EN-10002003,"Ames Clasp Envelope, Set of 50",Office Supplies,Envelopes,14.4,6.18,0.9959,C
+442,OFF-EN-10002406,"Kraft Business Envelopes, Recycled",Office Supplies,Envelopes,37.68,18.42,0.9798,C
+443,OFF-EN-10002410,"GlobeWeis Manila Envelope, Recycled",Office Supplies,Envelopes,212.14,94.15,0.8057,B
+444,OFF-EN-10002464,"Cameo Peel and Seal, Security-Tint",Office Supplies,Envelopes,46.8,8.88,0.9684,C
+445,OFF-EN-10002674,"Cameo Interoffice Envelope, Set of 50",Office Supplies,Envelopes,31.62,12.0,0.9847,C
+446,OFF-EN-10002700,"Ames Business Envelopes, Recycled",Office Supplies,Envelopes,10.75,-2.53,0.9983,C
+447,OFF-EN-10003416,"Jiffy Peel and Seal, with clear poly window",Office Supplies,Envelopes,12.56,-12.88,0.9972,C
+448,OFF-EN-10003448,"Cameo Clasp Envelope, Set of 50",Office Supplies,Envelopes,57.06,4.5,0.9579,C
+449,OFF-EN-10003601,"GlobeWeis Clasp Envelope, Set of 50",Office Supplies,Envelopes,26.73,-2.97,0.9887,C
+450,OFF-EN-10003615,"GlobeWeis Interoffice Envelope, with clear poly window",Office Supplies,Envelopes,205.44,-90.48,0.8167,B
+451,OFF-EN-10003623,"GlobeWeis Interoffice Envelope, Set of 50",Office Supplies,Envelopes,63.76,12.72,0.9537,C
+452,OFF-EN-10003854,"Jiffy Clasp Envelope, Security-Tint",Office Supplies,Envelopes,21.84,-14.88,0.9917,C
+453,OFF-EN-10003858,"Jiffy Manila Envelope, Recycled",Office Supplies,Envelopes,24.81,7.68,0.9902,C
+454,OFF-EN-10003904,"Jiffy Business Envelopes, Recycled",Office Supplies,Envelopes,29.52,4.68,0.986,C
+455,OFF-EN-10003977,"Cameo Clasp Envelope, Recycled",Office Supplies,Envelopes,41.55,3.3,0.9754,C
+456,OFF-EN-10004206,Multimedia Mailers,Office Supplies,Envelopes,325.86,149.9,0.7117,A
+457,OFF-EN-10004404,"Jiffy Manila Envelope, with clear poly window",Office Supplies,Envelopes,29.55,0.27,0.9859,C
+458,OFF-EN-10004470,"Ames Clasp Envelope, Security-Tint",Office Supplies,Envelopes,25.6,9.92,0.9895,C
+459,OFF-EN-10004518,"GlobeWeis Mailers, Recycled",Office Supplies,Envelopes,199.2,63.68,0.825,B
+460,OFF-EN-10004560,"Cameo Business Envelopes, Security-Tint",Office Supplies,Envelopes,33.9,11.16,0.9826,C
+461,OFF-EN-10004849,"Cameo Mailers, Security-Tint",Office Supplies,Envelopes,202.8,66.9,0.8209,B
+462,OFF-ENE-10001356,"Enermax Cards & Envelopes, Multicolor",Office Supplies,Paper,48.51,6.78,0.9655,C
+463,OFF-FA-10000179,"Advantus Paper Clips, Metal",Office Supplies,Fasteners,80.28,19.26,0.939,B
+464,OFF-FA-10000227,"OIC Clamps, Metal",Office Supplies,Fasteners,39.78,17.88,0.9778,C
+465,OFF-FA-10000248,"Stockwell Rubber Bands, Assorted Sizes",Office Supplies,Fasteners,83.88,41.94,0.9347,B
+466,OFF-FA-10000581,"Stockwell Thumb Tacks, Metal",Office Supplies,Fasteners,21.7,-5.75,0.9921,C
+467,OFF-FA-10000585,OIC Bulk Pack Metal Binder Clips,Office Supplies,Fasteners,30.71,11.87,0.9851,C
+468,OFF-FA-10000611,Binder Clips by OIC,Office Supplies,Fasteners,2.37,0.83,1.0,C
+469,OFF-FA-10000999,"OIC Thumb Tacks, 12 Pack",Office Supplies,Fasteners,13.5,-2.7,0.9963,C
+470,OFF-FA-10001026,"Stockwell Paper Clips, Assorted Sizes",Office Supplies,Fasteners,97.2,0.0,0.9181,B
+471,OFF-FA-10001026,"Stockwell Staples, Metal",Office Supplies,Fasteners,21.84,8.28,0.9918,C
+472,OFF-FA-10001029,"OIC Push Pins, Assorted Sizes",Office Supplies,Fasteners,8.24,0.4,0.999,C
+473,OFF-FA-10001104,"Stockwell Paper Clips, Assorted Sizes",Office Supplies,Fasteners,54.0,18.36,0.9604,C
+474,OFF-FA-10001246,"OIC Staples, Metal",Office Supplies,Fasteners,80.22,38.43,0.9393,B
+475,OFF-FA-10001427,"Stockwell Paper Clips, Bulk Pack",Office Supplies,Fasteners,28.02,1.38,0.9876,C
+476,OFF-FA-10001561,Stockwell Push Pins,Office Supplies,Fasteners,8.72,2.88,0.9988,C
+477,OFF-FA-10001563,"Stockwell Staples, Bulk Pack",Office Supplies,Fasteners,5.52,-3.66,0.9997,C
+478,OFF-FA-10001650,"OIC Push Pins, Metal",Office Supplies,Fasteners,24.8,0.86,0.9903,C
+479,OFF-FA-10001727,"Advantus Thumb Tacks, Assorted Sizes",Office Supplies,Fasteners,17.66,-4.42,0.994,C
+480,OFF-FA-10002058,"Stockwell Thumb Tacks, Assorted Sizes",Office Supplies,Fasteners,5.61,-2.76,0.9997,C
+481,OFF-FA-10002085,"Stockwell Clamps, Assorted Sizes",Office Supplies,Fasteners,65.16,12.36,0.9524,C
+482,OFF-FA-10002248,"Stockwell Staples, Assorted Sizes",Office Supplies,Fasteners,12.38,-1.76,0.9973,C
+483,OFF-FA-10002427,"Stockwell Push Pins, 12 Pack",Office Supplies,Fasteners,16.09,-10.49,0.9951,C
+484,OFF-FA-10002635,"Accos Thumb Tacks, Metal",Office Supplies,Fasteners,27.6,6.3,0.9878,C
+485,OFF-FA-10002752,"Advantus Push Pins, Bulk Pack",Office Supplies,Fasteners,28.86,-23.7,0.9867,C
+486,OFF-FA-10002763,Advantus Map Pennant Flags and Round Head Tacks,Office Supplies,Fasteners,7.9,2.53,0.9991,C
+487,OFF-FA-10003123,"Stockwell Staples, Bulk Pack",Office Supplies,Fasteners,8.33,-2.23,0.9989,C
+488,OFF-FA-10003437,"Accos Clamps, Bulk Pack",Office Supplies,Fasteners,58.14,15.66,0.9575,C
+489,OFF-FA-10003530,"OIC Clamps, Bulk Pack",Office Supplies,Fasteners,49.42,-24.82,0.9645,C
+490,OFF-FA-10003626,"Advantus Rubber Bands, Assorted Sizes",Office Supplies,Fasteners,14.04,5.88,0.996,C
+491,OFF-FA-10003745,"Accos Rubber Bands, Metal",Office Supplies,Fasteners,16.8,5.37,0.9947,C
+492,OFF-FA-10003749,"Advantus Rubber Bands, 12 Pack",Office Supplies,Fasteners,17.09,-25.23,0.9945,C
+493,OFF-FA-10003818,"Stockwell Staples, 12 Pack",Office Supplies,Fasteners,49.2,18.15,0.9649,C
+494,OFF-FA-10003836,"Stockwell Rubber Bands, 12 Pack",Office Supplies,Fasteners,47.88,4.77,0.9672,C
+495,OFF-FA-10003885,"Stockwell Rubber Bands, Metal",Office Supplies,Fasteners,45.53,-9.21,0.9701,C
+496,OFF-FA-10003961,"Advantus Rubber Bands, Assorted Sizes",Office Supplies,Fasteners,22.46,-0.42,0.9915,C
+497,OFF-FA-10003980,"OIC Paper Clips, Metal",Office Supplies,Fasteners,43.65,-23.4,0.9724,C
+498,OFF-FA-10004076,Translucent Push Pins by OIC,Office Supplies,Fasteners,12.67,2.69,0.9971,C
+499,OFF-FA-10004186,"Advantus Thumb Tacks, Bulk Pack",Office Supplies,Fasteners,28.99,8.27,0.9866,C
+500,OFF-FA-10004258,"OIC Thumb Tacks, Bulk Pack",Office Supplies,Fasteners,28.14,12.06,0.9875,C
+501,OFF-FA-10004265,"Stockwell Paper Clips, Assorted Sizes",Office Supplies,Fasteners,36.29,2.21,0.9801,C
+502,OFF-FA-10004494,"Stockwell Push Pins, Metal",Office Supplies,Fasteners,21.74,-21.38,0.992,C
+503,OFF-FA-10004659,"Stockwell Thumb Tacks, 12 Pack",Office Supplies,Fasteners,25.92,8.28,0.9892,C
+504,OFF-FA-10004781,"Stockwell Thumb Tacks, Metal",Office Supplies,Fasteners,15.91,-7.19,0.9951,C
+505,OFF-FA-10004854,"Vinyl Coated Wire Paper Clips in Organizer Box, 800/Box",Office Supplies,Fasteners,45.92,21.58,0.9695,C
+506,OFF-FEL-10000070,"Fellowes Box, Industrial",Office Supplies,Storage,20.16,0.99,0.993,C
+507,OFF-FEL-10000998,"Fellowes Box, Single Width",Office Supplies,Storage,78.84,4.68,0.941,B
+508,OFF-FEL-10004974,"Fellowes Folders, Industrial",Office Supplies,Storage,43.01,-39.79,0.9737,C
+509,OFF-FIS-10003234,"Fiskars Trimmer, Serrated",Office Supplies,Supplies,78.0,9.36,0.9426,B
+510,OFF-GLO-10001688,"GlobeWeis Manila Envelope, Recycled",Office Supplies,Envelopes,26.19,13.08,0.9889,C
+511,OFF-GLO-10002982,"GlobeWeis Mailers, Set of 50",Office Supplies,Envelopes,38.55,0.36,0.9792,C
+512,OFF-GLO-10003650,"GlobeWeis Mailers, with clear poly window",Office Supplies,Envelopes,25.25,-42.97,0.9897,C
+513,OFF-GRE-10002561,"Green Bar Message Books, Premium",Office Supplies,Paper,95.16,9.48,0.922,B
+514,OFF-GRE-10004604,"Green Bar Cards & Envelopes, 8.5 x 11",Office Supplies,Paper,52.53,9.45,0.9619,C
+515,OFF-HAM-10001107,"Hamilton Beach Refrigerator, Silver",Office Supplies,Appliances,500.88,55.08,0.6101,A
+516,OFF-HAR-10001714,"Harbour Creations Legal Exhibit Labels, Adjustable",Office Supplies,Labels,5.31,-4.29,0.9998,C
+517,OFF-HAR-10004896,"Harbour Creations Color Coded Labels, Laser Printer Compatible",Office Supplies,Labels,103.2,21.6,0.9103,B
+518,OFF-HON-10001508,"Hon Removable Labels, 5000 Label Set",Office Supplies,Labels,10.26,0.18,0.9984,C
+519,OFF-HON-10004014,"Hon Shipping Labels, Adjustable",Office Supplies,Labels,18.54,6.48,0.9933,C
+520,OFF-IBI-10000099,"Ibico Binder, Clear",Office Supplies,Binders,5.98,-7.64,0.9997,C
+521,OFF-IBI-10000440,"Ibico Binder Covers, Clear",Office Supplies,Binders,26.22,1.8,0.9888,C
+522,OFF-IBI-10000959,"Ibico Binding Machine, Recycled",Office Supplies,Binders,207.12,37.2,0.8125,B
+523,OFF-IBI-10002486,"Ibico Index Tab, Clear",Office Supplies,Binders,8.91,1.59,0.9988,C
+524,OFF-IBI-10002637,"Ibico Binding Machine, Durable",Office Supplies,Binders,52.92,24.33,0.9613,C
+525,OFF-IBI-10003191,"Ibico 3-Hole Punch, Durable",Office Supplies,Binders,63.9,23.64,0.9535,C
+526,OFF-JIF-10002621,"Jiffy Business Envelopes, Security-Tint",Office Supplies,Envelopes,95.76,5.58,0.9209,B
+527,OFF-JIF-10004616,"Jiffy Manila Envelope, Security-Tint",Office Supplies,Envelopes,28.41,13.92,0.9872,C
+528,OFF-KLE-10002118,"Kleencut Ruler, Serrated",Office Supplies,Supplies,51.3,12.75,0.9628,C
+529,OFF-KRA-10002752,"Kraft Clasp Envelope, Recycled",Office Supplies,Envelopes,7.8,1.23,0.9992,C
+530,OFF-LA-10000116,"Harbour Creations File Folder Labels, Adjustable",Office Supplies,Labels,13.26,6.36,0.9965,C
+531,OFF-LA-10000195,"Novimex File Folder Labels, Laser Printer Compatible",Office Supplies,Labels,33.0,0.24,0.9835,C
+532,OFF-LA-10000219,"Harbour Creations File Folder Labels, Adjustable",Office Supplies,Labels,46.41,3.99,0.9686,C
+533,OFF-LA-10000220,"Hon Removable Labels, Laser Printer Compatible",Office Supplies,Labels,12.1,-4.46,0.9976,C
+534,OFF-LA-10000262,Avery 494,Office Supplies,Labels,20.88,9.6,0.9926,C
+535,OFF-LA-10000271,"Harbour Creations Shipping Labels, Alphabetical",Office Supplies,Labels,11.28,5.28,0.998,C
+536,OFF-LA-10000436,"Novimex File Folder Labels, 5000 Label Set",Office Supplies,Labels,38.88,-0.12,0.9791,C
+537,OFF-LA-10000519,"Novimex File Folder Labels, Laser Printer Compatible",Office Supplies,Labels,74.25,14.04,0.945,B
+538,OFF-LA-10001065,"Avery Round Labels, Alphabetical",Office Supplies,Labels,13.92,1.8,0.9961,C
+539,OFF-LA-10001191,"Harbour Creations File Folder Labels, Alphabetical",Office Supplies,Labels,18.13,-3.47,0.9936,C
+540,OFF-LA-10001294,"Avery Shipping Labels, Adjustable",Office Supplies,Labels,11.7,0.36,0.9978,C
+541,OFF-LA-10001474,Avery 477,Office Supplies,Labels,122.12,56.18,0.8965,B
+542,OFF-LA-10001548,"Avery Shipping Labels, Adjustable",Office Supplies,Labels,39.0,9.36,0.9786,C
+543,OFF-LA-10001613,Avery File Folder Labels,Office Supplies,Labels,8.64,4.23,0.9989,C
+544,OFF-LA-10001618,"Hon Legal Exhibit Labels, Adjustable",Office Supplies,Labels,61.32,9.66,0.9553,C
+545,OFF-LA-10001771,Avery 513,Office Supplies,Labels,9.96,4.58,0.9985,C
+546,OFF-LA-10001982,Smead Alpha-Z Color-Coded Name Labels First Letter Starter Set,Office Supplies,Labels,7.5,3.6,0.9992,C
+547,OFF-LA-10002015,"Hon Round Labels, Alphabetical",Office Supplies,Labels,2.59,0.33,1.0,C
+548,OFF-LA-10002029,"Hon Round Labels, 5000 Label Set",Office Supplies,Labels,42.3,-15.3,0.9749,C
+549,OFF-LA-10002068,"Smead Removable Labels, Adjustable",Office Supplies,Labels,13.07,-1.57,0.9967,C
+550,OFF-LA-10002107,"Novimex Legal Exhibit Labels, 5000 Label Set",Office Supplies,Labels,10.86,5.43,0.9982,C
+551,OFF-LA-10002258,"Smead File Folder Labels, Adjustable",Office Supplies,Labels,4.52,1.12,0.9998,C
+552,OFF-LA-10002334,"Smead Shipping Labels, Alphabetical",Office Supplies,Labels,39.62,11.66,0.9779,C
+553,OFF-LA-10002575,"Smead Legal Exhibit Labels, 5000 Label Set",Office Supplies,Labels,45.96,-42.36,0.9693,C
+554,OFF-LA-10002598,"Harbour Creations Removable Labels, Laser Printer Compatible",Office Supplies,Labels,6.78,0.26,0.9994,C
+555,OFF-LA-10002625,"Harbour Creations Round Labels, Adjustable",Office Supplies,Labels,13.95,3.87,0.996,C
+556,OFF-LA-10002752,"Smead Legal Exhibit Labels, 5000 Label Set",Office Supplies,Labels,11.49,2.16,0.9978,C
+557,OFF-LA-10002765,"Harbour Creations Legal Exhibit Labels, Adjustable",Office Supplies,Labels,22.04,-1.36,0.9915,C
+558,OFF-LA-10002848,"Novimex Shipping Labels, Laser Printer Compatible",Office Supplies,Labels,43.92,14.88,0.9717,C
+559,OFF-LA-10002868,"Hon Removable Labels, 5000 Label Set",Office Supplies,Labels,47.88,6.58,0.967,C
+560,OFF-LA-10002996,"Avery Removable Labels, Laser Printer Compatible",Office Supplies,Labels,42.96,8.52,0.9739,C
+561,OFF-LA-10003210,"Harbour Creations File Folder Labels, Laser Printer Compatible",Office Supplies,Labels,34.92,10.8,0.9816,C
+562,OFF-LA-10003338,"Harbour Creations Removable Labels, 5000 Label Set",Office Supplies,Labels,130.41,28.77,0.8908,B
+563,OFF-LA-10003379,"Smead Color Coded Labels, Laser Printer Compatible",Office Supplies,Labels,13.05,0.63,0.9967,C
+564,OFF-LA-10003381,"Novimex Removable Labels, Laser Printer Compatible",Office Supplies,Labels,87.21,43.47,0.9287,B
+565,OFF-LA-10003510,"Avery 4027 File Folder Labels for Dot Matrix Printers, 5000 Labels per Box, White",Office Supplies,Labels,152.65,70.22,0.8693,B
+566,OFF-LA-10003511,"Avery Round Labels, Adjustable",Office Supplies,Labels,10.08,1.68,0.9985,C
+567,OFF-LA-10003551,"Harbour Creations File Folder Labels, 5000 Label Set",Office Supplies,Labels,36.48,18.24,0.98,C
+568,OFF-LA-10003617,"Smead Legal Exhibit Labels, Adjustable",Office Supplies,Labels,9.54,-0.72,0.9987,C
+569,OFF-LA-10003644,"Novimex Removable Labels, Adjustable",Office Supplies,Labels,6.99,0.84,0.9993,C
+570,OFF-LA-10003714,Avery 510,Office Supplies,Labels,12.0,4.2,0.9976,C
+571,OFF-LA-10003807,"Smead Removable Labels, Adjustable",Office Supplies,Labels,25.2,-7.65,0.9898,C
+572,OFF-LA-10004239,"Smead Color Coded Labels, Adjustable",Office Supplies,Labels,29.2,7.84,0.9862,C
+573,OFF-LA-10004430,"Avery Shipping Labels, Laser Printer Compatible",Office Supplies,Labels,59.25,27.75,0.9565,C
+574,OFF-LA-10004545,Avery 50,Office Supplies,Labels,25.06,11.78,0.99,C
+575,OFF-LA-10004747,"Hon Color Coded Labels, Alphabetical",Office Supplies,Labels,16.84,8.08,0.9946,C
+576,OFF-LA-10004777,"Smead Shipping Labels, 5000 Label Set",Office Supplies,Labels,12.8,1.76,0.997,C
+577,OFF-NOV-10000092,"Novimex Color Coded Labels, 5000 Label Set",Office Supplies,Labels,12.81,3.57,0.9969,C
+578,OFF-OIC-10001155,"OIC Paper Clips, Bulk Pack",Office Supplies,Fasteners,14.43,7.05,0.9958,C
+579,OFF-OIC-10002625,"OIC Thumb Tacks, 12 Pack",Office Supplies,Fasteners,13.5,5.4,0.9963,C
+580,OFF-OIC-10003366,"OIC Staples, Metal",Office Supplies,Fasteners,22.92,9.36,0.9911,C
+581,OFF-OIC-10004810,"OIC Paper Clips, Metal",Office Supplies,Fasteners,29.1,7.56,0.9863,C
+582,OFF-PA-10000026,"Eaton Cards & Envelopes, 8.5 x 11",Office Supplies,Paper,49.32,-31.62,0.9647,C
+583,OFF-PA-10000127,"SanDisk Parchment Paper, Multicolor",Office Supplies,Paper,65.23,19.51,0.9522,C
+584,OFF-PA-10000174,"Message Book, Wirebound, Four 5 1/2"" X 4"" Forms/Pg., 200 Dupl. Sets/Book",Office Supplies,Paper,32.9,11.1,0.9839,C
+585,OFF-PA-10000289,Xerox 213,Office Supplies,Paper,42.77,19.18,0.9744,C
+586,OFF-PA-10000300,Xerox 1936,Office Supplies,Paper,47.95,16.18,0.9666,C
+587,OFF-PA-10000302,"Eaton Computer Printout Paper, Multicolor",Office Supplies,Paper,83.88,30.96,0.9343,B
+588,OFF-PA-10000317,"Xerox Computer Printout Paper, Premium",Office Supplies,Paper,71.12,31.61,0.9474,B
+589,OFF-PA-10000327,Xerox 1971,Office Supplies,Paper,38.52,17.33,0.9794,C
+590,OFF-PA-10000482,"Snap-A-Way Black Print Carbonless Ruled Speed Letter, Triplicate",Office Supplies,Paper,75.88,35.66,0.9432,B
+591,OFF-PA-10000501,Petty Cash Envelope,Office Supplies,Paper,86.27,31.27,0.9295,B
+592,OFF-PA-10000522,"Xerox Computer Printout Paper, Recycled",Office Supplies,Paper,52.5,-17.94,0.9622,C
+593,OFF-PA-10000533,Southworth Parchment Paper & Envelopes,Office Supplies,Paper,13.08,6.02,0.9966,C
+594,OFF-PA-10000579,"Xerox Computer Printout Paper, Recycled",Office Supplies,Paper,47.25,13.11,0.9676,C
+595,OFF-PA-10000591,"Green Bar Cards & Envelopes, Multicolor",Office Supplies,Paper,79.68,-6.0,0.9403,B
+596,OFF-PA-10000867,"SanDisk Message Books, Multicolor",Office Supplies,Paper,100.92,25.2,0.9128,B
+597,OFF-PA-10000876,"Eaton Computer Printout Paper, Multicolor",Office Supplies,Paper,111.84,16.68,0.9032,B
+598,OFF-PA-10000994,"Enermax Message Books, 8.5 x 11",Office Supplies,Paper,53.28,-0.02,0.9609,C
+599,OFF-PA-10001166,Xerox 2,Office Supplies,Paper,12.96,6.22,0.9968,C
+600,OFF-PA-10001212,"Xerox Message Books, Recycled",Office Supplies,Paper,20.28,6.27,0.9929,C
+601,OFF-PA-10001667,Great White Multi-Use Recycled Paper (20Lb. and 84 Bright),Office Supplies,Paper,5.98,2.69,0.9996,C
+602,OFF-PA-10001686,"SanDisk Memo Slips, Premium",Office Supplies,Paper,67.92,25.8,0.95,B
+603,OFF-PA-10001934,Xerox 1993,Office Supplies,Paper,6.48,3.18,0.9995,C
+604,OFF-PA-10001968,"Eaton Computer Printout Paper, 8.5 x 11",Office Supplies,Paper,55.24,15.34,0.9593,C
+605,OFF-PA-10001970,Xerox 1908,Office Supplies,Paper,369.47,141.07,0.6761,A
+606,OFF-PA-10002195,"RSVP Cards & Envelopes, Blank White, 8-1/2"" X 11"", 24 Cards/25 Envelopes/Set",Office Supplies,Paper,35.56,16.71,0.9812,C
+607,OFF-PA-10002237,"Enermax Memo Slips, 8.5 x 11",Office Supplies,Paper,13.2,6.32,0.9965,C
+608,OFF-PA-10002352,"Eaton Parchment Paper, Premium",Office Supplies,Paper,26.94,4.56,0.9885,C
+609,OFF-PA-10002488,"Xerox Message Books, Multicolor",Office Supplies,Paper,43.56,-16.04,0.973,C
+610,OFF-PA-10002974,"Enermax Note Cards, 8.5 x 11",Office Supplies,Paper,85.23,16.11,0.9305,B
+611,OFF-PA-10003105,"SanDisk Parchment Paper, Premium",Office Supplies,Paper,33.42,6.3,0.983,C
+612,OFF-PA-10003177,Xerox 1999,Office Supplies,Paper,28.51,11.66,0.987,C
+613,OFF-PA-10003301,"Green Bar Parchment Paper, Recycled",Office Supplies,Paper,11.06,3.2,0.9981,C
+614,OFF-PA-10003475,"Enermax Note Cards, Premium",Office Supplies,Paper,119.64,31.08,0.898,B
+615,OFF-PA-10003499,"Xerox Parchment Paper, 8.5 x 11",Office Supplies,Paper,34.8,16.32,0.9819,C
+616,OFF-PA-10003729,Xerox 1998,Office Supplies,Paper,10.37,3.63,0.9984,C
+617,OFF-PA-10003875,"Enermax Memo Slips, Multicolor",Office Supplies,Paper,34.14,16.02,0.9822,C
+618,OFF-PA-10003883,"Message Book, Phone, Wirebound Standard Line Memo, 2 3/4"" X 5""",Office Supplies,Paper,40.61,15.85,0.9768,C
+619,OFF-PA-10004155,"Eaton Computer Printout Paper, 8.5 x 11",Office Supplies,Paper,24.55,-15.17,0.9904,C
+620,OFF-PA-10004294,"Xerox Computer Printout Paper, 8.5 x 11",Office Supplies,Paper,101.6,2.0,0.912,B
+621,OFF-PA-10004313,"Green Bar Computer Printout Paper, 8.5 x 11",Office Supplies,Paper,45.2,6.32,0.9705,C
+622,OFF-PA-10004326,"Enermax Parchment Paper, Multicolor",Office Supplies,Paper,20.16,-9.42,0.9931,C
+623,OFF-PA-10004359,"Xerox Computer Printout Paper, Premium",Office Supplies,Paper,21.07,-4.57,0.9924,C
+624,OFF-PA-10004381,14-7/8 x 11 Blue Bar Computer Printout Paper,Office Supplies,Paper,115.3,40.35,0.9014,B
+625,OFF-PA-10004444,"SanDisk Note Cards, Premium",Office Supplies,Paper,56.21,10.61,0.9586,C
+626,OFF-PA-10004475,"Xerox Computer Printout Paper, 8.5 x 11",Office Supplies,Paper,82.3,15.52,0.9364,B
+627,OFF-PA-10004609,Xerox 221,Office Supplies,Paper,20.74,7.26,0.9927,C
+628,OFF-PA-10004675,"Telephone Message Books with Fax/Mobile Section, 5 1/2"" x 3 3/16""",Office Supplies,Paper,12.7,5.84,0.9971,C
+629,OFF-PA-10004694,"Green Bar Cards & Envelopes, 8.5 x 11",Office Supplies,Paper,315.18,56.7,0.7248,A
+630,OFF-PA-10004854,"Green Bar Cards & Envelopes, Recycled",Office Supplies,Paper,173.88,-34.92,0.8485,B
+631,OFF-PA-10004856,"Xerox Memo Slips, Recycled",Office Supplies,Paper,40.32,6.03,0.9771,C
+632,OFF-PA-10004881,"Xerox Computer Printout Paper, Recycled",Office Supplies,Paper,31.5,-2.64,0.985,C
+633,OFF-PA-10004923,"Xerox Memo Slips, Multicolor",Office Supplies,Paper,29.88,0.84,0.9856,C
+634,OFF-PA-10004946,"SanDisk Note Cards, Multicolor",Office Supplies,Paper,67.92,14.94,0.9503,B
+635,OFF-ROG-10001418,"Rogers Trays, Wire Frame",Office Supplies,Storage,121.5,59.52,0.897,B
+636,OFF-ROG-10002682,"Rogers Box, Industrial",Office Supplies,Storage,39.12,-58.68,0.9784,C
+637,OFF-ROG-10002866,"Rogers Folders, Blue",Office Supplies,Storage,12.28,-17.81,0.9974,C
+638,OFF-ROG-10004949,"Rogers Shelving, Industrial",Office Supplies,Storage,125.22,37.56,0.895,B
+639,OFF-SAN-10000874,"Sanford Pencil Sharpener, Fluorescent",Office Supplies,Art,25.83,9.03,0.9894,C
+640,OFF-SAN-10000931,"SanDisk Message Books, 8.5 x 11",Office Supplies,Paper,111.84,54.72,0.9037,B
+641,OFF-SAN-10002020,"SanDisk Parchment Paper, Multicolor",Office Supplies,Paper,36.24,7.2,0.9803,C
+642,OFF-SAN-10002839,"Sanford Canvas, Fluorescent",Office Supplies,Art,207.12,76.56,0.8117,B
+643,OFF-SAN-10003285,"Sanford Pens, Fluorescent",Office Supplies,Art,9.89,-7.93,0.9986,C
+644,OFF-SME-10000520,"Smead Shelving, Wire Frame",Office Supplies,Storage,28.8,-23.04,0.9869,C
+645,OFF-SME-10000880,"Smead Box, Blue",Office Supplies,Storage,10.77,0.0,0.9983,C
+646,OFF-SME-10001149,"Smead Folders, Single Width",Office Supplies,Storage,17.52,5.43,0.9944,C
+647,OFF-SME-10001278,"Smead Shipping Labels, Alphabetical",Office Supplies,Labels,11.43,2.73,0.9979,C
+648,OFF-SME-10001754,"Smead File Folder Labels, 5000 Label Set",Office Supplies,Labels,16.69,1.66,0.9948,C
+649,OFF-SME-10002740,"Smead Lockers, Single Width",Office Supplies,Storage,396.9,178.56,0.6587,A
+650,OFF-SME-10003134,"Smead Box, Single Width",Office Supplies,Storage,6.48,-9.54,0.9995,C
+651,OFF-SME-10003530,"Smead Lockers, Wire Frame",Office Supplies,Storage,197.49,17.76,0.8258,B
+652,OFF-SME-10003805,"Smead Color Coded Labels, Adjustable",Office Supplies,Labels,43.8,9.6,0.9723,C
+653,OFF-SME-10004160,"Smead Folders, Wire Frame",Office Supplies,Storage,66.24,3.96,0.9508,C
+654,OFF-SME-10004370,"Smead File Cart, Blue",Office Supplies,Storage,203.95,-174.68,0.8192,B
+655,OFF-ST-10000016,"Eldon Folders, Blue",Office Supplies,Storage,28.19,4.73,0.9874,C
+656,OFF-ST-10000078,Tennsco 6- and 18-Compartment Lockers,Office Supplies,Storage,265.17,47.73,0.7614,A
+657,OFF-ST-10000085,"Rogers File Cart, Single Width",Office Supplies,Storage,426.24,68.13,0.6402,A
+658,OFF-ST-10000129,Fellowes Recycled Storage Drawers,Office Supplies,Storage,177.65,-28.87,0.8442,B
+659,OFF-ST-10000532,Advantus Rolling Drawer Organizers,Office Supplies,Storage,423.28,110.05,0.6437,A
+660,OFF-ST-10000557,"Tenex Box, Blue",Office Supplies,Storage,33.0,3.6,0.9837,C
+661,OFF-ST-10000560,"Fellowes Trays, Industrial",Office Supplies,Storage,192.9,40.5,0.8306,B
+662,OFF-ST-10000585,Economy Rollaway Files,Office Supplies,Storage,826.0,214.76,0.4571,A
+663,OFF-ST-10000736,Carina Double Wide Media Storage Towers in Natural & Black,Office Supplies,Storage,404.9,16.2,0.6554,A
+664,OFF-ST-10000836,"Tenex Trays, Blue",Office Supplies,Storage,144.56,-19.94,0.879,B
+665,OFF-ST-10000872,"Fellowes File Cart, Single Width",Office Supplies,Storage,274.68,-274.68,0.7514,A
+666,OFF-ST-10000876,Eldon Simplefile Box Office,Office Supplies,Storage,9.95,1.0,0.9986,C
+667,OFF-ST-10000922,"Eldon File Cart, Blue",Office Supplies,Storage,342.79,-30.53,0.6979,A
+668,OFF-ST-10000948,"Fellowes Box, Blue",Office Supplies,Storage,88.56,38.31,0.9277,B
+669,OFF-ST-10000988,"Fellowes Folders, Blue",Office Supplies,Storage,142.56,50.16,0.8808,B
+670,OFF-ST-10001025,"Tenex Trays, Single Width",Office Supplies,Storage,97.63,-3.26,0.9177,B
+671,OFF-ST-10001051,"Eldon Shelving, Industrial",Office Supplies,Storage,130.4,32.56,0.8914,B
+672,OFF-ST-10001195,"Smead Box, Wire Frame",Office Supplies,Storage,7.87,-8.51,0.9991,C
+673,OFF-ST-10001213,"Smead Shelving, Industrial",Office Supplies,Storage,88.94,13.82,0.9269,B
+674,OFF-ST-10001214,"Smead Box, Industrial",Office Supplies,Storage,22.5,10.98,0.9914,C
+675,OFF-ST-10001222,"Eldon Shelving, Single Width",Office Supplies,Storage,392.44,-43.6,0.6619,A
+676,OFF-ST-10001255,"Fellowes Trays, Single Width",Office Supplies,Storage,258.39,114.84,0.7667,A
+677,OFF-ST-10001325,Sterilite Officeware Hinged File Box,Office Supplies,Storage,146.72,31.96,0.8754,B
+678,OFF-ST-10001328,"Personal Filing Tote with Lid, Black/Gray",Office Supplies,Storage,15.51,4.34,0.9952,C
+679,OFF-ST-10001342,"Fellowes Trays, Blue",Office Supplies,Storage,95.27,30.95,0.9212,B
+680,OFF-ST-10001346,"Smead File Cart, Industrial",Office Supplies,Storage,171.2,20.52,0.852,B
+681,OFF-ST-10001490,"Hot File 7-Pocket, Floor Stand",Office Supplies,Storage,856.66,107.08,0.4467,A
+682,OFF-ST-10001496,Standard Rollaway File with Lock,Office Supplies,Storage,1297.37,97.3,0.3416,A
+683,OFF-ST-10001554,"Eldon Folders, Industrial",Office Supplies,Storage,34.92,1.02,0.9817,C
+684,OFF-ST-10001558,Acco Perma 4000 Stacking Storage Drawers,Office Supplies,Storage,38.98,-2.44,0.9787,C
+685,OFF-ST-10001562,"Fellowes Box, Industrial",Office Supplies,Storage,60.48,2.97,0.9555,C
+686,OFF-ST-10001590,"Eldon Folders, Blue",Office Supplies,Storage,22.64,0.0,0.9913,C
+687,OFF-ST-10001590,"Tenex Personal Project File with Scoop Front Design, Black",Office Supplies,Storage,40.44,10.51,0.9769,C
+688,OFF-ST-10001646,"Fellowes Box, Wire Frame",Office Supplies,Storage,84.38,33.67,0.9326,B
+689,OFF-ST-10001719,"Tenex Trays, Industrial",Office Supplies,Storage,136.18,-23.03,0.8876,B
+690,OFF-ST-10001837,"SAFCO Mobile Desk Side File, Wire Frame",Office Supplies,Storage,85.52,22.24,0.9302,B
+691,OFF-ST-10001932,Fellowes Staxonsteel Drawer Files,Office Supplies,Storage,579.51,81.13,0.5554,A
+692,OFF-ST-10002172,"Fellowes Trays, Blue",Office Supplies,Storage,143.48,-123.52,0.8802,B
+693,OFF-ST-10002463,"Eldon Trays, Single Width",Office Supplies,Storage,57.6,-9.6,0.9577,C
+694,OFF-ST-10002466,"Smead Box, Blue",Office Supplies,Storage,7.18,2.86,0.9993,C
+695,OFF-ST-10002522,"Tenex Folders, Blue",Office Supplies,Storage,61.92,24.72,0.955,C
+696,OFF-ST-10002554,Tennsco Industrial Shelving,Office Supplies,Storage,244.55,4.89,0.7821,A
+697,OFF-ST-10002574,"Smead Shelving, Blue",Office Supplies,Storage,65.24,0.64,0.9519,C
+698,OFF-ST-10002608,"Eldon Box, Industrial",Office Supplies,Storage,29.0,8.66,0.9865,C
+699,OFF-ST-10002902,"Fellowes Shelving, Blue",Office Supplies,Storage,260.28,78.03,0.7657,A
+700,OFF-ST-10003017,"Tenex Box, Industrial",Office Supplies,Storage,84.9,12.6,0.9312,B
+701,OFF-ST-10003123,Fellowes Bases and Tops For Staxonsteel/High-Stak Systems,Office Supplies,Storage,166.45,39.95,0.8575,B
+702,OFF-ST-10003184,"Eldon Trays, Wire Frame",Office Supplies,Storage,94.08,18.78,0.9232,B
+703,OFF-ST-10003305,"Rogers Box, Blue",Office Supplies,Storage,21.57,-1.95,0.9922,C
+704,OFF-ST-10003414,"Smead Box, Wire Frame",Office Supplies,Storage,9.84,1.26,0.9987,C
+705,OFF-ST-10003446,"Smead Trays, Single Width",Office Supplies,Storage,48.51,15.51,0.9657,C
+706,OFF-ST-10003470,"Tennsco Snap-Together Open Shelving Units, Starter Sets and Add-On Units",Office Supplies,Storage,1117.92,55.9,0.3906,A
+707,OFF-ST-10003547,"Smead Shelving, Blue",Office Supplies,Storage,176.15,66.47,0.8463,B
+708,OFF-ST-10003638,Mobile Personal File Cube,Office Supplies,Storage,93.68,25.29,0.924,B
+709,OFF-ST-10003729,"Tenex Box, Industrial",Office Supplies,Storage,11.32,1.92,0.9979,C
+710,OFF-ST-10003741,"Smead Lockers, Blue",Office Supplies,Storage,79.37,-29.11,0.9406,B
+711,OFF-ST-10003760,"Eldon Trays, Blue",Office Supplies,Storage,63.96,23.0,0.9532,C
+712,OFF-ST-10003810,"Tenex Box, Single Width",Office Supplies,Storage,27.27,-5.04,0.9881,C
+713,OFF-ST-10003837,"Tenex Lockers, Single Width",Office Supplies,Storage,677.88,-24.6,0.5145,A
+714,OFF-ST-10003995,"Eldon File Cart, Single Width",Office Supplies,Storage,575.64,51.09,0.5577,A
+715,OFF-ST-10004035,"Rogers Box, Wire Frame",Office Supplies,Storage,41.47,0.91,0.9758,C
+716,OFF-ST-10004190,"Smead Box, Single Width",Office Supplies,Storage,28.8,6.56,0.9868,C
+717,OFF-ST-10004191,"Tenex Lockers, Blue",Office Supplies,Storage,408.3,-196.02,0.6538,A
+718,OFF-ST-10004325,"Eldon Box, Single Width",Office Supplies,Storage,8.54,2.36,0.9989,C
+719,OFF-ST-10004365,"Fellowes Shelving, Wire Frame",Office Supplies,Storage,141.71,51.17,0.8819,B
+720,OFF-ST-10004608,"Smead Shelving, Industrial",Office Supplies,Storage,187.76,-34.69,0.8337,B
+721,OFF-ST-10004634,"Personal Folder Holder, Ebony",Office Supplies,Storage,11.21,3.36,0.998,C
+722,OFF-ST-10004754,"Fellowes Lockers, Single Width",Office Supplies,Storage,414.72,99.48,0.6454,A
+723,OFF-ST-10004794,"Rogers Shelving, Blue",Office Supplies,Storage,248.52,104.28,0.775,A
+724,OFF-ST-10004835,"Fellowes File Cart, Wire Frame",Office Supplies,Storage,272.76,13.62,0.7537,A
+725,OFF-ST-10004837,"Eldon File Cart, Single Width",Office Supplies,Storage,767.52,45.9,0.4828,A
+726,OFF-ST-10004963,Eldon Gobal File Keepers,Office Supplies,Storage,15.14,0.61,0.9954,C
+727,OFF-STA-10001791,"Stanley Highlighters, Water Color",Office Supplies,Art,35.76,12.12,0.9809,C
+728,OFF-STA-10004484,"Stanley Pens, Water Color",Office Supplies,Art,10.58,-7.42,0.9983,C
+729,OFF-STI-10002716,"Stiletto Box Cutter, Serrated",Office Supplies,Supplies,32.67,15.0,0.9842,C
+730,OFF-STI-10004202,"Stiletto Scissors, Steel",Office Supplies,Supplies,92.04,20.16,0.9247,B
+731,OFF-STO-10004495,"Stockwell Thumb Tacks, Bulk Pack",Office Supplies,Fasteners,24.35,-31.81,0.9907,C
+732,OFF-STO-10004841,"Stockwell Paper Clips, Assorted Sizes",Office Supplies,Fasteners,6.57,-6.81,0.9994,C
+733,OFF-SU-10000062,"Stiletto Scissors, High Speed",Office Supplies,Supplies,169.99,-15.29,0.8534,B
+734,OFF-SU-10000087,"Stiletto Ruler, High Speed",Office Supplies,Supplies,178.56,23.04,0.842,B
+735,OFF-SU-10000294,"Elite Trimmer, Serrated",Office Supplies,Supplies,51.16,18.92,0.9634,C
+736,OFF-SU-10000723,"Kleencut Shears, Steel",Office Supplies,Supplies,184.68,35.04,0.8368,B
+737,OFF-SU-10000877,"Acme Scissors, Easy Grip",Office Supplies,Supplies,81.18,-42.3,0.938,B
+738,OFF-SU-10000979,"Acme Letter Opener, Easy Grip",Office Supplies,Supplies,169.76,74.56,0.8541,B
+739,OFF-SU-10001218,Fiskars Softgrip Scissors,Office Supplies,Supplies,32.94,9.22,0.9838,C
+740,OFF-SU-10001225,Staples,Office Supplies,Supplies,14.72,-3.31,0.9956,C
+741,OFF-SU-10001343,"Elite Scissors, High Speed",Office Supplies,Supplies,45.06,5.4,0.9706,C
+742,OFF-SU-10001442,"Acme Scissors, Steel",Office Supplies,Supplies,39.5,-24.67,0.9781,C
+743,OFF-SU-10001586,"Kleencut Trimmer, Steel",Office Supplies,Supplies,81.66,13.02,0.9374,B
+744,OFF-SU-10001592,"Kleencut Letter Opener, Easy Grip",Office Supplies,Supplies,243.54,68.04,0.7861,A
+745,OFF-SU-10001731,"Acme Letter Opener, Serrated",Office Supplies,Supplies,42.79,-7.34,0.974,C
+746,OFF-SU-10001894,"Elite Scissors, Steel",Office Supplies,Supplies,43.86,11.82,0.9721,C
+747,OFF-SU-10002337,"Elite Trimmer, High Speed",Office Supplies,Supplies,250.02,12.42,0.773,A
+748,OFF-SU-10002388,"Elite Shears, Easy Grip",Office Supplies,Supplies,145.89,17.46,0.8772,B
+749,OFF-SU-10002448,"Stiletto Trimmer, High Speed",Office Supplies,Supplies,115.42,11.48,0.9009,B
+750,OFF-SU-10002466,"Elite Shears, Easy Grip",Office Supplies,Supplies,38.9,-16.9,0.9789,C
+751,OFF-SU-10002544,"Kleencut Box Cutter, Serrated",Office Supplies,Supplies,62.7,13.74,0.9543,C
+752,OFF-SU-10002785,"Fiskars Trimmer, Serrated",Office Supplies,Supplies,117.0,14.04,0.9004,B
+753,OFF-SU-10003098,"Kleencut Scissors, Easy Grip",Office Supplies,Supplies,47.82,12.42,0.9674,C
+754,OFF-SU-10003105,"Fiskars Shears, Steel",Office Supplies,Supplies,84.67,7.51,0.9322,B
+755,OFF-SU-10003115,"Acme Scissors, Serrated",Office Supplies,Supplies,177.12,10.56,0.8456,B
+756,OFF-SU-10003332,"Elite Letter Opener, Steel",Office Supplies,Supplies,43.2,14.88,0.9735,C
+757,OFF-SU-10003632,"Acme Letter Opener, Easy Grip",Office Supplies,Supplies,171.88,34.36,0.8506,B
+758,OFF-SU-10003717,"Stiletto Ruler, Serrated",Office Supplies,Supplies,72.95,-2.44,0.9459,B
+759,OFF-SU-10003719,"Stiletto Scissors, Steel",Office Supplies,Supplies,85.9,26.82,0.9298,B
+760,OFF-SU-10003723,"Elite Shears, High Speed",Office Supplies,Supplies,141.03,28.17,0.8825,B
+761,OFF-SU-10004087,"Elite Scissors, Steel",Office Supplies,Supplies,65.79,14.4,0.9516,C
+762,OFF-SU-10004261,"Fiskars 8"" Scissors, 2/Pack",Office Supplies,Supplies,41.38,4.65,0.9759,C
+763,OFF-SU-10004304,"Elite Letter Opener, Easy Grip",Office Supplies,Supplies,73.71,12.24,0.9453,B
+764,OFF-SU-10004306,"Kleencut Trimmer, Steel",Office Supplies,Supplies,110.24,-7.39,0.9046,B
+765,OFF-SU-10004650,"Acme Scissors, High Speed",Office Supplies,Supplies,67.84,16.96,0.9505,C
+766,OFF-SU-10004655,"Stiletto Trimmer, Steel",Office Supplies,Supplies,56.2,13.48,0.9588,C
+767,OFF-SU-10004771,"Elite Ruler, Easy Grip",Office Supplies,Supplies,41.12,16.4,0.9763,C
+768,OFF-SU-10004846,"Acme Box Cutter, Serrated",Office Supplies,Supplies,62.1,12.42,0.9548,C
+769,OFF-SU-10004899,"Acme Scissors, Easy Grip",Office Supplies,Supplies,36.08,8.64,0.9804,C
+770,OFF-SU-10004932,"Stiletto Ruler, Easy Grip",Office Supplies,Supplies,17.6,-22.88,0.9942,C
+771,OFF-SU-10004938,"Fiskars Trimmer, Steel",Office Supplies,Supplies,166.8,15.0,0.8562,B
+772,OFF-TEN-10000025,"Tenex Lockers, Blue",Office Supplies,Storage,81.66,-69.42,0.937,B
+773,OFF-TEN-10001129,"Tenex Shelving, Blue",Office Supplies,Storage,54.66,2.73,0.96,C
+774,OFF-TEN-10001585,"Tenex Box, Single Width",Office Supplies,Storage,82.65,37.05,0.9357,B
+775,OFF-TEN-10002817,"Tenex Folders, Blue",Office Supplies,Storage,13.93,-17.21,0.9961,C
+776,OFF-TEN-10002835,"Tenex Lockers, Industrial",Office Supplies,Storage,81.85,-65.51,0.9367,B
+777,OFF-WIL-10002233,"Wilson Jones Index Tab, Durable",Office Supplies,Binders,15.9,0.3,0.9952,C
+778,OFF-WIL-10003774,"Wilson Jones Index Tab, Economy",Office Supplies,Binders,6.45,1.65,0.9995,C
+779,OFF-XER-10001429,"Xerox Parchment Paper, Recycled",Office Supplies,Paper,13.17,5.91,0.9966,C
+780,TEC-AC-10000023,"Maxell 74 Minute CD-R Spindle, 50/Pack",Technology,Accessories,83.88,30.2,0.934,B
+781,TEC-AC-10000097,"Belkin Mouse, Programmable",Technology,Accessories,225.12,40.48,0.8003,A
+782,TEC-AC-10000158,Sony 64GB Class 10 Micro SDHC R40 Memory Card,Technology,Accessories,107.97,22.67,0.9077,B
+783,TEC-AC-10000170,"Memorex Keyboard, Programmable",Technology,Accessories,364.2,152.85,0.6821,A
+784,TEC-AC-10000203,"SanDisk Router, Bluetooth",Technology,Accessories,1196.3,574.14,0.3672,A
+785,TEC-AC-10000244,"Memorex Router, USB",Technology,Accessories,821.4,8.2,0.4604,A
+786,TEC-AC-10000269,"Memorex Numeric Keypad, USB",Technology,Accessories,182.4,-106.8,0.839,B
+787,TEC-AC-10000588,"SanDisk Flash Drive, Bluetooth",Technology,Accessories,94.9,7.9,0.9224,B
+788,TEC-AC-10000827,"SanDisk Keyboard, Programmable",Technology,Accessories,497.88,-199.32,0.6122,A
+789,TEC-AC-10000865,"Enermax Keyboard, Bluetooth",Technology,Accessories,333.84,9.96,0.7076,A
+790,TEC-AC-10001056,"Belkin Router, USB",Technology,Accessories,776.88,365.13,0.4765,A
+791,TEC-AC-10001090,"Enermax Mouse, Programmable",Technology,Accessories,208.95,91.8,0.81,B
+792,TEC-AC-10001246,"Enermax Numeric Keypad, Erganomic",Technology,Accessories,78.44,16.44,0.9416,B
+793,TEC-AC-10001341,"Enermax Memory Card, USB",Technology,Accessories,183.36,22.92,0.8375,B
+794,TEC-AC-10001491,"Enermax Flash Drive, Bluetooth",Technology,Accessories,83.04,2.46,0.9353,B
+795,TEC-AC-10001566,"Logitech Router, Erganomic",Technology,Accessories,1715.91,308.7,0.2812,A
+796,TEC-AC-10001590,Dell Slim USB Multimedia Keyboard,Technology,Accessories,75.0,18.0,0.9441,B
+797,TEC-AC-10001735,"Logitech Mouse, Bluetooth",Technology,Accessories,80.52,-45.48,0.9387,B
+798,TEC-AC-10002323,SanDisk Ultra 32 GB MicroSDHC Class 10 Memory Card,Technology,Accessories,70.72,-6.19,0.948,B
+799,TEC-AC-10002335,"Belkin Memory Card, USB",Technology,Accessories,207.04,-16.1,0.8134,B
+800,TEC-AC-10002335,Logitech Media Keyboard K200,Technology,Accessories,209.94,39.89,0.8074,B
+801,TEC-AC-10002348,"Enermax Memory Card, USB",Technology,Accessories,687.6,103.14,0.5061,A
+802,TEC-AC-10002402,Razer Kraken PRO Over Ear PC and Music Headset,Technology,Accessories,239.97,71.99,0.788,A
+803,TEC-AC-10002550,"Memorex 25GB 6X Branded Blu-Ray Recordable Disc, 30/Pack",Technology,Accessories,159.75,11.18,0.8642,B
+804,TEC-AC-10002601,"SanDisk Router, Bluetooth",Technology,Accessories,271.73,-61.57,0.7548,A
+805,TEC-AC-10002649,"Belkin Keyboard, Programmable",Technology,Accessories,226.26,-47.04,0.7994,A
+806,TEC-AC-10002702,"Enermax Keyboard, Bluetooth",Technology,Accessories,44.23,-36.74,0.9712,C
+807,TEC-AC-10002852,"Belkin Memory Card, Erganomic",Technology,Accessories,119.38,-24.8,0.8985,B
+808,TEC-AC-10002884,"Belkin Keyboard, USB",Technology,Accessories,252.27,93.33,0.7709,A
+809,TEC-AC-10003038,Kingston Digital DataTraveler 16GB USB 2.0,Technology,Accessories,17.9,3.4,0.9939,C
+810,TEC-AC-10003081,"Memorex Mouse, USB",Technology,Accessories,75.68,4.48,0.9435,B
+811,TEC-AC-10003116,Memorex Froggy Flash Drive 8 GB,Technology,Accessories,28.4,6.74,0.9873,C
+812,TEC-AC-10003548,"Logitech Flash Drive, Bluetooth",Technology,Accessories,24.41,-4.91,0.9905,C
+813,TEC-AC-10003626,"Enermax Numeric Keypad, Bluetooth",Technology,Accessories,68.8,-41.3,0.9491,B
+814,TEC-AC-10003861,"Enermax Keyboard, Erganomic",Technology,Accessories,243.81,26.73,0.7851,A
+815,TEC-AC-10003927,"Belkin Numeric Keypad, Bluetooth",Technology,Accessories,23.18,1.14,0.9909,C
+816,TEC-AC-10003951,"Logitech Numeric Keypad, USB",Technology,Accessories,98.64,5.52,0.9153,B
+817,TEC-AC-10004171,Razer Kraken 7.1 Surround Sound Over Ear USB Gaming Headset,Technology,Accessories,319.97,95.99,0.7196,A
+818,TEC-AC-10004196,"Belkin Memory Card, USB",Technology,Accessories,230.04,6.9,0.7957,A
+819,TEC-AC-10004252,"SanDisk Mouse, Bluetooth",Technology,Accessories,137.92,-13.88,0.8859,B
+820,TEC-AC-10004334,"Logitech Router, Erganomic",Technology,Accessories,245.13,85.77,0.7811,A
+821,TEC-AC-10004556,"Enermax Memory Card, Programmable",Technology,Accessories,347.67,65.97,0.6923,A
+822,TEC-AC-10004566,"Belkin Mouse, USB",Technology,Accessories,195.19,-48.08,0.829,B
+823,TEC-AC-10004708,Sony 32GB Class 10 Micro SDHC R40 Memory Card,Technology,Accessories,41.9,8.8,0.9751,C
+824,TEC-AC-10004853,"Logitech Memory Card, Programmable",Technology,Accessories,209.76,18.84,0.8082,B
+825,TEC-AC-10004938,"Belkin Mouse, Bluetooth",Technology,Accessories,86.31,-53.85,0.9291,B
+826,TEC-APP-10003032,"Apple Audio Dock, Cordless",Technology,Phones,678.96,129.0,0.5117,A
+827,TEC-APP-10004912,"Apple Speaker Phone, with Caller ID",Technology,Phones,295.92,-259.02,0.7398,A
+828,TEC-BEL-10004950,"Belkin Numeric Keypad, Erganomic",Technology,Accessories,474.0,9.36,0.6182,A
+829,TEC-BRO-10000381,"Brother Fax and Copier, Laser",Technology,Copiers,153.19,-134.09,0.8687,B
+830,TEC-CAN-10001378,"Canon Personal Copier, High-Speed",Technology,Copiers,281.88,76.08,0.748,A
+831,TEC-CAN-10001981,"Canon Ink, High-Speed",Technology,Copiers,145.35,46.5,0.8784,B
+832,TEC-CIS-10001717,"Cisco Smart Phone, with Caller ID",Technology,Phones,196.27,-170.12,0.8274,B
+833,TEC-CIS-10001938,"Cisco Audio Dock, VoIP",Technology,Phones,364.32,142.08,0.6806,A
+834,TEC-CIS-10002153,"Cisco Audio Dock, Cordless",Technology,Phones,184.92,24.03,0.836,B
+835,TEC-CIS-10002565,"Cisco Speaker Phone, Full Size",Technology,Phones,139.77,47.52,0.8831,B
+836,TEC-CIS-10003103,"Cisco Office Telephone, VoIP",Technology,Phones,96.66,-93.54,0.9193,B
+837,TEC-CO-10000263,"Hewlett Fax Machine, Digital",Technology,Copiers,1629.76,594.22,0.3015,A
+838,TEC-CO-10000269,"HP Ink, Laser",Technology,Copiers,347.49,-11.61,0.6937,A
+839,TEC-CO-10000500,"Canon Fax and Copier, High-Speed",Technology,Copiers,322.22,-30.34,0.717,A
+840,TEC-CO-10000556,"HP Wireless Fax, Laser",Technology,Copiers,1080.63,64.8,0.404,A
+841,TEC-CO-10000679,"Hewlett Personal Copier, High-Speed",Technology,Copiers,1282.23,12.69,0.3468,A
+842,TEC-CO-10000915,"Hewlett Ink, High-Speed",Technology,Copiers,195.45,17.21,0.8282,B
+843,TEC-CO-10000967,"HP Fax Machine, Laser",Technology,Copiers,449.91,-90.0,0.6276,A
+844,TEC-CO-10000972,"Sharp Fax and Copier, Digital",Technology,Copiers,302.83,121.09,0.7337,A
+845,TEC-CO-10001001,"HP Fax Machine, Digital",Technology,Copiers,1395.24,150.92,0.3196,A
+846,TEC-CO-10001093,"HP Personal Copier, Digital",Technology,Copiers,247.36,96.16,0.777,A
+847,TEC-CO-10001142,"Brother Ink, Digital",Technology,Copiers,440.82,110.16,0.6348,A
+848,TEC-CO-10001177,"HP Fax and Copier, Color",Technology,Copiers,231.98,43.7,0.7928,A
+849,TEC-CO-10001204,"Sharp Copy Machine, Color",Technology,Copiers,963.36,154.08,0.4288,A
+850,TEC-CO-10001595,"Brother Copy Machine, Color",Technology,Copiers,526.41,188.79,0.5955,A
+851,TEC-CO-10001756,"Canon Personal Copier, Color",Technology,Copiers,287.78,111.86,0.7434,A
+852,TEC-CO-10001893,"HP Wireless Fax, Color",Technology,Copiers,288.36,-25.08,0.7422,A
+853,TEC-CO-10001933,"HP Fax Machine, High-Speed",Technology,Copiers,713.15,-264.85,0.4947,A
+854,TEC-CO-10002065,"Hewlett Copy Machine, Laser",Technology,Copiers,314.92,-153.8,0.7261,A
+855,TEC-CO-10002089,"Brother Personal Copier, Laser",Technology,Copiers,284.83,-81.97,0.7457,A
+856,TEC-CO-10002240,"Canon Copy Machine, High-Speed",Technology,Copiers,781.02,140.58,0.4733,A
+857,TEC-CO-10002434,"Canon Fax and Copier, Laser",Technology,Copiers,381.91,79.57,0.673,A
+858,TEC-CO-10002601,"Brother Fax and Copier, Digital",Technology,Copiers,324.92,-3.88,0.7143,A
+859,TEC-CO-10003204,"HP Fax and Copier, High-Speed",Technology,Copiers,341.5,146.44,0.6993,A
+860,TEC-CO-10003212,"HP Copy Machine, High-Speed",Technology,Copiers,972.81,36.93,0.4248,A
+861,TEC-CO-10003448,"Canon Personal Copier, Laser",Technology,Copiers,128.47,22.84,0.8924,B
+862,TEC-CO-10003800,"Hewlett Wireless Fax, Color",Technology,Copiers,1144.89,-686.97,0.3767,A
+863,TEC-CO-10004171,"Sharp Fax and Copier, Digital",Technology,Copiers,783.55,312.45,0.4669,A
+864,TEC-CO-10004649,"Brother Copy Machine, High-Speed",Technology,Copiers,139.19,-144.09,0.8842,B
+865,TEC-CO-10004981,"Canon Copy Machine, High-Speed",Technology,Copiers,507.66,-78.15,0.606,A
+866,TEC-ENE-10004192,"Enermax Keyboard, Bluetooth",Technology,Accessories,25.04,-18.37,0.9901,C
+867,TEC-EPS-10004171,"Epson Calculator, Red",Technology,Machines,43.56,15.66,0.9728,C
+868,TEC-HEW-10003829,"Hewlett Wireless Fax, High-Speed",Technology,Copiers,2270.34,1112.4,0.1926,A
+869,TEC-HP -10003618,"HP Fax Machine, Digital",Technology,Copiers,599.16,0.0,0.5458,A
+870,TEC-HP -10004012,"HP Personal Copier, Digital",Technology,Copiers,247.86,39.6,0.776,A
+871,TEC-HP -10004971,"HP Wireless Fax, Color",Technology,Copiers,216.99,-499.11,0.803,B
+872,TEC-KON-10001017,"Konica Receipt Printer, White",Technology,Machines,120.66,41.01,0.8975,B
+873,TEC-LOG-10003896,"Logitech Router, Erganomic",Technology,Accessories,245.13,44.1,0.7801,A
+874,TEC-MA-10000122,"Okidata Calculator, Red",Technology,Machines,98.88,21.72,0.9149,B
+875,TEC-MA-10000331,"Okidata Printer, White",Technology,Machines,453.75,-74.79,0.6239,A
+876,TEC-MA-10001279,"Panasonic Calculator, Wireless",Technology,Machines,301.68,5.94,0.7349,A
+877,TEC-MA-10002043,"Epson Receipt Printer, White",Technology,Machines,230.88,99.24,0.7947,A
+878,TEC-MA-10002242,"StarTech Calculator, Durable",Technology,Machines,108.22,-12.02,0.9073,B
+879,TEC-MA-10002267,"Konica Calculator, White",Technology,Machines,50.04,14.49,0.964,C
+880,TEC-MA-10002306,"Epson Phone, White",Technology,Machines,264.6,124.3,0.7635,A
+881,TEC-MA-10002392,"Konica Card Printer, Wireless",Technology,Machines,700.68,350.28,0.5004,A
+882,TEC-MA-10002701,"Konica Inkjet, Durable",Technology,Machines,561.33,212.01,0.5623,A
+883,TEC-MA-10002779,"Panasonic Receipt Printer, Red",Technology,Machines,354.15,173.52,0.6894,A
+884,TEC-MA-10003170,"Konica Calculator, Wireless",Technology,Machines,171.41,64.01,0.8513,B
+885,TEC-MA-10003198,"Konica Phone, White",Technology,Machines,71.91,16.92,0.9468,B
+886,TEC-MA-10003223,"StarTech Inkjet, Durable",Technology,Machines,540.32,5.96,0.5758,A
+887,TEC-MA-10003326,"StarTech Calculator, Durable",Technology,Machines,48.1,-20.06,0.9659,C
+888,TEC-MA-10003356,Panasonic KX MC6040 Color Laser Multifunction Printer,Technology,Machines,269.97,-386.96,0.757,A
+889,TEC-MA-10003998,"Epson Card Printer, Wireless",Technology,Machines,101.97,-234.57,0.9112,B
+890,TEC-MA-10004428,"Panasonic Card Printer, Durable",Technology,Machines,869.7,408.75,0.4396,A
+891,TEC-MA-10004896,"StarTech Phone, White",Technology,Machines,72.93,29.88,0.9462,B
+892,TEC-MA-10004929,"Panasonic Printer, White",Technology,Machines,794.7,174.78,0.4637,A
+893,TEC-MOT-10000554,"Motorola Smart Phone, Full Size",Technology,Phones,3863.88,1159.02,0.0917,A
+894,TEC-MOT-10001196,"Motorola Audio Dock, Cordless",Technology,Phones,352.44,91.62,0.6909,A
+895,TEC-MOT-10002260,"Motorola Office Telephone, Cordless",Technology,Phones,74.61,19.38,0.9444,B
+896,TEC-MOT-10004345,"Motorola Office Telephone, Full Size",Technology,Phones,321.42,-76.02,0.7183,A
+897,TEC-NOK-10001283,"Nokia Smart Phone, Full Size",Technology,Phones,1274.7,140.16,0.352,A
+898,TEC-NOK-10001678,"Nokia Audio Dock, Cordless",Technology,Phones,101.75,-169.63,0.9116,B
+899,TEC-NOK-10004278,"Nokia Signal Booster, Full Size",Technology,Phones,1377.9,289.2,0.3253,A
+900,TEC-OKI-10004464,"Okidata Printer, Red",Technology,Machines,79.69,-183.32,0.94,B
+901,TEC-PAN-10000377,"Panasonic Inkjet, Durable",Technology,Machines,624.42,124.86,0.5357,A
+902,TEC-PAN-10003688,"Panasonic Printer, Wireless",Technology,Machines,532.98,133.2,0.5868,A
+903,TEC-PH-10000018,"Nokia Smart Phone, Full Size",Technology,Phones,2124.5,488.6,0.2102,A
+904,TEC-PH-10000087,"Apple Signal Booster, Cordless",Technology,Phones,334.8,-189.72,0.7063,A
+905,TEC-PH-10000106,"Apple Smart Phone, Full Size",Technology,Phones,850.0,119.0,0.4502,A
+906,TEC-PH-10000169,"Apple Smart Phone, with Caller ID",Technology,Phones,426.04,174.66,0.6419,A
+907,TEC-PH-10000215,Plantronics Cordless Phone Headset with In-line Volume - M214C,Technology,Phones,104.85,28.31,0.9095,B
+908,TEC-PH-10000298,"Nokia Speaker Phone, Cordless",Technology,Phones,453.6,-143.64,0.6257,A
+909,TEC-PH-10000369,HTC One Mini,Technology,Phones,201.58,20.16,0.8217,B
+910,TEC-PH-10000526,Vtech CS6719,Technology,Phones,383.96,38.4,0.6699,A
+911,TEC-PH-10000571,"Apple Audio Dock, with Caller ID",Technology,Phones,333.78,76.74,0.709,A
+912,TEC-PH-10000702,"Square Credit Card Reader, 4 1/2"" x 4 1/2"" x 1"", White",Technology,Phones,7.99,2.7,0.999,C
+913,TEC-PH-10000705,"Apple Headset, Cordless",Technology,Phones,532.77,111.72,0.589,A
+914,TEC-PH-10000923,"Belkin SportFit Armband For iPhone 5s/5c, Fuchsia",Technology,Phones,59.96,21.74,0.956,C
+915,TEC-PH-10001002,"Apple Signal Booster, Full Size",Technology,Phones,551.76,215.16,0.5646,A
+916,TEC-PH-10001163,"Motorola Speaker Phone, Cordless",Technology,Phones,265.26,13.26,0.7603,A
+917,TEC-PH-10001254,Jabra BIZ 2300 Duo QD Duo Corded Headset,Technology,Phones,203.18,15.24,0.8201,B
+918,TEC-PH-10001298,"Motorola Office Telephone, VoIP",Technology,Phones,143.7,10.02,0.8796,B
+919,TEC-PH-10001382,"Apple Office Telephone, Cordless",Technology,Phones,136.26,68.1,0.887,B
+920,TEC-PH-10001580,Logitech Mobile Speakerphone P710e - speaker phone,Technology,Phones,539.92,47.24,0.578,A
+921,TEC-PH-10001677,"Nokia Office Telephone, Full Size",Technology,Phones,132.84,29.22,0.8881,B
+922,TEC-PH-10001712,"Nokia Smart Phone, Full Size",Technology,Phones,848.08,330.72,0.4537,A
+923,TEC-PH-10001921,"Nokia Signal Booster, with Caller ID",Technology,Phones,204.75,-38.25,0.8176,B
+924,TEC-PH-10002042,"Cisco Audio Dock, Full Size",Technology,Phones,550.08,-66.12,0.5691,A
+925,TEC-PH-10002138,"Apple Audio Dock, Cordless",Technology,Phones,339.48,27.12,0.7035,A
+926,TEC-PH-10002296,"Nokia Headset, Full Size",Technology,Phones,223.2,4.41,0.8012,B
+927,TEC-PH-10002312,"Samsung Audio Dock, with Caller ID",Technology,Phones,150.15,-11.7,0.8718,B
+928,TEC-PH-10002564,"Motorola Signal Booster, Full Size",Technology,Phones,173.3,-69.34,0.8492,B
+929,TEC-PH-10002672,"Cisco Smart Phone, Full Size",Technology,Phones,2171.3,390.8,0.2015,A
+930,TEC-PH-10002890,AT&T 17929 Lendline Telephone,Technology,Phones,108.58,-25.33,0.9064,B
+931,TEC-PH-10002923,"Logitech B530 USB Headset - headset - Full size, Binaural",Technology,Phones,88.78,7.77,0.9273,B
+932,TEC-PH-10003072,Panasonic KX-TG9541B DECT 6.0 Digital 2-Line Expandable Cordless Phone With Digital Answering System,Technology,Phones,1349.91,661.46,0.3308,A
+933,TEC-PH-10003102,"Samsung Audio Dock, with Caller ID",Technology,Phones,444.88,17.76,0.6312,A
+934,TEC-PH-10003442,Samsung Replacement EH64AVFWE Premium Headset,Technology,Phones,5.5,1.38,0.9997,C
+935,TEC-PH-10003481,"Apple Office Telephone, Full Size",Technology,Phones,59.91,3.99,0.9563,C
+936,TEC-PH-10003555,Motorola HK250 Universal Bluetooth Headset,Technology,Phones,55.18,-12.41,0.9595,C
+937,TEC-PH-10003652,"Motorola Headset, Cordless",Technology,Phones,412.95,24.75,0.6487,A
+938,TEC-PH-10003800,i.Sound Portable Power - 8000 mAh,Technology,Phones,84.78,-20.14,0.9315,B
+939,TEC-PH-10003823,"Apple Headset, Full Size",Technology,Phones,201.28,64.84,0.8226,B
+940,TEC-PH-10003856,"Motorola Smart Phone, with Caller ID",Technology,Phones,4518.78,632.52,0.0595,A
+941,TEC-PH-10003970,"Cisco Headset, Full Size",Technology,Phones,299.1,107.6,0.7361,A
+942,TEC-PH-10004093,Panasonic Kx-TS550,Technology,Phones,110.38,-20.24,0.9042,B
+943,TEC-PH-10004200,"Motorola Audio Dock, Full Size",Technology,Phones,314.39,48.89,0.7274,A
+944,TEC-PH-10004261,"Nokia Signal Booster, Full Size",Technology,Phones,413.37,115.74,0.6471,A
+945,TEC-PH-10004263,"Cisco Signal Booster, with Caller ID",Technology,Phones,303.66,75.9,0.7324,A
+946,TEC-PH-10004300,"Apple Office Telephone, Cordless",Technology,Phones,245.27,100.79,0.7791,A
+947,TEC-PH-10004327,"Motorola Smart Phone, Full Size",Technology,Phones,3219.9,965.85,0.1193,A
+948,TEC-PH-10004402,"Cisco Headset, with Caller ID",Technology,Phones,707.52,297.12,0.4976,A
+949,TEC-PH-10004404,"Samsung Headset, VoIP",Technology,Phones,146.58,51.3,0.876,B
+950,TEC-PH-10004631,"Cisco Audio Dock, with Caller ID",Technology,Phones,509.8,59.42,0.6039,A
+951,TEC-PH-10004655,"Apple Speaker Phone, Cordless",Technology,Phones,227.07,37.83,0.7985,A
+952,TEC-PH-10004667,Cisco 8x8 Inc. 6753i IP Business Phone System,Technology,Phones,269.98,72.89,0.7559,A
+953,TEC-PH-10004732,"Cisco Office Telephone, Cordless",Technology,Phones,83.31,-48.33,0.935,B
+954,TEC-PH-10004882,"Nokia Office Telephone, VoIP",Technology,Phones,117.4,-5.9,0.9,B
+955,TEC-PH-10004908,Panasonic KX TS3282W Corded phone,Technology,Phones,339.96,42.49,0.7021,A
+956,TEC-PH-10004933,"Samsung Headset, VoIP",Technology,Phones,293.16,123.12,0.741,A
+957,TEC-SAM-10004785,"Samsung Smart Phone, with Caller ID",Technology,Phones,2544.6,1246.8,0.1538,A
+958,TEC-SAN-10001899,"SanDisk Keyboard, Erganomic",Technology,Accessories,31.72,-37.28,0.9846,C
+959,TEC-SHA-10000971,"Sharp Fax Machine, Color",Technology,Copiers,594.18,47.52,0.5482,A
+960,TEC-STA-10003925,"StarTech Card Printer, Durable",Technology,Machines,327.24,81.78,0.7103,A

@@ -1,0 +1,39 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  pipeline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Run analytics pipeline (clean, model, analyse, SQL)
+        run: python run_pipeline.py
+      - name: Check headline KPIs
+        run: |
+          python - <<'PY'
+          import json
+          k = json.load(open("reports/tables/key_metrics.json"))["kpi"]
+          assert round(k["total_sales"]) == 243960, k["total_sales"]
+          assert round(k["total_profit"]) == 28009, k["total_profit"]
+          assert k["orders"] == 979 and k["customers"] == 654
+          print("KPIs match the documented smoke test")
+          PY
+      - name: Validate Power BI project JSON
+        run: |
+          python - <<'PY'
+          import glob, json
+          files = glob.glob("powerbi/**/*.json", recursive=True) + glob.glob("powerbi/**/*.pbir", recursive=True)
+          for f in files:
+              json.load(open(f, encoding="utf-8"))
+          print(f"{len(files)} Power BI JSON files parsed")
+          PY

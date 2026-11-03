@@ -1,0 +1,655 @@
+customer_id,customer_name,segment,first_order_date,last_order_date,total_orders,total_quantity,total_sales,total_profit,recency_days,avg_order_value,r_score,f_score,m_score,rfm_score,rfm_segment,rfm_segment_order,customer_type
+AA-10375,Allen Armold,Consumer,2012-08-28,2013-11-15,2,5,193.52,-77.7,411,96.76,3,3,3,333,Needs Attention,5,Repeat
+AA-10480,Andrew Allen,Consumer,2013-07-18,2013-07-18,1,1,265.17,47.73,531,265.17,3,1,4,314,Needs Attention,5,One-time
+AA-10645,Anna Andreadi,Consumer,2012-02-21,2012-12-14,2,9,285.24,29.4,747,142.62,2,3,4,234,At Risk,7,Repeat
+AB-10015,Aaron Bergman,Consumer,2012-08-21,2013-06-25,2,5,96.27,-44.91,554,48.14,3,3,3,333,Needs Attention,5,Repeat
+AB-10105,Adrian Barton,Consumer,2012-11-07,2014-12-04,2,7,321.12,-152.39,27,160.56,5,3,4,534,Loyal Customers,2,Repeat
+AB-10165,Alan Barnes,Consumer,2012-02-03,2012-02-03,1,7,61.32,9.66,1062,61.32,1,1,2,112,Hibernating / Lost,9,One-time
+AB-10255,Alejandro Ballentine,Home Office,2013-05-07,2013-05-07,1,2,314.39,48.89,603,314.39,2,1,4,214,At Risk,7,One-time
+AB-10600,Ann Blume,Corporate,2014-01-28,2014-03-10,2,6,127.44,-63.06,296,63.72,4,3,3,433,Potential Loyalists,3,Repeat
+AB-255,Alejandro Ballentine,Home Office,2013-11-23,2013-11-23,1,2,66.96,16.5,403,66.96,3,1,2,312,About to Sleep,6,One-time
+AC-10420,Alyssa Crouse,Corporate,2013-08-05,2013-08-05,1,1,12.36,1.23,513,12.36,3,1,1,311,About to Sleep,6,One-time
+AC-10615,Ann Chong,Corporate,2012-09-12,2012-09-12,1,3,414.72,99.48,840,414.72,2,1,4,214,At Risk,7,One-time
+AC-10660,Anna Chung,Consumer,2013-03-18,2013-03-18,1,2,84.78,-20.14,653,84.78,2,1,2,212,Hibernating / Lost,9,One-time
+AF-10885,Art Foster,Consumer,2013-05-15,2013-11-11,2,9,106.71,-0.98,415,53.35,3,3,3,333,Needs Attention,5,Repeat
+AF-870,Art Ferguson,Consumer,2014-12-26,2014-12-26,1,2,17.62,-20.6,5,17.62,5,1,1,511,New / Recent Customers,4,One-time
+AG-10270,Alejandro Grove,Consumer,2011-09-23,2013-08-22,2,10,122.79,47.34,496,61.4,3,3,3,333,Needs Attention,5,Repeat
+AG-10300,Aleksandra Gannaway,Corporate,2013-05-16,2013-05-16,1,7,548.6,-64.04,594,548.6,2,1,5,215,At Risk,7,One-time
+AG-10330,Alex Grayson,Consumer,2011-07-20,2014-07-12,4,14,3739.57,1123.9,172,934.89,4,5,5,455,Champions,1,Repeat
+AG-10495,Andrew Gjertsen,Corporate,2011-11-08,2012-06-08,2,4,103.28,0.17,936,51.64,1,3,3,133,At Risk,7,Repeat
+AG-10675,Anna Gayman,Consumer,2011-09-06,2011-09-06,1,8,331.92,-225.84,1212,331.92,1,1,4,114,At Risk,7,One-time
+AG-10765,Anthony Garverick,Home Office,2013-06-13,2013-06-13,1,6,65.16,12.36,566,65.16,3,1,2,312,About to Sleep,6,One-time
+AG-525,Andy Gerbode,Corporate,2011-06-23,2011-06-23,1,1,79.69,-183.32,1287,79.69,1,1,2,112,Hibernating / Lost,9,One-time
+AG-675,Anna Gayman,Consumer,2011-03-09,2011-03-09,1,2,29.1,7.56,1393,29.1,1,1,1,111,Hibernating / Lost,9,One-time
+AH-10030,Aaron Hawkins,Corporate,2011-12-09,2013-05-28,2,18,396.29,28.97,582,198.14,2,3,4,234,At Risk,7,Repeat
+AH-10075,Adam Hart,Corporate,2014-04-08,2014-04-08,1,3,150.66,54.18,267,150.66,4,1,3,413,New / Recent Customers,4,One-time
+AH-10195,Alan Haines,Corporate,2013-12-09,2013-12-09,1,3,43.56,1.71,387,43.56,3,1,2,312,About to Sleep,6,One-time
+AH-10210,Alan Hwang,Consumer,2013-03-11,2013-04-16,2,6,83.93,10.67,624,41.96,2,3,2,232,At Risk,7,Repeat
+AH-10585,Angele Hood,Consumer,2011-10-26,2011-10-26,1,5,383.96,38.4,1162,383.96,1,1,4,114,At Risk,7,One-time
+AH-195,Alan Haines,Corporate,2012-02-15,2012-02-15,1,2,153.19,-134.09,1050,153.19,1,1,3,113,Hibernating / Lost,9,One-time
+AH-585,Angele Hood,Consumer,2012-04-03,2012-04-03,1,4,39.12,-58.68,1002,39.12,1,1,1,111,Hibernating / Lost,9,One-time
+AI-10855,Arianne Irving,Consumer,2014-10-07,2014-10-07,1,9,74.25,14.04,85,74.25,5,1,2,512,New / Recent Customers,4,One-time
+AJ-10960,Astrea Jones,Consumer,2013-06-13,2013-06-13,1,3,183.36,22.92,566,183.36,3,1,3,313,About to Sleep,6,One-time
+AJ-780,Anthony Jacobs,Corporate,2013-12-18,2013-12-18,1,2,5.31,-4.29,378,5.31,3,1,1,311,About to Sleep,6,One-time
+AJ-960,Astrea Jones,Consumer,2012-08-27,2012-08-27,1,4,2544.6,1246.8,856,2544.6,2,1,5,215,At Risk,7,One-time
+AO-10810,Anthony O'Donnell,Corporate,2012-05-04,2012-05-04,1,3,73.71,12.24,971,73.71,1,1,2,112,Hibernating / Lost,9,One-time
+AP-10720,Anne Pryor,Home Office,2012-05-15,2014-09-16,4,18,2263.47,436.11,106,565.87,5,5,5,555,Champions,1,Repeat
+AP-10915,Arthur Prichep,Consumer,2011-09-29,2011-09-29,1,4,8.72,2.88,1189,8.72,1,1,1,111,Hibernating / Lost,9,One-time
+AR-10345,Alex Russell,Corporate,2014-07-27,2014-07-27,1,2,50.7,10.14,157,50.7,4,1,2,412,New / Recent Customers,4,One-time
+AR-10510,Andrew Roberts,Consumer,2011-12-06,2014-08-18,2,4,103.89,5.76,135,51.94,4,3,3,433,Potential Loyalists,3,Repeat
+AR-10825,Anthony Rawles,Corporate,2014-05-27,2014-05-27,1,3,69.62,-19.78,218,69.62,4,1,2,412,New / Recent Customers,4,One-time
+AR-825,Anthony Rawles,Corporate,2012-03-29,2012-03-29,1,2,1078.08,323.4,1007,1078.08,1,1,5,115,At Risk,7,One-time
+AS-10090,Adam Shillingsburg,Consumer,2014-09-17,2014-09-17,1,2,3.44,-2.76,105,3.44,5,1,1,511,New / Recent Customers,4,One-time
+AS-10225,Alan Schoenberger,Corporate,2013-05-10,2013-05-10,1,1,13.05,0.63,600,13.05,2,1,1,211,Hibernating / Lost,9,One-time
+AS-10285,Alejandro Savely,Corporate,2013-02-15,2014-08-15,2,6,73.86,11.96,138,36.93,4,3,2,432,Potential Loyalists,3,Repeat
+AS-10630,Ann Steele,Home Office,2013-06-26,2013-06-26,1,2,302.83,121.09,553,302.83,3,1,4,314,Needs Attention,5,One-time
+AS-45,Aaron Smayling,Corporate,2014-05-12,2014-05-12,1,1,20.22,-24.78,233,20.22,4,1,1,411,New / Recent Customers,4,One-time
+AS-630,Ann Steele,Home Office,2011-06-20,2011-06-20,1,2,76.48,-175.94,1290,76.48,1,1,2,112,Hibernating / Lost,9,One-time
+AT-10435,Alyssa Tate,Home Office,2011-06-02,2014-12-10,2,3,217.19,72.77,21,108.59,5,3,3,533,Potential Loyalists,3,Repeat
+AT-10735,Annie Thurman,Consumer,2014-06-23,2014-06-23,1,6,319.64,-319.72,191,319.64,4,1,4,414,Potential Loyalists,3,One-time
+AT-735,Annie Thurman,Consumer,2011-01-01,2011-01-01,1,4,66.12,29.64,1460,66.12,1,1,2,112,Hibernating / Lost,9,One-time
+AW-10840,Anthony Witt,Consumer,2014-03-20,2014-03-20,1,1,245.13,85.77,286,245.13,4,1,4,414,Potential Loyalists,3,One-time
+AW-10930,Arthur Wiediger,Home Office,2013-11-19,2013-11-19,1,4,1117.92,55.9,407,1117.92,3,1,5,315,Needs Attention,5,One-time
+AW-840,Anthony Witt,Consumer,2013-05-08,2013-05-08,1,1,146.74,-102.74,602,146.74,2,1,3,213,Hibernating / Lost,9,One-time
+AW-930,Arthur Wiediger,Home Office,2013-11-22,2013-11-22,1,4,357.12,0.0,404,357.12,3,1,4,314,Needs Attention,5,One-time
+AY-555,Andy Yotov,Corporate,2014-03-13,2014-03-13,1,1,145.35,46.5,293,145.35,4,1,3,413,New / Recent Customers,4,One-time
+BB-10990,Barry Blumstein,Corporate,2012-04-15,2012-04-15,1,2,12.8,1.76,990,12.8,1,1,1,111,Hibernating / Lost,9,One-time
+BB-11545,Brenda Bowman,Corporate,2012-11-21,2012-11-21,1,2,1.7,-2.54,770,1.7,2,1,1,211,Hibernating / Lost,9,One-time
+BD-11320,Bill Donatelli,Consumer,2013-04-16,2013-04-16,1,2,1121.57,0.0,624,1121.57,2,1,5,215,At Risk,7,One-time
+BD-11620,Brian DeCherney,Consumer,2012-08-07,2013-03-09,3,8,819.16,137.18,662,273.05,2,5,5,255,Can't Lose Them,8,Repeat
+BD-11635,Brian Derr,Consumer,2012-12-05,2012-12-05,1,5,232.4,78.44,756,232.4,2,1,4,214,At Risk,7,One-time
+BD-11725,Bruce Degenhardt,Consumer,2013-10-21,2014-05-31,2,4,251.25,98.03,214,125.63,4,3,4,434,Loyal Customers,2,Repeat
+BD-11770,Bryan Davis,Consumer,2014-11-26,2014-11-26,1,2,5.35,-1.29,35,5.35,5,1,1,511,New / Recent Customers,4,One-time
+BD-1560,Brendan Dodson,Home Office,2013-03-19,2013-03-19,1,4,96.66,-93.54,652,96.66,2,1,3,213,Hibernating / Lost,9,One-time
+BD-1620,Brian DeCherney,Consumer,2011-11-18,2013-06-30,2,3,77.85,19.65,549,38.92,3,3,2,332,Needs Attention,5,Repeat
+BD-1635,Brian Derr,Consumer,2012-11-13,2013-02-25,2,3,169.34,-177.37,674,84.67,2,3,3,233,At Risk,7,Repeat
+BE-11335,Bill Eplett,Home Office,2012-08-17,2012-08-17,1,4,200.88,62.16,866,200.88,2,1,3,213,Hibernating / Lost,9,One-time
+BF-11005,Barry Franz,Home Office,2011-12-28,2014-11-11,3,11,4614.48,664.4,50,1538.16,5,5,5,555,Champions,1,Repeat
+BF-11080,Bart Folk,Consumer,2014-09-13,2014-11-06,2,11,640.94,-39.77,55,320.47,5,3,5,535,Champions,1,Repeat
+BF-11170,Ben Ferrer,Home Office,2012-06-20,2012-06-20,1,4,439.8,48.36,924,439.8,1,1,4,114,At Risk,7,One-time
+BF-11215,Benjamin Farhat,Home Office,2012-06-06,2013-12-18,2,6,225.75,97.17,378,112.88,3,3,4,334,Loyal Customers,2,Repeat
+BF-11275,Beth Fritzler,Corporate,2011-12-23,2011-12-23,1,1,68.68,1.14,1104,68.68,1,1,2,112,Hibernating / Lost,9,One-time
+BG-11035,Barry Gonzalez,Consumer,2012-09-28,2012-09-28,1,5,412.95,24.75,824,412.95,2,1,4,214,At Risk,7,One-time
+BG-11740,Bruce Geld,Consumer,2013-08-31,2013-08-31,1,5,339.96,42.49,487,339.96,3,1,4,314,Needs Attention,5,One-time
+BH-11710,Brosina Hoffman,Consumer,2014-10-22,2014-12-03,2,5,263.26,103.48,28,131.63,5,3,4,534,Loyal Customers,2,Repeat
+BK-1260,Berenike Kampe,Consumer,2014-08-29,2014-08-29,1,4,89.04,39.96,124,89.04,5,1,2,512,New / Recent Customers,4,One-time
+BM-11140,Becky Martin,Consumer,2013-11-18,2013-11-18,1,5,284.83,-81.97,408,284.83,3,1,4,314,Needs Attention,5,One-time
+BM-11575,Brendan Murry,Corporate,2011-09-02,2011-09-02,1,3,243.81,26.73,1216,243.81,1,1,4,114,At Risk,7,One-time
+BM-11650,Brian Moss,Corporate,2014-06-21,2014-07-30,2,5,267.72,69.0,154,133.86,4,3,4,434,Loyal Customers,2,Repeat
+BM-11785,Bryan Mills,Consumer,2011-08-04,2014-08-14,4,10,1055.76,156.96,139,263.94,4,5,5,455,Champions,1,Repeat
+BM-1785,Bryan Mills,Consumer,2011-04-15,2011-04-15,1,1,39.36,7.86,1356,39.36,1,1,1,111,Hibernating / Lost,9,One-time
+BN-11515,Bradley Nguyen,Consumer,2012-10-05,2014-12-22,2,4,177.08,22.23,9,88.54,5,3,3,533,Potential Loyalists,3,Repeat
+BN-1470,Brad Norvell,Corporate,2013-01-16,2013-01-16,1,2,634.74,215.76,714,634.74,2,1,5,215,At Risk,7,One-time
+BN-1515,Bradley Nguyen,Consumer,2011-09-12,2011-09-12,1,4,51.6,10.8,1206,51.6,1,1,2,112,Hibernating / Lost,9,One-time
+BP-11185,Ben Peterman,Corporate,2011-12-07,2011-12-10,2,4,865.89,316.89,1117,432.95,1,3,5,135,Can't Lose Them,8,Repeat
+BP-11290,Beth Paige,Consumer,2013-11-18,2014-09-22,2,10,1287.84,9.93,100,643.92,5,3,5,535,Champions,1,Repeat
+BP-1230,Benjamin Patterson,Consumer,2012-07-31,2012-07-31,1,1,163.62,40.89,883,163.62,2,1,3,213,Hibernating / Lost,9,One-time
+BS-11380,Bill Stewart,Corporate,2011-02-26,2011-02-26,1,1,11.06,3.2,1404,11.06,1,1,1,111,Hibernating / Lost,9,One-time
+BS-11590,Brendan Sweed,Corporate,2012-10-01,2012-10-01,1,4,235.01,-86.23,821,235.01,2,1,4,214,At Risk,7,One-time
+BS-11665,Brian Stugart,Consumer,2012-10-09,2013-05-28,2,16,2493.67,671.44,582,1246.83,2,3,5,235,Can't Lose Them,8,Repeat
+BS-11755,Bruce Stewart,Consumer,2011-08-03,2012-05-12,2,7,317.78,56.99,963,158.89,1,3,4,134,At Risk,7,Repeat
+BS-11800,Bryan Spruell,Home Office,2014-04-10,2014-04-10,1,3,8.64,4.23,265,8.64,4,1,1,411,New / Recent Customers,4,One-time
+BS-1800,Bryan Spruell,Home Office,2014-12-20,2014-12-20,1,2,14.52,5.04,11,14.52,5,1,1,511,New / Recent Customers,4,One-time
+BT-11305,Beth Thompson,Home Office,2011-11-22,2014-05-08,2,8,233.82,-180.57,237,116.91,4,3,4,434,Loyal Customers,2,Repeat
+BT-11395,Bill Tyler,Corporate,2014-03-25,2014-03-25,1,2,21.84,8.28,281,21.84,4,1,1,411,New / Recent Customers,4,One-time
+BT-11530,Bradley Talbott,Home Office,2013-01-22,2014-11-04,3,8,222.02,10.58,57,74.01,5,5,4,554,Champions,1,Repeat
+BT-11680,Brian Thompson,Consumer,2013-04-22,2014-09-03,3,10,764.59,206.46,119,254.86,5,5,5,555,Champions,1,Repeat
+BT-1395,Bill Tyler,Corporate,2013-04-02,2013-04-02,1,4,51.6,10.8,638,51.6,2,1,2,212,Hibernating / Lost,9,One-time
+BW-11110,Bart Watters,Corporate,2013-09-20,2013-09-20,1,4,131.38,31.78,467,131.38,3,1,3,313,About to Sleep,6,One-time
+BW-11200,Ben Wallace,Consumer,2011-06-26,2011-06-26,1,1,54.96,19.23,1284,54.96,1,1,2,112,Hibernating / Lost,9,One-time
+CA-12265,Christina Anderson,Consumer,2011-01-26,2014-06-06,3,13,1502.11,-246.13,208,500.7,4,5,5,455,Champions,1,Repeat
+CA-12775,Cynthia Arntzen,Consumer,2014-01-18,2014-01-18,1,1,29.55,0.27,347,29.55,3,1,1,311,About to Sleep,6,One-time
+CB-12415,Christy Brittain,Consumer,2012-11-05,2012-11-05,1,3,7.22,-5.53,786,7.22,2,1,1,211,Hibernating / Lost,9,One-time
+CB-12535,Claudia Bergmann,Corporate,2012-01-02,2014-04-03,2,9,362.48,-153.19,272,181.24,4,3,4,434,Loyal Customers,2,Repeat
+CC-12100,Chad Cunningham,Home Office,2012-01-05,2012-01-05,1,4,42.96,8.52,1091,42.96,1,1,2,112,Hibernating / Lost,9,One-time
+CC-12430,Chuck Clark,Home Office,2014-12-25,2014-12-25,1,2,848.08,330.72,6,848.08,5,1,5,515,Potential Loyalists,3,One-time
+CC-12475,Cindy Chapman,Consumer,2012-01-13,2012-06-06,2,9,1190.68,107.88,938,595.34,1,3,5,135,Can't Lose Them,8,Repeat
+CC-12550,Clay Cheatham,Consumer,2011-05-10,2014-12-04,4,16,348.95,64.33,27,87.24,5,5,4,554,Champions,1,Repeat
+CC-12610,Corey Catlett,Corporate,2012-01-13,2014-06-03,4,8,141.69,-10.44,211,35.42,4,5,3,453,Champions,1,Repeat
+CC-12670,Craig Carreira,Consumer,2011-12-23,2013-06-18,2,7,193.66,-45.12,561,96.83,3,3,3,333,Needs Attention,5,Repeat
+CC-12685,Craig Carroll,Consumer,2011-09-18,2012-10-23,3,4,121.77,30.66,799,40.59,2,5,3,253,Can't Lose Them,8,Repeat
+CC-2670,Craig Carreira,Consumer,2013-01-09,2014-04-14,2,3,631.08,119.52,261,315.54,4,3,5,435,Champions,1,Repeat
+CC-2685,Craig Carroll,Consumer,2013-10-09,2013-10-09,1,1,182.37,52.86,448,182.37,3,1,3,313,About to Sleep,6,One-time
+CD-11980,Carol Darley,Consumer,2012-04-24,2012-04-24,1,3,42.79,-7.34,981,42.79,1,1,2,112,Hibernating / Lost,9,One-time
+CD-12280,Christina DeMoss,Consumer,2012-08-14,2012-08-14,1,7,182.7,47.46,869,182.7,2,1,3,213,Hibernating / Lost,9,One-time
+CD-12790,Cynthia Delaney,Home Office,2011-11-29,2013-10-16,2,7,1635.26,595.59,441,817.63,3,3,5,335,Loyal Customers,2,Repeat
+CD-1980,Carol Darley,Consumer,2011-04-22,2014-04-20,2,6,227.34,23.94,255,113.67,4,3,4,434,Loyal Customers,2,Repeat
+CH-2070,Cathy Hwang,Home Office,2013-04-05,2013-04-05,1,2,13.93,-17.21,635,13.93,2,1,1,211,Hibernating / Lost,9,One-time
+CJ-12010,Caroline Jumper,Consumer,2014-06-25,2014-06-25,1,8,95.92,25.9,189,95.92,4,1,3,413,New / Recent Customers,4,One-time
+CK-12205,Chloris Kastensmidt,Consumer,2012-03-28,2014-11-17,2,5,50.47,19.72,44,25.24,5,3,2,532,Potential Loyalists,3,Repeat
+CK-12325,Christine Kargatis,Home Office,2014-10-31,2014-10-31,1,3,47.18,13.52,61,47.18,5,1,2,512,New / Recent Customers,4,One-time
+CK-12760,Cyma Kinney,Corporate,2014-11-04,2014-11-04,1,2,62.7,13.74,57,62.7,5,1,2,512,New / Recent Customers,4,One-time
+CL-12565,Clay Ludtke,Consumer,2011-10-07,2011-10-07,1,3,43.86,11.82,1181,43.86,1,1,2,112,Hibernating / Lost,9,One-time
+CL-12700,Craig Leslie,Home Office,2012-07-27,2013-09-18,3,9,219.84,47.92,469,73.28,3,5,4,354,Loyal Customers,2,Repeat
+CL-2565,Clay Ludtke,Consumer,2014-06-09,2014-06-09,1,2,28.38,8.79,205,28.38,4,1,1,411,New / Recent Customers,4,One-time
+CM-11830,Cari MacIntyre,Corporate,2011-12-13,2014-11-04,3,8,1201.13,402.38,57,400.38,5,5,5,555,Champions,1,Repeat
+CM-11935,Carlos Meador,Consumer,2014-08-28,2014-08-28,1,3,78.12,26.55,125,78.12,4,1,2,412,New / Recent Customers,4,One-time
+CM-12160,Charles McCrossin,Consumer,2014-02-18,2014-02-18,1,3,27.27,-5.04,316,27.27,4,1,1,411,New / Recent Customers,4,One-time
+CM-12655,Corinna Mitchell,Home Office,2012-03-19,2012-03-19,1,4,383.47,-67.67,1017,383.47,1,1,4,114,At Risk,7,One-time
+CM-1830,Cari MacIntyre,Corporate,2013-09-03,2013-09-03,1,2,599.16,0.0,484,599.16,3,1,5,315,Needs Attention,5,One-time
+CM-2655,Corinna Mitchell,Home Office,2012-11-15,2012-11-15,1,1,12.28,-17.81,776,12.28,2,1,1,211,Hibernating / Lost,9,One-time
+CP-12340,Christine Phan,Corporate,2014-07-24,2014-07-24,1,3,13.13,4.27,160,13.13,4,1,1,411,New / Recent Customers,4,One-time
+CP-2085,Cathy Prescott,Corporate,2013-11-09,2013-11-09,1,1,38.55,0.36,417,38.55,3,1,1,311,About to Sleep,6,One-time
+CR-12625,Corey Roper,Home Office,2011-05-24,2013-09-24,2,4,859.54,118.28,463,429.77,3,3,5,335,Loyal Customers,2,Repeat
+CR-12730,Craig Reiter,Consumer,2012-09-03,2012-09-03,1,2,10.75,-2.53,849,10.75,2,1,1,211,Hibernating / Lost,9,One-time
+CR-12820,Cyra Reiten,Home Office,2012-09-15,2013-06-17,2,7,564.12,135.9,562,282.06,3,3,5,335,Loyal Customers,2,Repeat
+CR-2625,Corey Roper,Home Office,2014-08-14,2014-08-14,1,8,3498.72,594.72,139,3498.72,4,1,5,415,Potential Loyalists,3,One-time
+CS-11845,Cari Sayre,Corporate,2012-09-19,2013-06-04,2,9,422.36,-65.08,575,211.18,2,3,4,234,At Risk,7,Repeat
+CS-11860,Cari Schnelling,Consumer,2013-10-30,2013-10-30,1,2,71.28,4.96,427,71.28,3,1,2,312,About to Sleep,6,One-time
+CS-11950,Carlos Soltero,Consumer,2012-11-28,2012-11-28,1,2,27.6,6.3,763,27.6,2,1,1,211,Hibernating / Lost,9,One-time
+CS-12130,Chad Sievert,Consumer,2013-09-17,2014-09-19,2,10,1667.59,-24.77,103,833.8,5,3,5,535,Champions,1,Repeat
+CS-12460,Chuck Sachs,Consumer,2012-07-04,2014-06-27,2,5,423.0,127.86,187,211.5,4,3,4,434,Loyal Customers,2,Repeat
+CS-1845,Cari Sayre,Corporate,2012-09-06,2012-09-06,1,4,92.04,20.16,846,92.04,2,1,2,212,Hibernating / Lost,9,One-time
+CS-1860,Cari Schnelling,Consumer,2013-12-20,2013-12-20,1,1,198.39,97.2,376,198.39,3,1,3,313,About to Sleep,6,One-time
+CV-12805,Cynthia Voltz,Corporate,2013-05-10,2013-05-10,1,6,856.66,107.08,600,856.66,2,1,5,215,At Risk,7,One-time
+DA-13450,Dianna Arnett,Home Office,2012-11-12,2012-11-12,1,2,7.87,-8.51,779,7.87,2,1,1,211,Hibernating / Lost,9,One-time
+DB-12910,Daniel Byrd,Home Office,2012-06-23,2012-06-23,1,1,18.05,-2.11,921,18.05,2,1,1,211,Hibernating / Lost,9,One-time
+DB-12970,Darren Budd,Corporate,2011-03-14,2014-05-28,2,12,257.92,17.26,217,128.96,4,3,4,434,Loyal Customers,2,Repeat
+DB-13060,Dave Brooks,Consumer,2014-11-14,2014-11-14,1,2,288.36,-25.08,47,288.36,5,1,4,514,Potential Loyalists,3,One-time
+DB-13120,David Bremer,Corporate,2012-05-01,2012-05-01,1,3,41.38,4.65,974,41.38,1,1,2,112,Hibernating / Lost,9,One-time
+DB-13210,Dean Braden,Consumer,2013-08-14,2014-12-10,5,15,255.96,-15.21,21,51.19,5,5,4,554,Champions,1,Repeat
+DB-13270,Deborah Brumfield,Home Office,2014-11-28,2014-11-28,1,3,21.7,-5.75,33,21.7,5,1,1,511,New / Recent Customers,4,One-time
+DB-13555,Dorothy Badders,Corporate,2014-02-28,2014-02-28,1,5,204.66,-15.99,306,204.66,4,1,3,413,New / Recent Customers,4,One-time
+DB-13615,Doug Bickford,Consumer,2012-06-02,2012-06-02,1,6,250.02,12.42,942,250.02,1,1,4,114,At Risk,7,One-time
+DB-13660,Duane Benoit,Consumer,2011-10-26,2011-10-26,1,3,347.49,-11.61,1162,347.49,1,1,4,114,At Risk,7,One-time
+DC-12850,Dan Campbell,Consumer,2013-05-15,2013-05-15,1,8,45.96,-42.36,595,45.96,2,1,2,212,Hibernating / Lost,9,One-time
+DC-13285,Debra Catini,Consumer,2012-12-27,2012-12-27,1,4,27.36,5.64,734,27.36,2,1,1,211,Hibernating / Lost,9,One-time
+DF-13135,David Flashing,Consumer,2013-09-21,2013-09-21,1,1,44.93,12.98,466,44.93,3,1,2,312,About to Sleep,6,One-time
+DG-13300,Deirdre Greer,Corporate,2014-11-17,2014-11-17,1,1,7.18,2.86,44,7.18,5,1,1,511,New / Recent Customers,4,One-time
+DH-13075,Dave Hallsten,Corporate,2011-03-23,2013-12-16,2,6,535.8,-66.09,380,267.9,3,3,5,335,Loyal Customers,2,Repeat
+DH-3075,Dave Hallsten,Corporate,2013-12-19,2013-12-19,1,4,207.12,37.2,377,207.12,3,1,3,313,About to Sleep,6,One-time
+DH-3675,Duane Huffman,Home Office,2011-08-16,2011-08-16,1,2,26.22,1.8,1233,26.22,1,1,1,111,Hibernating / Lost,9,One-time
+DJ-13420,Denny Joy,Corporate,2012-01-12,2013-09-13,2,13,206.11,-131.95,474,103.05,3,3,3,333,Needs Attention,5,Repeat
+DJ-13630,Doug Jacobs,Consumer,2011-11-21,2014-12-19,2,5,234.62,96.44,12,117.31,5,3,4,534,Loyal Customers,2,Repeat
+DK-12835,Damala Kotsonis,Corporate,2014-10-22,2014-10-22,1,2,28.4,6.74,70,28.4,5,1,1,511,New / Recent Customers,4,One-time
+DK-13150,David Kendrick,Corporate,2013-04-10,2013-04-10,1,4,18.13,-3.47,630,18.13,2,1,1,211,Hibernating / Lost,9,One-time
+DK-13225,Dean Katz,Corporate,2014-09-12,2014-09-12,1,2,81.66,13.02,110,81.66,5,1,2,512,New / Recent Customers,4,One-time
+DK-3150,David Kendrick,Corporate,2014-11-04,2014-11-04,1,2,78.0,9.36,57,78.0,5,1,2,512,New / Recent Customers,4,One-time
+DL-12865,Dan Lawera,Consumer,2014-11-04,2014-11-04,1,2,95.22,16.14,57,95.22,5,1,2,512,New / Recent Customers,4,One-time
+DL-12925,Daniel Lacy,Consumer,2012-05-24,2014-11-04,3,21,197.78,28.79,57,65.93,5,5,3,553,Champions,1,Repeat
+DL-13315,Delfina Latchford,Consumer,2014-12-13,2014-12-13,1,7,311.01,102.48,18,311.01,5,1,4,514,Potential Loyalists,3,One-time
+DL-13330,Denise Leinenbach,Consumer,2011-08-03,2012-10-11,2,5,80.95,3.01,811,40.48,2,3,2,232,At Risk,7,Repeat
+DL-13495,Dionis Lloyd,Corporate,2014-10-16,2014-10-16,1,5,152.65,70.22,76,152.65,5,1,3,513,New / Recent Customers,4,One-time
+DL-2925,Daniel Lacy,Consumer,2013-01-14,2013-01-14,1,6,47.9,-76.96,716,47.9,2,1,2,212,Hibernating / Lost,9,One-time
+DM-12955,Dario Medina,Corporate,2012-04-22,2012-04-22,1,2,36.08,8.64,983,36.08,1,1,1,111,Hibernating / Lost,9,One-time
+DM-13015,Darrin Martin,Consumer,2013-05-06,2014-12-09,2,5,338.79,23.0,22,169.4,5,3,4,534,Loyal Customers,2,Repeat
+DN-13690,Duane Noonan,Consumer,2014-03-12,2014-03-12,1,3,449.91,-90.0,294,449.91,4,1,4,414,Potential Loyalists,3,One-time
+DO-13435,Denny Ordway,Consumer,2012-08-10,2012-08-10,1,4,75.68,4.48,873,75.68,2,1,2,212,Hibernating / Lost,9,One-time
+DO-3435,Denny Ordway,Consumer,2011-09-21,2011-09-21,1,10,1377.9,289.2,1197,1377.9,1,1,5,115,At Risk,7,One-time
+DP-13105,Dave Poirier,Corporate,2012-10-03,2012-10-03,1,4,137.92,-13.88,819,137.92,2,1,3,213,Hibernating / Lost,9,One-time
+DP-13165,David Philippe,Consumer,2011-05-27,2011-05-27,1,6,44.1,13.5,1314,44.1,1,1,2,112,Hibernating / Lost,9,One-time
+DP-13390,Dennis Pardue,Home Office,2012-11-02,2012-11-02,1,7,467.32,219.52,789,467.32,2,1,4,214,At Risk,7,One-time
+DP-3105,Dave Poirier,Corporate,2011-08-05,2011-08-05,1,2,247.86,39.6,1244,247.86,1,1,4,114,At Risk,7,One-time
+DR-12940,Daniel Raglin,Home Office,2013-07-18,2013-07-18,1,2,90.76,38.08,531,90.76,3,1,2,312,About to Sleep,6,One-time
+DS-13180,David Smith,Corporate,2012-08-21,2013-11-29,2,14,599.07,37.19,397,299.54,3,3,5,335,Loyal Customers,2,Repeat
+DS-3030,Darrin Sayre,Home Office,2011-08-18,2011-08-18,1,1,7.8,1.23,1231,7.8,1,1,1,111,Hibernating / Lost,9,One-time
+DS-3180,David Smith,Corporate,2014-10-21,2014-10-21,1,2,7.42,-2.6,71,7.42,5,1,1,511,New / Recent Customers,4,One-time
+DV-13045,Darrin Van Huff,Corporate,2011-08-22,2011-08-22,1,7,1395.24,150.92,1227,1395.24,1,1,5,115,At Risk,7,One-time
+DV-13465,Dianna Vittorini,Consumer,2012-11-09,2014-06-24,2,8,343.43,26.61,190,171.72,4,3,4,434,Loyal Customers,2,Repeat
+DV-3465,Dianna Vittorini,Consumer,2014-12-18,2014-12-18,1,2,532.98,133.2,13,532.98,5,1,5,515,Potential Loyalists,3,One-time
+DW-13195,David Wiener,Corporate,2013-09-21,2014-08-20,2,5,243.77,12.86,133,121.89,4,3,4,434,Loyal Customers,2,Repeat
+DW-13540,Don Weiss,Consumer,2014-09-24,2014-11-28,2,6,148.44,22.53,33,74.22,5,3,3,533,Potential Loyalists,3,Repeat
+DW-13585,Dorothy Wardle,Corporate,2014-05-24,2014-05-24,1,1,14.04,5.88,221,14.04,4,1,1,411,New / Recent Customers,4,One-time
+DW-3480,Dianna Wilson,Home Office,2012-02-23,2013-08-24,2,7,2281.41,1115.82,494,1140.71,3,3,5,335,Loyal Customers,2,Repeat
+Dl-13600,Dorris liebe,Corporate,2012-03-10,2012-03-10,1,4,55.92,27.96,1026,55.92,1,1,2,112,Hibernating / Lost,9,One-time
+Dp-13240,Dean percer,Home Office,2011-10-11,2013-11-17,2,14,97.37,30.2,409,48.68,3,3,3,333,Needs Attention,5,Repeat
+EB-13870,Emily Burns,Consumer,2014-12-16,2014-12-16,1,2,37.86,16.98,15,37.86,5,1,1,511,New / Recent Customers,4,One-time
+EB-13975,Erica Bern,Corporate,2012-02-04,2012-02-04,1,4,94.9,7.9,1061,94.9,1,1,2,112,Hibernating / Lost,9,One-time
+EB-3930,Eric Barreto,Consumer,2014-12-24,2014-12-24,1,1,43.56,15.66,7,43.56,5,1,2,512,New / Recent Customers,4,One-time
+EB-4110,Eugene Barchas,Consumer,2014-07-15,2014-07-15,1,2,18.54,6.48,169,18.54,4,1,1,411,New / Recent Customers,4,One-time
+EC-14050,Erin Creighton,Consumer,2012-10-27,2012-10-27,1,4,22.46,-0.42,795,22.46,2,1,1,211,Hibernating / Lost,9,One-time
+ED-13885,Emily Ducich,Home Office,2011-08-09,2013-09-25,2,10,343.1,-20.74,462,171.55,3,3,4,334,Loyal Customers,2,Repeat
+ED-3885,Emily Ducich,Home Office,2014-11-05,2014-11-05,1,1,13.17,5.91,56,13.17,5,1,1,511,New / Recent Customers,4,One-time
+EG-3900,Emily Grady,Consumer,2013-12-26,2013-12-26,1,1,25.04,-18.37,370,25.04,3,1,1,311,About to Sleep,6,One-time
+EH-13765,Edward Hooks,Corporate,2011-01-17,2013-05-03,2,6,108.12,48.26,607,54.06,2,3,3,233,At Risk,7,Repeat
+EH-13990,Erica Hackney,Consumer,2011-03-28,2011-05-23,2,5,34.7,-15.15,1318,17.35,1,3,1,131,Hibernating / Lost,9,Repeat
+EH-14005,Erica Hernandez,Home Office,2011-11-21,2011-11-21,1,4,30.48,11.84,1136,30.48,1,1,1,111,Hibernating / Lost,9,One-time
+EH-14125,Eugene Hildebrand,Home Office,2014-01-31,2014-01-31,1,7,12.74,5.73,334,12.74,4,1,1,411,New / Recent Customers,4,One-time
+EJ-13720,Ed Jacobs,Consumer,2011-12-16,2011-12-16,1,2,56.57,-74.95,1111,56.57,1,1,2,112,Hibernating / Lost,9,One-time
+EJ-14155,Eva Jacobs,Consumer,2013-10-04,2014-11-27,3,9,252.64,-10.79,34,84.21,5,5,4,554,Champions,1,Repeat
+EK-13795,Eileen Kiefer,Home Office,2012-11-29,2012-11-29,1,2,56.3,15.76,762,56.3,2,1,2,212,Hibernating / Lost,9,One-time
+EL-3735,Ed Ludwig,Home Office,2013-10-22,2013-10-22,1,2,98.4,42.3,435,98.4,3,1,3,313,About to Sleep,6,One-time
+EM-13960,Eric Murdock,Consumer,2013-09-25,2014-12-15,2,5,65.0,-34.4,16,32.5,5,3,2,532,Potential Loyalists,3,Repeat
+EM-14065,Erin Mull,Consumer,2012-10-09,2014-11-14,3,4,91.13,32.0,47,30.38,5,5,2,552,Loyal Customers,2,Repeat
+EM-14095,Eudokia Martin,Corporate,2011-07-27,2011-07-27,1,2,173.3,-69.34,1253,173.3,1,1,3,113,Hibernating / Lost,9,One-time
+EM-14140,Eugene Moren,Home Office,2011-05-21,2014-11-15,3,10,956.57,170.81,46,318.86,5,5,5,555,Champions,1,Repeat
+EM-14200,Evan Minnotte,Home Office,2011-05-04,2011-05-04,1,4,34.92,10.8,1337,34.92,1,1,1,111,Hibernating / Lost,9,One-time
+EN-13780,Edward Nazzal,Consumer,2012-05-30,2012-05-30,1,2,160.32,44.89,945,160.32,1,1,3,113,Hibernating / Lost,9,One-time
+ES-14020,Erica Smith,Consumer,2013-06-12,2013-06-12,1,3,239.97,71.99,567,239.97,3,1,4,314,Needs Attention,5,One-time
+FH-4350,Fred Harton,Consumer,2014-04-09,2014-04-09,1,1,15.42,-21.09,266,15.42,4,1,1,411,New / Recent Customers,4,One-time
+FM-14215,Filia McAdams,Corporate,2011-03-11,2014-05-27,4,15,1222.73,286.07,218,305.68,4,5,5,455,Champions,1,Repeat
+FM-14290,Frank Merwin,Home Office,2013-06-07,2013-06-07,1,8,97.2,0.0,572,97.2,2,1,3,213,Hibernating / Lost,9,One-time
+FM-14380,Fred McMath,Consumer,2011-06-22,2013-12-10,2,5,130.36,56.58,386,65.18,3,3,3,333,Needs Attention,5,Repeat
+FO-14305,Frank Olsen,Consumer,2014-03-13,2014-12-04,3,8,328.55,-120.75,27,109.52,5,5,4,554,Champions,1,Repeat
+FP-14320,Frank Preis,Consumer,2011-06-29,2011-06-29,1,3,166.66,-26.12,1281,166.66,1,1,3,113,Hibernating / Lost,9,One-time
+GB-14530,George Bell,Corporate,2012-09-18,2014-03-12,2,6,42.0,-12.63,294,21.0,4,3,2,432,Potential Loyalists,3,Repeat
+GB-14575,Giulietta Baptist,Consumer,2012-09-21,2012-09-21,1,2,14.6,6.86,831,14.6,2,1,1,211,Hibernating / Lost,9,One-time
+GG-14650,Greg Guthrie,Corporate,2011-03-25,2014-10-06,3,13,958.72,-40.69,86,319.57,5,5,5,555,Champions,1,Repeat
+GH-14410,Gary Hansen,Home Office,2014-02-18,2014-02-18,1,5,166.45,39.95,316,166.45,4,1,3,413,New / Recent Customers,4,One-time
+GH-14425,Gary Hwang,Consumer,2011-06-17,2014-01-16,3,8,3334.54,1085.06,349,1111.51,3,5,5,355,Loyal Customers,2,Repeat
+GH-14485,Gene Hale,Corporate,2013-05-30,2013-05-30,1,7,616.3,20.44,580,616.3,2,1,5,215,At Risk,7,One-time
+GH-4425,Gary Hwang,Consumer,2012-09-06,2012-09-06,1,1,127.47,1.26,846,127.47,2,1,3,213,Hibernating / Lost,9,One-time
+GM-14455,Gary Mitchum,Home Office,2014-08-07,2014-08-07,1,6,227.88,68.36,146,227.88,4,1,4,414,Potential Loyalists,3,One-time
+GM-14500,Gene McClure,Consumer,2011-08-09,2012-10-22,2,2,15.93,3.69,800,7.97,2,3,1,231,Hibernating / Lost,9,Repeat
+GM-14680,Greg Matthias,Consumer,2012-03-05,2012-03-05,1,1,409.24,118.21,1031,409.24,1,1,4,114,At Risk,7,One-time
+GM-14695,Greg Maxwell,Corporate,2011-04-29,2014-05-07,2,11,235.55,88.96,238,117.78,4,3,4,434,Loyal Customers,2,Repeat
+GM-4500,Gene McClure,Consumer,2013-12-25,2013-12-25,1,1,197.49,17.76,371,197.49,3,1,3,313,About to Sleep,6,One-time
+GP-14740,Guy Phonely,Corporate,2012-01-11,2012-01-11,1,2,113.76,1.08,1085,113.76,1,1,3,113,Hibernating / Lost,9,One-time
+GP-4740,Guy Phonely,Corporate,2012-05-11,2012-05-11,1,4,76.26,11.46,964,76.26,1,1,2,112,Hibernating / Lost,9,One-time
+GR-14560,Georgia Rosenberg,Corporate,2012-06-20,2012-06-20,1,3,6.95,-0.37,924,6.95,1,1,1,111,Hibernating / Lost,9,One-time
+GT-14635,Grant Thornton,Corporate,2014-11-05,2014-11-05,1,2,167.44,14.65,56,167.44,5,1,3,513,New / Recent Customers,4,One-time
+GT-14710,Greg Tran,Consumer,2011-05-23,2014-10-22,6,25,4534.36,61.54,70,755.73,5,5,5,555,Champions,1,Repeat
+GT-14755,Guy Thornton,Consumer,2011-08-11,2013-11-25,2,9,416.99,60.29,401,208.49,3,3,4,334,Loyal Customers,2,Repeat
+HA-14905,Helen Abelman,Consumer,2012-11-12,2013-09-21,3,16,932.25,197.03,466,310.75,3,5,5,355,Loyal Customers,2,Repeat
+HD-14785,Harold Dahlen,Home Office,2011-09-27,2014-02-03,2,5,106.8,3.66,331,53.4,4,3,3,433,Potential Loyalists,3,Repeat
+HD-4785,Harold Dahlen,Home Office,2013-09-18,2013-09-18,1,1,28.41,13.92,469,28.41,3,1,1,311,About to Sleep,6,One-time
+HE-14800,Harold Engle,Corporate,2012-11-22,2013-06-26,4,14,393.45,43.73,553,98.36,3,5,4,354,Loyal Customers,2,Repeat
+HF-14995,Herbert Flentye,Consumer,2011-09-21,2013-11-09,4,17,732.94,-156.91,417,183.23,3,5,5,355,Loyal Customers,2,Repeat
+HG-14845,Harry Greene,Consumer,2012-10-23,2012-10-23,1,1,84.75,7.62,799,84.75,2,1,2,212,Hibernating / Lost,9,One-time
+HG-14965,Henry Goldwyn,Corporate,2013-07-12,2014-11-05,2,7,311.05,30.02,56,155.53,5,3,4,534,Loyal Customers,2,Repeat
+HG-15025,Hunter Glantz,Consumer,2012-09-15,2012-09-15,1,2,51.16,18.92,837,51.16,2,1,2,212,Hibernating / Lost,9,One-time
+HG-5025,Hunter Glantz,Consumer,2011-11-04,2011-11-04,1,2,97.68,11.7,1153,97.68,1,1,3,113,Hibernating / Lost,9,One-time
+HH-15010,Hilary Holden,Corporate,2012-10-29,2012-10-29,1,5,254.85,30.45,793,254.85,2,1,4,214,At Risk,7,One-time
+HJ-14875,Heather Jas,Home Office,2012-08-25,2014-07-18,2,7,234.29,82.13,166,117.14,4,3,4,434,Loyal Customers,2,Repeat
+HJ-4875,Heather Jas,Home Office,2011-09-13,2011-09-13,1,2,93.18,13.92,1205,93.18,1,1,2,112,Hibernating / Lost,9,One-time
+HK-14890,Heather Kirkland,Corporate,2014-02-11,2014-08-21,2,5,611.9,5.63,132,305.95,4,3,5,435,Champions,1,Repeat
+HM-14980,Henry MacAllister,Consumer,2014-04-12,2014-04-12,1,8,20.99,2.36,263,20.99,4,1,1,411,New / Recent Customers,4,One-time
+HP-14815,Harold Pawlan,Home Office,2014-01-24,2014-01-24,1,2,4.94,-3.62,341,4.94,3,1,1,311,About to Sleep,6,One-time
+HW-14935,Helen Wasserman,Corporate,2012-12-28,2012-12-28,1,3,440.82,110.16,733,440.82,2,1,4,214,At Risk,7,One-time
+IM-15070,Irene Maddox,Consumer,2013-02-20,2013-11-09,2,11,799.93,-276.98,417,399.97,3,3,5,335,Loyal Customers,2,Repeat
+JA-15970,Joseph Airdo,Consumer,2013-09-02,2013-09-02,1,2,11.96,2.99,485,11.96,3,1,1,311,About to Sleep,6,One-time
+JB-16000,Joy Bell-,Consumer,2012-11-14,2013-01-29,2,7,3949.38,1184.67,701,1974.69,2,3,5,235,Can't Lose Them,8,Repeat
+JB-16045,Julia Barnett,Home Office,2012-11-12,2012-11-12,1,7,175.35,10.5,779,175.35,2,1,3,213,Hibernating / Lost,9,One-time
+JB-6000,Joy Bell-,Consumer,2014-05-28,2014-05-28,1,4,41.04,10.2,217,41.04,4,1,1,411,New / Recent Customers,4,One-time
+JC-15775,John Castell,Consumer,2012-08-07,2014-07-26,2,5,237.23,-29.12,158,118.62,4,3,4,434,Loyal Customers,2,Repeat
+JC-16105,Julie Creighton,Corporate,2011-02-24,2014-05-15,2,8,2224.41,127.47,230,1112.2,4,3,5,435,Champions,1,Repeat
+JD-15895,Jonathan Doherty,Corporate,2013-08-15,2013-08-15,1,4,118.48,10.64,503,118.48,3,1,3,313,About to Sleep,6,One-time
+JD-16060,Julia Dunbar,Consumer,2013-05-27,2014-03-06,2,6,452.78,20.29,300,226.39,4,3,4,434,Loyal Customers,2,Repeat
+JE-15475,Jeremy Ellison,Consumer,2012-03-05,2012-03-05,1,3,119.13,6.72,1031,119.13,1,1,3,113,Hibernating / Lost,9,One-time
+JE-15610,Jim Epp,Corporate,2012-10-23,2012-10-23,1,4,245.27,100.79,799,245.27,2,1,4,214,At Risk,7,One-time
+JE-15715,Joe Elijah,Consumer,2012-06-25,2012-06-25,1,5,157.82,-54.14,919,157.82,2,1,3,213,Hibernating / Lost,9,One-time
+JE-15745,Joel Eaton,Consumer,2012-04-26,2014-04-09,3,6,1033.25,364.49,266,344.42,4,5,5,455,Champions,1,Repeat
+JE-5610,Jim Epp,Corporate,2014-07-09,2014-07-09,1,4,43.8,9.6,175,43.8,4,1,2,412,New / Recent Customers,4,One-time
+JF-15190,Jamie Frazer,Consumer,2014-04-03,2014-12-03,3,7,83.01,9.68,28,27.67,5,5,2,552,Loyal Customers,2,Repeat
+JF-15415,Jennifer Ferguson,Consumer,2012-08-23,2014-12-29,3,12,326.37,28.98,2,108.79,5,5,4,554,Champions,1,Repeat
+JF-15565,Jill Fjeld,Consumer,2011-08-15,2014-03-04,3,13,621.54,122.52,302,207.18,4,5,5,455,Champions,1,Repeat
+JF-5295,Jason Fortune-,Consumer,2012-05-23,2012-05-23,1,6,174.96,50.58,952,174.96,1,1,3,113,Hibernating / Lost,9,One-time
+JF-5355,Jay Fein,Consumer,2012-08-24,2012-08-24,1,2,21.36,-17.1,859,21.36,2,1,1,211,Hibernating / Lost,9,One-time
+JG-15115,Jack Garza,Consumer,2013-11-06,2013-11-06,1,5,163.2,45.6,420,163.2,3,1,3,313,About to Sleep,6,One-time
+JG-5115,Jack Garza,Consumer,2014-12-26,2014-12-26,1,4,30.62,-29.14,5,30.62,5,1,1,511,New / Recent Customers,4,One-time
+JH-15430,Jennifer Halladay,Consumer,2011-02-25,2011-02-25,1,4,32.9,11.1,1405,32.9,1,1,1,111,Hibernating / Lost,9,One-time
+JH-15820,John Huston,Consumer,2012-09-03,2013-09-05,2,11,219.64,97.75,482,109.82,3,3,4,334,Loyal Customers,2,Repeat
+JH-15910,Jonathan Howell,Consumer,2013-07-11,2013-07-11,1,7,2888.76,173.25,538,2888.76,3,1,5,315,Needs Attention,5,One-time
+JH-15985,Joseph Holt,Consumer,2011-01-01,2013-08-13,2,7,248.14,55.84,505,124.07,3,3,4,334,Loyal Customers,2,Repeat
+JH-5985,Joseph Holt,Consumer,2014-08-01,2014-08-01,1,2,33.18,10.92,152,33.18,4,1,1,411,New / Recent Customers,4,One-time
+JJ-15445,Jennifer Jackson,Consumer,2011-09-02,2012-11-22,2,5,1266.34,303.02,769,633.17,2,3,5,235,Can't Lose Them,8,Repeat
+JJ-15760,Joel Jenkins,Home Office,2011-10-13,2012-05-24,2,6,491.86,-15.38,951,245.93,1,3,4,134,At Risk,7,Repeat
+JJ-5760,Joel Jenkins,Home Office,2013-08-27,2013-08-27,1,1,13.26,6.09,491,13.26,3,1,1,311,About to Sleep,6,One-time
+JK-15205,Jamie Kunitz,Consumer,2014-07-14,2014-07-14,1,3,366.12,84.15,170,366.12,4,1,4,414,Potential Loyalists,3,One-time
+JK-15325,Jason Klamczynski,Corporate,2012-01-31,2012-02-16,2,10,166.15,44.71,1049,83.08,1,3,3,133,At Risk,7,Repeat
+JK-15370,Jay Kimmel,Consumer,2013-11-26,2013-11-26,1,7,73.36,19.81,400,73.36,3,1,2,312,About to Sleep,6,One-time
+JK-15625,Jim Karlsson,Consumer,2012-08-07,2014-08-29,3,17,670.84,217.98,124,223.61,5,5,5,555,Champions,1,Repeat
+JK-15640,Jim Kriz,Home Office,2011-12-19,2011-12-19,1,12,178.56,23.04,1108,178.56,1,1,3,113,Hibernating / Lost,9,One-time
+JK-15730,Joe Kamberova,Consumer,2013-09-30,2013-12-31,2,12,806.94,148.36,365,403.47,3,3,5,335,Loyal Customers,2,Repeat
+JK-16090,Juliana Krohn,Consumer,2013-04-26,2014-08-22,2,5,510.13,128.29,131,255.07,4,3,4,434,Loyal Customers,2,Repeat
+JK-16120,Julie Kriz,Home Office,2012-10-04,2013-11-01,2,6,80.86,-0.69,425,40.43,3,3,2,332,Needs Attention,5,Repeat
+JK-5730,Joe Kamberova,Consumer,2013-09-04,2013-09-04,1,2,389.16,143.94,483,389.16,3,1,4,314,Needs Attention,5,One-time
+JK-6120,Julie Kriz,Home Office,2013-03-29,2013-03-29,1,1,43.86,3.06,642,43.86,2,1,2,212,Hibernating / Lost,9,One-time
+JL-15130,Jack Lebron,Consumer,2014-06-04,2014-12-02,2,10,652.95,-11.11,29,326.47,5,3,5,535,Champions,1,Repeat
+JL-15175,James Lanier,Home Office,2011-05-09,2011-05-09,1,5,158.88,-56.67,1332,158.88,1,1,3,113,Hibernating / Lost,9,One-time
+JL-15235,Janet Lee,Consumer,2013-11-08,2013-11-08,1,3,141.03,28.17,418,141.03,3,1,3,313,About to Sleep,6,One-time
+JL-15505,Jeremy Lonsdale,Consumer,2012-02-06,2014-12-01,3,13,270.42,79.32,30,90.14,5,5,4,554,Champions,1,Repeat
+JL-15835,John Lee,Consumer,2014-12-10,2014-12-10,1,1,15.14,0.61,21,15.14,5,1,1,511,New / Recent Customers,4,One-time
+JL-5130,Jack Lebron,Consumer,2013-08-15,2013-08-15,1,4,205.8,51.36,503,205.8,3,1,3,313,About to Sleep,6,One-time
+JL-5850,John Lucas,Consumer,2012-11-05,2012-11-05,1,4,44.21,-49.75,786,44.21,2,1,2,212,Hibernating / Lost,9,One-time
+JM-15250,Janet Martin,Consumer,2011-08-11,2011-08-11,1,2,48.1,-20.06,1238,48.1,1,1,2,112,Hibernating / Lost,9,One-time
+JM-15535,Jessica Myrick,Consumer,2012-04-17,2012-04-17,1,13,62.3,21.02,988,62.3,1,1,2,112,Hibernating / Lost,9,One-time
+JM-15655,Jim Mitchum,Corporate,2011-04-08,2013-06-28,2,5,29.1,-2.14,551,14.55,3,3,1,331,About to Sleep,6,Repeat
+JM-15865,John Murray,Consumer,2014-05-21,2014-05-21,1,3,51.3,13.32,224,51.3,4,1,2,412,New / Recent Customers,4,One-time
+JM-16195,Justin MacKendrick,Consumer,2011-04-30,2011-04-30,1,5,826.0,214.76,1341,826.0,1,1,5,115,At Risk,7,One-time
+JM-5250,Janet Martin,Consumer,2014-08-19,2014-08-19,1,1,83.91,15.09,134,83.91,4,1,2,412,New / Recent Customers,4,One-time
+JM-6195,Justin MacKendrick,Consumer,2012-04-05,2012-04-05,1,4,66.24,3.96,1000,66.24,1,1,2,112,Hibernating / Lost,9,One-time
+JO-15280,Jas O'Carroll,Consumer,2013-04-20,2013-04-20,1,1,5.84,1.97,620,5.84,2,1,1,211,Hibernating / Lost,9,One-time
+JP-6135,Julie Prescott,Home Office,2012-06-14,2013-01-18,2,2,46.35,14.07,712,23.18,2,3,2,232,At Risk,7,Repeat
+JR-16210,Justin Ritter,Corporate,2011-10-13,2011-10-13,1,3,145.89,17.46,1175,145.89,1,1,3,113,Hibernating / Lost,9,One-time
+JR-5670,Jim Radford,Consumer,2012-03-30,2014-08-25,2,3,1354.5,153.72,128,677.25,4,3,5,435,Champions,1,Repeat
+JS-15685,Jim Sink,Corporate,2011-09-12,2014-11-19,2,10,702.46,27.66,42,351.23,5,3,5,535,Champions,1,Repeat
+JS-15880,John Stevenson,Consumer,2014-08-08,2014-08-08,1,3,1102.54,-275.63,145,1102.54,4,1,5,415,Potential Loyalists,3,One-time
+JS-15940,Joni Sundaresam,Home Office,2013-09-24,2013-09-24,1,7,12.2,-9.76,463,12.2,3,1,1,311,About to Sleep,6,One-time
+JS-16030,Joy Smith,Consumer,2014-04-18,2014-04-18,1,1,2.96,-2.44,257,2.96,4,1,1,411,New / Recent Customers,4,One-time
+JS-5940,Joni Sundaresam,Home Office,2013-10-29,2013-10-29,1,2,364.32,142.08,428,364.32,3,1,4,314,Needs Attention,5,One-time
+JW-15220,Jane Waco,Corporate,2014-09-09,2014-10-14,2,7,231.51,37.94,78,115.76,5,3,4,534,Loyal Customers,2,Repeat
+JW-15955,Joni Wasserman,Consumer,2014-04-22,2014-08-11,2,7,184.44,19.27,142,92.22,4,3,3,433,Potential Loyalists,3,Repeat
+JW-16075,Julia West,Consumer,2011-03-22,2014-12-30,2,6,2133.04,490.96,1,1066.52,5,3,5,535,Champions,1,Repeat
+JW-5220,Jane Waco,Corporate,2014-09-22,2014-09-22,1,1,17.49,6.12,100,17.49,5,1,1,511,New / Recent Customers,4,One-time
+JW-6075,Julia West,Consumer,2012-09-03,2014-04-09,2,5,125.31,52.8,266,62.66,4,3,3,433,Potential Loyalists,3,Repeat
+KA-16525,Kelly Andreada,Consumer,2012-10-12,2012-10-12,1,2,17.9,3.4,810,17.9,2,1,1,211,Hibernating / Lost,9,One-time
+KB-16240,Karen Bern,Corporate,2011-05-12,2011-05-12,1,4,52.5,-17.94,1329,52.5,1,1,2,112,Hibernating / Lost,9,One-time
+KB-16315,Karl Braun,Consumer,2013-01-31,2013-01-31,1,4,677.88,-24.6,699,677.88,2,1,5,215,At Risk,7,One-time
+KB-16405,Katrina Bavinger,Home Office,2012-09-13,2014-12-01,3,17,204.17,15.41,30,68.06,5,5,3,553,Champions,1,Repeat
+KB-16585,Ken Black,Corporate,2013-09-09,2013-09-09,1,5,59.96,21.74,478,59.96,3,1,2,312,About to Sleep,6,One-time
+KB-16600,Ken Brennan,Corporate,2011-08-16,2011-08-16,1,1,180.12,5.4,1233,180.12,1,1,3,113,Hibernating / Lost,9,One-time
+KB-6405,Katrina Bavinger,Home Office,2012-12-17,2012-12-17,1,4,43.01,-39.79,744,43.01,2,1,2,212,Hibernating / Lost,9,One-time
+KC-16255,Karen Carlisle,Corporate,2011-09-08,2011-09-08,1,4,83.88,30.2,1210,83.88,1,1,2,112,Hibernating / Lost,9,One-time
+KC-16675,Kimberly Carter,Corporate,2013-08-31,2013-08-31,1,3,794.7,174.78,487,794.7,3,1,5,315,Needs Attention,5,One-time
+KD-16270,Karen Daniels,Consumer,2012-09-15,2014-09-16,3,16,457.21,96.89,106,152.4,5,5,4,554,Champions,1,Repeat
+KD-16345,Katherine Ducich,Consumer,2014-01-25,2014-01-25,1,1,45.69,18.72,340,45.69,4,1,2,412,New / Recent Customers,4,One-time
+KD-16495,Keith Dawkins,Corporate,2012-08-01,2012-12-14,2,4,32.08,10.25,747,16.04,2,3,1,231,Hibernating / Lost,9,Repeat
+KD-16615,Ken Dana,Corporate,2012-05-06,2014-07-05,2,5,169.54,-153.22,179,84.77,4,3,3,433,Potential Loyalists,3,Repeat
+KE-16420,Katrina Edelman,Corporate,2014-09-05,2014-09-05,1,3,47.82,12.42,117,47.82,5,1,2,512,New / Recent Customers,4,One-time
+KF-16285,Karen Ferguson,Home Office,2014-11-13,2014-11-13,1,1,18.36,-7.29,48,18.36,5,1,1,511,New / Recent Customers,4,One-time
+KH-16330,Katharine Harms,Corporate,2012-11-23,2012-11-23,1,1,72.84,30.57,768,72.84,2,1,2,212,Hibernating / Lost,9,One-time
+KH-16360,Katherine Hughes,Consumer,2013-06-12,2013-06-12,1,1,5.52,-3.66,567,5.52,3,1,1,311,About to Sleep,6,One-time
+KH-16510,Keith Herrera,Consumer,2013-08-06,2014-12-09,3,8,398.04,108.22,22,132.68,5,5,4,554,Champions,1,Repeat
+KH-16690,Kristen Hastings,Corporate,2013-08-11,2013-08-11,1,2,25.38,11.64,507,25.38,3,1,1,311,About to Sleep,6,One-time
+KM-16225,Kalyca Meade,Corporate,2012-02-22,2012-10-22,2,8,531.63,42.81,800,265.82,2,3,5,235,Can't Lose Them,8,Repeat
+KM-16375,Katherine Murray,Home Office,2013-11-09,2014-02-21,2,4,93.26,1.15,313,46.63,4,3,2,432,Potential Loyalists,3,Repeat
+KM-16720,Kunst Miller,Consumer,2011-04-18,2013-03-11,3,14,655.79,-64.68,660,218.6,2,5,5,255,Can't Lose Them,8,Repeat
+KN-16390,Katherine Nockton,Corporate,2012-12-31,2012-12-31,1,4,88.2,6.96,730,88.2,2,1,2,212,Hibernating / Lost,9,One-time
+KN-16450,Kean Nguyen,Corporate,2014-11-09,2014-11-09,1,10,274.2,112.42,52,274.2,5,1,4,514,Potential Loyalists,3,One-time
+KS-16300,Karen Seio,Corporate,2013-10-17,2013-10-17,1,1,43.43,-2.05,440,43.43,3,1,2,312,About to Sleep,6,One-time
+KT-16465,Kean Takahito,Consumer,2011-06-17,2011-06-17,1,2,163.96,27.84,1293,163.96,1,1,3,113,Hibernating / Lost,9,One-time
+KW-16435,Katrina Willman,Consumer,2014-04-07,2014-11-20,2,8,342.58,93.55,41,171.29,5,3,4,534,Loyal Customers,2,Repeat
+KW-16570,Kelly Williams,Consumer,2014-09-06,2014-09-06,1,4,358.68,14.28,116,358.68,5,1,4,514,Potential Loyalists,3,One-time
+LA-16780,Laura Armstrong,Corporate,2012-07-24,2014-12-18,3,9,430.17,23.85,13,143.39,5,5,4,554,Champions,1,Repeat
+LB-16735,Larry Blacks,Consumer,2012-08-03,2014-05-10,2,14,296.76,41.64,235,148.38,4,3,4,434,Loyal Customers,2,Repeat
+LB-16795,Laurel Beltran,Home Office,2014-05-10,2014-05-10,1,1,286.85,63.11,235,286.85,4,1,4,414,Potential Loyalists,3,One-time
+LC-16870,Lena Cacioppo,Consumer,2013-03-04,2013-03-04,1,2,291.78,37.92,667,291.78,2,1,4,214,At Risk,7,One-time
+LC-16885,Lena Creighton,Consumer,2014-03-17,2014-03-17,1,2,165.96,26.52,289,165.96,4,1,3,413,New / Recent Customers,4,One-time
+LC-16930,Linda Cazamias,Corporate,2014-01-27,2014-01-27,1,8,109.73,24.29,338,109.73,4,1,3,413,New / Recent Customers,4,One-time
+LC-17050,Liz Carlisle,Consumer,2013-02-03,2014-09-15,2,10,911.76,227.42,107,455.88,5,3,5,535,Champions,1,Repeat
+LD-16855,Lela Donovan,Corporate,2012-10-05,2013-04-25,2,5,84.89,-1.94,615,42.44,2,3,2,232,At Risk,7,Repeat
+LD-17005,Lisa DeCherney,Consumer,2011-11-25,2011-11-25,1,3,659.42,-0.04,1132,659.42,1,1,5,115,At Risk,7,One-time
+LD-7005,Lisa DeCherney,Consumer,2013-09-02,2013-09-02,1,1,31.72,-37.28,485,31.72,3,1,1,311,About to Sleep,6,One-time
+LF-17185,Luke Foster,Consumer,2011-07-26,2011-07-26,1,8,2177.58,-3701.89,1254,2177.58,1,1,5,115,At Risk,7,One-time
+LH-16750,Larry Hughes,Consumer,2011-09-21,2011-09-21,1,3,6.57,-5.04,1197,6.57,1,1,1,111,Hibernating / Lost,9,One-time
+LH-16900,Lena Hernandez,Consumer,2014-07-24,2014-07-24,1,5,159.75,11.18,160,159.75,4,1,3,413,New / Recent Customers,4,One-time
+LH-17155,Logan Haushalter,Consumer,2012-06-19,2013-10-30,3,5,79.13,-8.6,427,26.38,3,5,2,352,Loyal Customers,2,Repeat
+LL-6840,Lauren Leatherbury,Consumer,2014-11-26,2014-11-26,1,4,678.96,129.0,35,678.96,5,1,5,515,Potential Loyalists,3,One-time
+LM-17065,Liz MacKendrick,Consumer,2011-08-18,2011-08-18,1,2,303.66,75.9,1231,303.66,1,1,4,114,At Risk,7,One-time
+LM-7065,Liz MacKendrick,Consumer,2012-03-19,2012-03-19,1,3,429.69,159.96,1017,429.69,1,1,4,114,At Risk,7,One-time
+LO-17170,Lori Olson,Corporate,2012-01-19,2014-09-08,2,4,71.77,14.5,114,35.88,5,3,2,532,Potential Loyalists,3,Repeat
+LP-17080,Liz Pelletier,Consumer,2014-04-16,2014-11-06,2,5,104.76,48.42,55,52.38,5,3,3,533,Potential Loyalists,3,Repeat
+LP-17095,Liz Preis,Consumer,2014-04-02,2014-04-02,1,4,86.31,-53.85,273,86.31,4,1,2,412,New / Recent Customers,4,One-time
+LR-17035,Lisa Ryan,Corporate,2011-12-29,2014-11-05,4,12,888.93,337.69,56,222.23,5,5,5,555,Champions,1,Repeat
+LS-16945,Linda Southworth,Corporate,2014-06-25,2014-06-25,1,3,43.52,-33.98,189,43.52,4,1,2,412,New / Recent Customers,4,One-time
+LS-16975,Lindsay Shagiari,Home Office,2013-01-27,2013-01-27,1,4,518.88,202.32,703,518.88,2,1,5,215,At Risk,7,One-time
+LS-17230,Lycoris Saunders,Consumer,2013-11-26,2014-05-29,2,4,135.42,39.9,216,67.71,4,3,3,433,Potential Loyalists,3,Repeat
+LS-17245,Lynn Smith,Consumer,2012-05-10,2014-05-21,3,13,2383.36,793.55,224,794.45,4,5,5,455,Champions,1,Repeat
+LS-6945,Linda Southworth,Corporate,2012-06-28,2012-07-05,2,7,796.8,-203.94,909,398.4,2,3,5,235,Can't Lose Them,8,Repeat
+LS-7230,Lycoris Saunders,Consumer,2011-12-19,2011-12-19,1,2,101.75,-169.63,1108,101.75,1,1,3,113,Hibernating / Lost,9,One-time
+LT-16765,Larry Tron,Consumer,2013-10-11,2013-10-11,1,6,177.3,86.76,446,177.3,3,1,3,313,About to Sleep,6,One-time
+LW-16825,Laurel Workman,Corporate,2011-12-06,2014-09-14,3,11,374.42,-382.49,108,124.81,5,5,4,554,Champions,1,Repeat
+LW-16990,Lindsay Williams,Corporate,2012-07-06,2012-07-06,1,3,80.74,-11.12,908,80.74,2,1,2,212,Hibernating / Lost,9,One-time
+LW-17125,Liz Willingham,Consumer,2012-11-12,2014-11-20,2,4,126.66,29.0,41,63.33,5,3,3,533,Potential Loyalists,3,Repeat
+LW-17215,Luke Weiss,Consumer,2011-09-23,2011-09-23,1,5,46.1,22.5,1195,46.1,1,1,2,112,Hibernating / Lost,9,One-time
+MA-17560,Matt Abelman,Home Office,2011-01-19,2014-09-19,3,11,1091.12,54.26,103,363.71,5,5,5,555,Champions,1,Repeat
+MA-17995,Michelle Arnett,Home Office,2012-02-10,2012-02-10,1,2,95.27,30.95,1055,95.27,1,1,3,113,Hibernating / Lost,9,One-time
+MB-17305,Maria Bertelson,Consumer,2013-11-15,2013-11-15,1,3,40.44,10.51,411,40.44,3,1,1,311,About to Sleep,6,One-time
+MC-17425,Mark Cousins,Corporate,2013-06-28,2013-11-27,2,7,89.95,30.36,399,44.98,3,3,2,332,Needs Attention,5,Repeat
+MC-17575,Matt Collins,Consumer,2011-09-06,2012-12-13,2,4,43.26,13.52,748,21.63,2,3,2,232,At Risk,7,Repeat
+MC-17590,Matt Collister,Corporate,2011-05-20,2014-08-07,3,10,338.29,107.43,146,112.76,4,5,4,454,Champions,1,Repeat
+MC-17635,Matthew Clasen,Corporate,2013-10-12,2013-10-12,1,6,54.0,18.36,445,54.0,3,1,2,312,About to Sleep,6,One-time
+MC-18100,Mick Crebagga,Consumer,2014-08-30,2014-08-30,1,2,105.24,19.98,123,105.24,5,1,3,513,New / Recent Customers,4,One-time
+MC-18130,Mike Caudle,Corporate,2012-03-14,2012-03-14,1,2,45.2,6.32,1022,45.2,1,1,2,112,Hibernating / Lost,9,One-time
+MC-7845,Michael Chen,Consumer,2012-11-20,2014-01-03,2,3,466.8,100.11,362,233.4,3,3,4,334,Loyal Customers,2,Repeat
+MD-17350,Maribeth Dona,Consumer,2012-10-23,2012-10-23,1,9,195.19,-48.08,799,195.19,2,1,3,213,Hibernating / Lost,9,One-time
+MD-7860,Michael Dominguez,Corporate,2013-06-20,2013-06-20,1,4,1904.4,761.76,559,1904.4,3,1,5,315,Needs Attention,5,One-time
+ME-17320,Maria Etezadi,Home Office,2011-01-07,2014-04-21,2,8,944.78,84.77,254,472.39,4,3,5,435,Champions,1,Repeat
+ME-18010,Michelle Ellison,Corporate,2012-05-15,2012-05-15,1,5,144.56,-19.94,960,144.56,1,1,3,113,Hibernating / Lost,9,One-time
+MF-18250,Monica Federle,Corporate,2011-09-15,2014-02-04,2,6,158.39,-13.8,330,79.19,4,3,3,433,Potential Loyalists,3,Repeat
+MG-17695,Maureen Gnade,Consumer,2014-01-17,2014-09-17,3,15,167.33,-13.57,105,55.78,5,5,3,553,Champions,1,Repeat
+MG-17875,Michael Grace,Home Office,2013-07-29,2013-07-29,1,5,41.2,5.7,520,41.2,3,1,2,312,About to Sleep,6,One-time
+MG-17890,Michael Granlund,Home Office,2014-01-18,2014-01-18,1,14,2117.22,-1736.28,347,2117.22,3,1,5,315,Needs Attention,5,One-time
+MG-18145,Mike Gockenbach,Consumer,2013-09-13,2013-09-13,1,1,23.18,1.14,474,23.18,3,1,1,311,About to Sleep,6,One-time
+MG-18205,Mitch Gastineau,Corporate,2014-06-12,2014-06-12,1,2,726.78,319.74,202,726.78,4,1,5,415,Potential Loyalists,3,One-time
+MG-7695,Maureen Gnade,Consumer,2011-03-07,2011-03-07,1,1,74.61,19.38,1395,74.61,1,1,2,112,Hibernating / Lost,9,One-time
+MG-8205,Mitch Gastineau,Corporate,2011-05-27,2011-05-27,1,1,48.87,16.59,1314,48.87,1,1,2,112,Hibernating / Lost,9,One-time
+MH-17290,Marc Harrigan,Home Office,2013-11-13,2013-11-13,1,11,536.58,252.12,413,536.58,3,1,5,315,Needs Attention,5,One-time
+MH-17455,Mark Hamilton,Consumer,2013-12-11,2013-12-11,1,5,1424.9,356.22,385,1424.9,3,1,5,315,Needs Attention,5,One-time
+MH-18115,Mick Hernandez,Home Office,2011-12-28,2011-12-28,1,7,197.61,0.0,1099,197.61,1,1,3,113,Hibernating / Lost,9,One-time
+MH-7440,Mark Haberlin,Corporate,2013-02-02,2013-02-02,1,2,35.76,12.12,697,35.76,2,1,1,211,Hibernating / Lost,9,One-time
+MH-7620,Matt Hagelstein,Corporate,2013-02-07,2013-02-07,1,1,531.18,90.3,692,531.18,2,1,5,215,At Risk,7,One-time
+MH-8115,Mick Hernandez,Home Office,2014-07-28,2014-07-28,1,1,54.66,2.73,156,54.66,4,1,2,412,New / Recent Customers,4,One-time
+MK-8160,Mike Kennedy,Consumer,2012-09-12,2012-09-12,1,1,14.64,2.46,840,14.64,2,1,1,211,Hibernating / Lost,9,One-time
+ML-17410,Maris LaWare,Consumer,2013-05-14,2013-05-14,1,2,38.89,-10.67,596,38.89,2,1,1,211,Hibernating / Lost,9,One-time
+ML-7395,Marina Lichtenstein,Corporate,2013-02-04,2013-02-04,1,2,11.4,4.74,695,11.4,2,1,1,211,Hibernating / Lost,9,One-time
+ML-7755,Max Ludwig,Home Office,2013-04-11,2014-02-25,2,3,132.45,16.59,309,66.22,4,3,3,433,Potential Loyalists,3,Repeat
+ML-8265,Muhammed Lee,Consumer,2014-12-23,2014-12-23,1,1,17.52,5.43,8,17.52,5,1,1,511,New / Recent Customers,4,One-time
+MM-17260,Magdelene Morse,Consumer,2014-06-26,2014-06-26,1,3,252.27,93.33,188,252.27,4,1,4,414,Potential Loyalists,3,One-time
+MM-17920,Michael Moore,Consumer,2013-09-06,2014-12-24,2,10,54.37,-62.97,7,27.19,5,3,2,532,Potential Loyalists,3,Repeat
+MM-18055,Michelle Moray,Consumer,2014-07-16,2014-12-05,2,11,814.26,85.33,26,407.13,5,3,5,535,Champions,1,Repeat
+MM-18280,Muhammed MacIntyre,Corporate,2011-05-03,2011-05-03,1,7,532.77,111.72,1338,532.77,1,1,5,115,At Risk,7,One-time
+MM-7920,Michael Moore,Consumer,2014-07-24,2014-07-24,1,1,12.81,3.57,160,12.81,4,1,1,411,New / Recent Customers,4,One-time
+MN-17935,Michael Nguyen,Consumer,2011-09-01,2014-03-04,2,13,890.58,-36.14,302,445.29,4,3,5,435,Champions,1,Repeat
+MO-17500,Mary O'Rourke,Consumer,2013-08-14,2013-08-14,1,6,57.06,4.5,504,57.06,3,1,2,312,About to Sleep,6,One-time
+MO-17800,Meg O'Connel,Home Office,2011-10-04,2011-10-04,1,4,28.99,8.27,1184,28.99,1,1,1,111,Hibernating / Lost,9,One-time
+MP-17470,Mark Packer,Home Office,2011-03-30,2011-03-30,1,7,127.3,-9.09,1372,127.3,1,1,3,113,Hibernating / Lost,9,One-time
+MP-17965,Michael Paige,Corporate,2012-04-18,2014-07-08,2,8,417.67,74.59,176,208.84,4,3,4,434,Loyal Customers,2,Repeat
+MP-18175,Mike Pelletier,Home Office,2011-05-12,2012-11-16,3,8,1618.27,266.38,775,539.42,2,5,5,255,Can't Lose Them,8,Repeat
+MR-17545,Mathew Reese,Home Office,2014-08-28,2014-08-28,1,6,37.01,11.56,125,37.01,4,1,1,411,New / Recent Customers,4,One-time
+MS-17710,Maurice Satty,Consumer,2013-05-17,2013-05-17,1,3,40.32,6.03,593,40.32,2,1,1,211,Hibernating / Lost,9,One-time
+MS-17830,Melanie Seite,Consumer,2013-03-19,2013-03-19,1,3,146.58,51.3,652,146.58,2,1,3,213,Hibernating / Lost,9,One-time
+MS-17980,Michael Stewart,Corporate,2011-03-21,2013-07-12,2,6,244.39,-25.25,537,122.2,3,3,4,334,Loyal Customers,2,Repeat
+MT-17815,Meg Tillman,Consumer,2013-06-25,2013-06-25,1,2,154.28,17.12,554,154.28,3,1,3,313,About to Sleep,6,One-time
+MT-18070,Michelle Tran,Home Office,2013-12-26,2013-12-26,1,3,1676.55,309.45,370,1676.55,3,1,5,315,Needs Attention,5,One-time
+MT-7815,Meg Tillman,Consumer,2013-05-14,2013-05-14,1,1,81.66,-69.42,596,81.66,2,1,2,212,Hibernating / Lost,9,One-time
+MV-17485,Mark Van Huff,Consumer,2014-02-17,2014-02-17,1,2,44.94,0.0,317,44.94,4,1,2,412,New / Recent Customers,4,One-time
+MV-18190,Mike Vittorini,Consumer,2012-04-24,2014-11-03,2,17,126.68,18.37,58,63.34,5,3,3,533,Potential Loyalists,3,Repeat
+MW-18220,Mitch Webber,Consumer,2011-09-20,2014-04-01,2,20,1482.26,572.05,274,741.13,4,3,5,435,Champions,1,Repeat
+MW-18235,Mitch Willingham,Corporate,2011-12-21,2011-12-21,1,3,122.67,-44.19,1106,122.67,1,1,3,113,Hibernating / Lost,9,One-time
+MY-17380,Maribeth Yedwab,Corporate,2013-01-22,2013-06-04,2,7,514.47,80.97,575,257.24,2,3,4,234,At Risk,7,Repeat
+MZ-17335,Maria Zettner,Home Office,2013-10-10,2013-10-10,1,1,1.41,0.16,447,1.41,3,1,1,311,About to Sleep,6,One-time
+MZ-17515,Mary Zewe,Corporate,2013-05-16,2013-08-23,2,11,782.0,309.68,495,391.0,3,3,5,335,Loyal Customers,2,Repeat
+MZ-7515,Mary Zewe,Corporate,2013-08-02,2013-08-02,1,2,396.9,178.56,516,396.9,3,1,4,314,Needs Attention,5,One-time
+NB-8580,Nicole Brennan,Corporate,2012-09-02,2013-10-29,2,3,227.25,-496.56,428,113.62,3,3,4,334,Loyal Customers,2,Repeat
+NC-18340,Nat Carroll,Consumer,2012-09-24,2012-09-24,1,6,301.68,5.94,828,301.68,2,1,4,214,At Risk,7,One-time
+NC-18415,Nathan Cano,Consumer,2011-05-03,2011-05-03,1,3,10.9,3.95,1338,10.9,1,1,1,111,Hibernating / Lost,9,One-time
+NC-18535,Nick Crebassa,Corporate,2014-10-12,2014-10-12,1,5,25.2,-7.65,80,25.2,5,1,1,511,New / Recent Customers,4,One-time
+NC-18625,Noah Childs,Corporate,2011-10-29,2013-06-11,3,6,513.94,86.72,568,171.31,2,5,4,254,Can't Lose Them,8,Repeat
+NC-8535,Nick Crebassa,Corporate,2013-09-17,2014-08-15,2,7,181.3,-130.4,138,90.65,4,3,3,433,Potential Loyalists,3,Repeat
+ND-8370,Natalie DeCherney,Consumer,2014-11-28,2014-11-28,1,1,245.13,44.1,33,245.13,5,1,4,514,Potential Loyalists,3,One-time
+NF-18385,Natalie Fritzler,Consumer,2014-12-11,2014-12-11,1,6,1144.89,-686.97,20,1144.89,5,1,5,515,Potential Loyalists,3,One-time
+NF-18475,Neil Französisch,Home Office,2012-06-29,2014-01-06,3,9,1324.81,596.69,359,441.6,3,5,5,355,Loyal Customers,2,Repeat
+NF-18595,Nicole Fjeld,Home Office,2012-04-04,2012-04-04,1,3,82.34,27.79,1001,82.34,1,1,2,112,Hibernating / Lost,9,One-time
+NF-8385,Natalie Fritzler,Consumer,2012-09-05,2014-12-30,3,18,119.15,-141.31,1,39.72,5,5,3,553,Champions,1,Repeat
+NG-18355,Nat Gilpin,Corporate,2013-08-12,2014-02-17,2,8,782.31,148.03,317,391.16,4,3,5,435,Champions,1,Repeat
+NG-8355,Nat Gilpin,Corporate,2013-02-04,2013-06-03,2,7,918.0,401.46,576,459.0,2,3,5,235,Can't Lose Them,8,Repeat
+NL-18310,Nancy Lomonaco,Home Office,2011-12-03,2011-12-03,1,2,41.47,0.91,1124,41.47,1,1,2,112,Hibernating / Lost,9,One-time
+NL-8310,Nancy Lomonaco,Home Office,2013-06-04,2013-06-04,1,2,146.1,46.74,575,146.1,2,1,3,213,Hibernating / Lost,9,One-time
+NP-18325,Naresj Patel,Consumer,2012-08-09,2014-07-15,3,13,158.8,50.19,169,52.93,4,5,3,453,Champions,1,Repeat
+NP-18685,Nora Pelletier,Home Office,2012-04-10,2012-04-10,1,3,132.84,29.22,995,132.84,1,1,3,113,Hibernating / Lost,9,One-time
+NP-18700,Nora Preis,Consumer,2014-12-02,2014-12-02,1,5,226.26,-47.04,29,226.26,5,1,4,514,Potential Loyalists,3,One-time
+NR-18550,Nick Radford,Consumer,2011-06-27,2011-06-27,1,4,138.08,2.72,1283,138.08,1,1,3,113,Hibernating / Lost,9,One-time
+NR-8550,Nick Radford,Consumer,2014-06-11,2014-06-11,1,1,59.52,-41.67,203,59.52,4,1,2,412,New / Recent Customers,4,One-time
+NS-18505,Neola Schneider,Consumer,2012-10-08,2013-11-25,2,9,79.78,-3.95,401,39.89,3,3,2,332,Needs Attention,5,Repeat
+NS-18640,Noel Staavos,Corporate,2014-11-17,2014-11-17,1,4,274.68,-274.68,44,274.68,5,1,4,514,Potential Loyalists,3,One-time
+NW-18400,Natalie Webber,Consumer,2011-06-21,2014-01-31,2,3,50.86,5.32,334,25.43,4,3,2,432,Potential Loyalists,3,Repeat
+NW-8400,Natalie Webber,Consumer,2011-06-02,2011-06-02,1,2,9.89,-7.93,1308,9.89,1,1,1,111,Hibernating / Lost,9,One-time
+NZ-18565,Nick Zandusky,Home Office,2013-12-02,2013-12-02,1,5,2432.16,513.36,394,2432.16,3,1,5,315,Needs Attention,5,One-time
+ON-18715,Odella Nelson,Corporate,2011-02-16,2014-11-14,3,15,4917.72,1911.27,47,1639.24,5,5,5,555,Champions,1,Repeat
+OT-18730,Olvera Toch,Consumer,2014-07-24,2014-07-24,1,2,67.92,14.94,160,67.92,4,1,2,412,New / Recent Customers,4,One-time
+PA-9060,Pete Armstrong,Home Office,2012-09-07,2014-03-17,3,11,563.49,165.87,289,187.83,4,5,5,455,Champions,1,Repeat
+PB-18805,Patrick Bzostek,Home Office,2012-11-20,2014-11-06,2,13,2104.51,610.8,55,1052.26,5,3,5,535,Champions,1,Repeat
+PB-19150,Philip Brown,Consumer,2014-10-25,2014-10-25,1,2,14.4,6.18,67,14.4,5,1,1,511,New / Recent Customers,4,One-time
+PB-19210,Phillip Breyer,Corporate,2011-09-07,2011-09-07,1,3,131.87,5.78,1211,131.87,1,1,3,113,Hibernating / Lost,9,One-time
+PB-8805,Patrick Bzostek,Home Office,2012-06-01,2013-10-16,2,3,271.76,-245.59,441,135.88,3,3,4,334,Loyal Customers,2,Repeat
+PB-9150,Philip Brown,Consumer,2011-06-29,2011-06-29,1,1,52.62,9.99,1281,52.62,1,1,2,112,Hibernating / Lost,9,One-time
+PC-19000,Pauline Chand,Home Office,2011-08-25,2014-05-13,3,7,198.96,-7.71,232,66.32,4,5,3,453,Champions,1,Repeat
+PF-19165,Philip Fox,Consumer,2012-08-27,2014-06-18,2,6,188.19,55.8,196,94.1,4,3,3,433,Potential Loyalists,3,Repeat
+PF-19225,Phillip Flathmann,Consumer,2011-11-28,2011-11-28,1,9,243.54,68.04,1129,243.54,1,1,4,114,At Risk,7,One-time
+PG-18820,Patrick Gardner,Consumer,2012-02-28,2012-02-28,1,1,4.52,1.12,1037,4.52,1,1,1,111,Hibernating / Lost,9,One-time
+PG-18895,Paul Gonzalez,Consumer,2011-05-11,2014-06-13,2,12,248.52,-191.09,201,124.26,4,3,4,434,Loyal Customers,2,Repeat
+PG-8820,Patrick Gardner,Consumer,2014-02-12,2014-02-12,1,2,36.24,7.2,322,36.24,4,1,1,411,New / Recent Customers,4,One-time
+PJ-19015,Pauline Johnson,Consumer,2014-10-09,2014-10-09,1,5,96.6,-33.9,83,96.6,5,1,3,513,New / Recent Customers,4,One-time
+PJ-9015,Pauline Johnson,Consumer,2013-07-22,2013-07-22,1,4,78.24,-111.6,527,78.24,3,1,2,312,About to Sleep,6,One-time
+PK-18910,Paul Knutson,Home Office,2013-09-04,2013-09-04,1,5,1141.47,-760.98,483,1141.47,3,1,5,315,Needs Attention,5,One-time
+PK-19075,Pete Kriz,Consumer,2013-03-05,2014-06-23,2,6,448.28,66.77,191,224.14,4,3,4,434,Loyal Customers,2,Repeat
+PK-8910,Paul Knutson,Home Office,2014-09-01,2014-09-01,1,2,100.17,-207.03,121,100.17,5,1,3,513,New / Recent Customers,4,One-time
+PL-18925,Paul Lucas,Home Office,2013-08-20,2014-11-12,2,7,183.78,-8.16,49,91.89,5,3,3,533,Potential Loyalists,3,Repeat
+PL-8925,Paul Lucas,Home Office,2014-01-06,2014-01-06,1,6,169.38,72.72,359,169.38,3,1,3,313,About to Sleep,6,One-time
+PM-8940,Paul MacIntyre,Consumer,2013-07-26,2013-07-26,1,1,25.83,9.03,523,25.83,3,1,1,311,About to Sleep,6,One-time
+PO-18850,Patrick O'Brill,Consumer,2011-11-02,2011-11-02,1,3,88.78,7.77,1155,88.78,1,1,2,112,Hibernating / Lost,9,One-time
+PO-18865,Patrick O'Donnell,Consumer,2012-01-02,2013-01-03,2,12,75.08,15.28,727,37.54,2,3,2,232,At Risk,7,Repeat
+PO-19180,Philisse Overcash,Home Office,2013-03-01,2013-06-13,2,8,684.06,228.91,566,342.03,3,3,5,335,Loyal Customers,2,Repeat
+PO-8850,Patrick O'Brill,Consumer,2011-02-01,2011-02-01,1,6,309.6,148.5,1429,309.6,1,1,4,114,At Risk,7,One-time
+PO-9195,Phillina Ober,Home Office,2013-06-22,2013-06-22,1,1,6.45,1.65,557,6.45,3,1,1,311,About to Sleep,6,One-time
+PP-18955,Paul Prost,Home Office,2013-02-05,2013-02-05,1,3,104.85,28.31,694,104.85,2,1,3,213,Hibernating / Lost,9,One-time
+PS-19045,Penelope Sewall,Home Office,2013-07-25,2013-07-25,1,3,1272.19,551.2,524,1272.19,3,1,5,315,Needs Attention,5,One-time
+PV-18985,Paul Van Hugh,Home Office,2014-12-10,2014-12-10,1,2,88.94,13.82,21,88.94,5,1,2,512,New / Recent Customers,4,One-time
+PW-19030,Pauline Webber,Corporate,2012-02-03,2012-02-03,1,1,90.88,15.15,1062,90.88,1,1,2,112,Hibernating / Lost,9,One-time
+QJ-19255,Quincy Jones,Corporate,2011-02-10,2011-02-10,1,4,41.12,16.4,1420,41.12,1,1,1,111,Hibernating / Lost,9,One-time
+QJ-9255,Quincy Jones,Corporate,2014-02-27,2014-02-27,1,4,95.16,9.48,307,95.16,4,1,2,412,New / Recent Customers,4,One-time
+RA-19285,Ralph Arnett,Consumer,2012-12-24,2013-08-19,2,8,770.58,247.95,499,385.29,3,3,5,335,Loyal Customers,2,Repeat
+RA-9945,Ryan Akin,Consumer,2014-05-22,2014-05-22,1,2,121.5,59.52,223,121.5,4,1,3,413,New / Recent Customers,4,One-time
+RB-19330,Randy Bradley,Consumer,2011-11-17,2014-11-18,3,10,806.21,-90.89,43,268.74,5,5,5,555,Champions,1,Repeat
+RB-19360,Raymond Buch,Consumer,2014-12-11,2014-12-11,1,2,230.04,6.9,20,230.04,5,1,4,514,Potential Loyalists,3,One-time
+RB-19435,Richard Bierner,Consumer,2011-11-25,2011-11-25,1,5,539.92,47.24,1132,539.92,1,1,5,115,At Risk,7,One-time
+RB-19705,Roger Barcio,Home Office,2013-09-02,2013-09-02,1,4,237.07,-102.77,485,237.07,3,1,4,314,Needs Attention,5,One-time
+RB-19795,Ross Baird,Home Office,2013-04-16,2013-04-30,2,6,215.19,-135.43,610,107.59,2,3,3,233,At Risk,7,Repeat
+RB-9570,Rob Beeghly,Consumer,2012-06-04,2012-06-04,1,1,4.0,-3.86,940,4.0,1,1,1,111,Hibernating / Lost,9,One-time
+RC-19825,Roy Collins,Consumer,2011-05-27,2014-01-03,3,14,694.45,177.36,362,231.48,3,5,5,355,Loyal Customers,2,Repeat
+RC-19960,Ryan Crowe,Consumer,2013-03-25,2013-09-23,2,9,369.34,93.45,464,184.67,3,3,4,334,Loyal Customers,2,Repeat
+RD-19660,Robert Dilbeck,Home Office,2013-01-04,2013-01-04,1,3,97.63,-3.26,726,97.63,2,1,3,213,Hibernating / Lost,9,One-time
+RD-19810,Ross DeVincentis,Home Office,2012-07-02,2014-05-13,2,4,222.69,41.19,232,111.34,4,3,4,434,Loyal Customers,2,Repeat
+RD-19900,Ruben Dartt,Consumer,2012-11-20,2014-07-09,3,14,753.31,59.31,175,251.1,4,5,5,455,Champions,1,Repeat
+RD-19930,Russell D'Ascenzo,Consumer,2011-03-11,2012-06-01,2,8,159.54,25.82,943,79.77,1,3,3,133,At Risk,7,Repeat
+RD-9660,Robert Dilbeck,Home Office,2014-10-06,2014-10-06,1,1,120.66,41.01,86,120.66,5,1,3,513,New / Recent Customers,4,One-time
+RD-9900,Ruben Dartt,Consumer,2011-03-01,2011-03-01,1,1,16.53,7.41,1401,16.53,1,1,1,111,Hibernating / Lost,9,One-time
+RE-19405,Ricardo Emerson,Consumer,2011-05-23,2013-08-23,2,8,78.38,-24.79,495,39.19,3,3,2,332,Needs Attention,5,Repeat
+RE-9450,Richard Eichhorn,Consumer,2011-10-31,2011-10-31,1,1,8.91,1.59,1157,8.91,1,1,1,111,Hibernating / Lost,9,One-time
+RF-19345,Randy Ferguson,Corporate,2011-06-03,2012-06-23,2,6,1061.2,-390.62,921,530.6,2,3,5,235,Can't Lose Them,8,Repeat
+RF-9345,Randy Ferguson,Corporate,2013-07-06,2013-07-06,1,1,32.67,15.0,543,32.67,3,1,1,311,About to Sleep,6,One-time
+RF-9840,Roy Französisch,Consumer,2011-11-21,2011-11-21,1,2,6.48,-9.54,1136,6.48,1,1,1,111,Hibernating / Lost,9,One-time
+RH-19495,Rick Hansen,Consumer,2013-01-31,2013-01-31,1,3,13.92,1.8,699,13.92,2,1,1,211,Hibernating / Lost,9,One-time
+RH-19510,Rick Huthwaite,Home Office,2012-09-27,2014-09-15,2,2,22.29,4.6,107,11.14,5,3,1,531,New / Recent Customers,4,Repeat
+RH-19600,Rob Haberlin,Consumer,2012-09-28,2012-09-28,1,4,67.92,25.8,824,67.92,2,1,2,212,Hibernating / Lost,9,One-time
+RK-19300,Ralph Kennedy,Consumer,2012-05-23,2014-06-26,2,9,1987.44,-78.81,188,993.72,4,3,5,435,Champions,1,Repeat
+RM-19375,Raymond Messe,Consumer,2012-11-05,2014-01-20,2,6,345.87,90.39,345,172.94,3,3,4,334,Loyal Customers,2,Repeat
+RM-9750,Roland Murray,Consumer,2012-09-04,2012-09-04,1,2,274.8,98.88,848,274.8,2,1,4,214,At Risk,7,One-time
+RO-19780,Rose O'Brian,Consumer,2013-06-10,2013-06-10,1,3,110.24,-7.39,569,110.24,2,1,3,213,Hibernating / Lost,9,One-time
+RO-9780,Rose O'Brian,Consumer,2011-07-16,2011-07-16,1,1,14.55,3.18,1264,14.55,1,1,1,111,Hibernating / Lost,9,One-time
+RP-19270,Rachel Payne,Corporate,2011-11-16,2014-10-19,3,9,1281.52,473.86,73,427.17,5,5,5,555,Champions,1,Repeat
+RP-19390,Resi Pölking,Consumer,2013-06-18,2013-06-18,1,2,27.0,8.64,561,27.0,3,1,1,311,About to Sleep,6,One-time
+RP-19855,Roy Phan,Corporate,2013-03-30,2013-03-30,1,3,24.8,0.86,641,24.8,2,1,1,211,Hibernating / Lost,9,One-time
+RR-19315,Ralph Ritter,Consumer,2013-05-08,2013-05-08,1,4,39.0,9.36,602,39.0,2,1,1,211,Hibernating / Lost,9,One-time
+RS-19420,Ricardo Sperren,Corporate,2013-07-11,2013-07-11,1,4,184.68,35.04,538,184.68,3,1,3,313,About to Sleep,6,One-time
+RS-19870,Roy Skaria,Home Office,2014-09-26,2014-09-26,1,3,11.7,0.36,96,11.7,5,1,1,511,New / Recent Customers,4,One-time
+RW-19540,Rick Wilson,Corporate,2012-09-26,2012-09-26,1,4,86.27,31.27,826,86.27,2,1,2,212,Hibernating / Lost,9,One-time
+RW-9690,Robert Waldorf,Consumer,2012-01-09,2012-01-09,1,1,81.85,-65.51,1087,81.85,1,1,2,112,Hibernating / Lost,9,One-time
+SB-20185,Sarah Brown,Consumer,2014-08-29,2014-08-29,1,7,783.55,312.45,124,783.55,5,1,5,515,Potential Loyalists,3,One-time
+SC-10020,Sam Craven,Consumer,2013-09-19,2013-11-19,2,4,26.48,-7.12,407,13.24,3,3,1,331,About to Sleep,6,Repeat
+SC-10050,Sample Company A,Home Office,2011-08-24,2011-08-24,1,1,10.26,0.18,1225,10.26,1,1,1,111,Hibernating / Lost,9,One-time
+SC-10095,Sanjit Chand,Consumer,2013-04-03,2013-04-03,1,1,16.63,-27.74,637,16.63,2,1,1,211,Hibernating / Lost,9,One-time
+SC-10380,Shahid Collister,Consumer,2011-08-05,2011-08-05,1,1,46.23,19.41,1244,46.23,1,1,2,112,Hibernating / Lost,9,One-time
+SC-10845,Sung Chung,Consumer,2014-03-24,2014-03-24,1,8,474.0,9.36,282,474.0,4,1,4,414,Potential Loyalists,3,One-time
+SC-20020,Sam Craven,Consumer,2011-06-20,2011-06-20,1,2,201.58,20.16,1290,201.58,1,1,3,113,Hibernating / Lost,9,One-time
+SC-20050,Sample Company A,Home Office,2011-12-07,2011-12-07,1,2,43.2,14.88,1120,43.2,1,1,2,112,Hibernating / Lost,9,One-time
+SC-20095,Sanjit Chand,Consumer,2011-09-23,2014-01-16,3,12,467.02,-2.79,349,155.67,3,5,4,354,Loyal Customers,2,Repeat
+SC-20230,Scot Coram,Corporate,2013-11-13,2014-12-02,3,13,256.62,19.29,29,85.54,5,5,4,554,Champions,1,Repeat
+SC-20260,Scott Cohen,Corporate,2014-10-29,2014-10-29,1,3,178.31,26.84,63,178.31,5,1,3,513,New / Recent Customers,4,One-time
+SC-20305,Sean Christensen,Consumer,2011-12-16,2011-12-16,1,4,319.97,95.99,1111,319.97,1,1,4,114,At Risk,7,One-time
+SC-20380,Shahid Collister,Consumer,2013-05-03,2014-02-04,2,8,168.58,40.33,330,84.29,4,3,3,433,Potential Loyalists,3,Repeat
+SC-20440,Shaun Chance,Corporate,2014-07-04,2014-07-04,1,4,17.09,-25.23,180,17.09,4,1,1,411,New / Recent Customers,4,One-time
+SC-20575,Sonia Cooley,Consumer,2012-05-23,2012-05-23,1,2,46.8,8.88,952,46.8,1,1,2,112,Hibernating / Lost,9,One-time
+SC-20680,Steve Carroll,Home Office,2011-03-08,2014-08-19,3,11,1504.96,331.82,134,501.66,4,5,5,455,Champions,1,Repeat
+SC-20695,Steve Chapman,Corporate,2011-12-08,2013-01-28,2,6,237.77,-30.83,702,118.89,2,3,4,234,At Risk,7,Repeat
+SC-20725,Steven Cartwright,Consumer,2011-12-01,2012-11-12,4,19,1288.48,44.4,779,322.12,2,5,5,255,Can't Lose Them,8,Repeat
+SC-20770,Stewart Carmichael,Corporate,2013-06-19,2013-06-19,1,2,4.63,-3.86,560,4.63,3,1,1,311,About to Sleep,6,One-time
+SC-20845,Sung Chung,Consumer,2013-01-30,2014-05-01,3,6,197.9,4.92,244,65.97,4,5,3,453,Champions,1,Repeat
+SD-20485,Shirley Daniels,Home Office,2012-08-31,2012-08-31,1,4,20.96,6.81,852,20.96,2,1,1,211,Hibernating / Lost,9,One-time
+SE-20110,Sanjit Engle,Consumer,2013-05-13,2014-01-22,4,9,738.83,250.75,343,184.71,3,5,5,355,Loyal Customers,2,Repeat
+SF-10065,Sandra Flanagan,Consumer,2011-03-14,2011-03-14,1,1,47.97,8.61,1388,47.97,1,1,2,112,Hibernating / Lost,9,One-time
+SF-10965,Sylvia Foulston,Corporate,2014-07-04,2014-07-04,1,3,57.99,23.7,180,57.99,4,1,2,412,New / Recent Customers,4,One-time
+SF-20200,Sarah Foster,Consumer,2014-06-09,2014-09-08,2,4,641.2,235.04,114,320.6,5,3,5,535,Champions,1,Repeat
+SF-20965,Sylvia Foulston,Corporate,2014-08-06,2014-08-06,1,3,35.82,15.03,147,35.82,4,1,1,411,New / Recent Customers,4,One-time
+SG-10080,Sandra Glassco,Consumer,2013-12-27,2013-12-27,1,1,163.62,40.89,369,163.62,3,1,3,313,About to Sleep,6,One-time
+SG-10470,Sheri Gordon,Consumer,2012-05-11,2012-05-11,1,1,52.89,19.02,964,52.89,1,1,2,112,Hibernating / Lost,9,One-time
+SG-20080,Sandra Glassco,Consumer,2013-12-24,2013-12-24,1,2,669.78,214.32,372,669.78,3,1,5,315,Needs Attention,5,One-time
+SG-20890,Susan Gilcrest,Corporate,2013-06-06,2013-06-06,1,2,52.49,-10.15,573,52.49,2,1,2,212,Hibernating / Lost,9,One-time
+SH-10635,Stefanie Holloman,Corporate,2014-02-17,2014-02-17,1,1,48.51,6.78,317,48.51,4,1,2,412,New / Recent Customers,4,One-time
+SH-20395,Shahid Hopkins,Consumer,2014-03-05,2014-03-05,1,6,687.6,103.14,301,687.6,4,1,5,415,Potential Loyalists,3,One-time
+SH-20635,Stefanie Holloman,Corporate,2012-08-31,2012-08-31,1,2,108.42,43.32,852,108.42,2,1,3,213,Hibernating / Lost,9,One-time
+SH-9975,Sally Hughsby,Corporate,2014-10-28,2014-10-28,1,6,24.35,-31.81,64,24.35,5,1,1,511,New / Recent Customers,4,One-time
+SJ-10215,Sarah Jordon,Consumer,2013-04-08,2013-04-08,1,2,125.22,37.56,632,125.22,2,1,3,213,Hibernating / Lost,9,One-time
+SJ-20125,Sanjit Jacobs,Home Office,2012-09-22,2014-08-14,4,18,233.0,58.14,139,58.25,4,5,4,454,Champions,1,Repeat
+SJ-20215,Sarah Jordon,Consumer,2014-12-03,2014-12-03,1,1,20.28,6.27,28,20.28,5,1,1,511,New / Recent Customers,4,One-time
+SK-19990,Sally Knutson,Consumer,2014-01-16,2014-01-16,1,2,63.76,12.72,349,63.76,3,1,2,312,About to Sleep,6,One-time
+SL-20155,Sara Luxemburg,Home Office,2012-07-31,2014-12-02,3,12,728.84,6.76,29,242.95,5,5,5,555,Champions,1,Repeat
+SM-20005,Sally Matthias,Consumer,2012-05-03,2012-05-03,1,2,62.1,12.42,972,62.1,1,1,2,112,Hibernating / Lost,9,One-time
+SM-20950,Suzanne McNair,Corporate,2011-11-17,2014-10-14,4,12,944.05,207.7,78,236.01,5,5,5,555,Champions,1,Repeat
+SN-20560,Skye Norling,Home Office,2012-03-31,2012-03-31,1,4,69.6,6.24,1005,69.6,1,1,2,112,Hibernating / Lost,9,One-time
+SN-20710,Steve Nguyen,Home Office,2011-04-15,2013-09-27,4,16,947.44,205.94,460,236.86,3,5,5,355,Loyal Customers,2,Repeat
+SO-20335,Sean O'Donnell,Consumer,2011-04-22,2013-10-02,3,14,4100.44,1199.98,455,1366.81,3,5,5,355,Loyal Customers,2,Repeat
+SP-10920,Susan Pistek,Consumer,2014-09-15,2014-09-15,1,2,594.18,47.52,107,594.18,5,1,5,515,Potential Loyalists,3,One-time
+SP-20920,Susan Pistek,Consumer,2013-11-13,2013-11-13,1,6,16.75,5.44,413,16.75,3,1,1,311,About to Sleep,6,One-time
+SR-20425,Sharelle Roach,Home Office,2014-09-17,2014-09-17,1,3,623.32,-191.81,105,623.32,5,1,5,515,Potential Loyalists,3,One-time
+SS-20410,Shahid Shariari,Consumer,2011-05-30,2013-04-05,2,7,389.42,-178.12,635,194.71,2,3,4,234,At Risk,7,Repeat
+ST-20530,Shui Tom,Consumer,2012-11-03,2012-11-03,1,3,13.62,6.48,788,13.62,2,1,1,211,Hibernating / Lost,9,One-time
+SV-10815,Stuart Van,Corporate,2014-12-23,2014-12-23,1,6,3863.88,1159.02,8,3863.88,5,1,5,515,Potential Loyalists,3,One-time
+SV-20785,Stewart Visinsky,Consumer,2011-04-12,2011-04-12,1,5,32.4,15.55,1359,32.4,1,1,1,111,Hibernating / Lost,9,One-time
+SV-20815,Stuart Van,Corporate,2013-04-25,2013-04-25,1,2,99.72,0.0,615,99.72,2,1,3,213,Hibernating / Lost,9,One-time
+SV-20935,Susan Vittorini,Consumer,2014-12-15,2014-12-15,1,2,32.19,-8.43,16,32.19,5,1,1,511,New / Recent Customers,4,One-time
+SW-10245,Scot Wooten,Consumer,2014-12-09,2014-12-09,1,1,49.77,13.92,22,49.77,5,1,2,512,New / Recent Customers,4,One-time
+SW-10455,Shaun Weien,Consumer,2011-12-15,2011-12-15,1,8,84.24,19.2,1112,84.24,1,1,2,112,Hibernating / Lost,9,One-time
+SW-20245,Scot Wooten,Consumer,2011-04-14,2014-12-19,2,10,733.74,115.89,12,366.87,5,3,5,535,Champions,1,Repeat
+SW-20275,Scott Williamson,Consumer,2012-06-07,2013-01-02,3,9,527.39,189.35,728,175.8,2,5,5,255,Can't Lose Them,8,Repeat
+SW-20455,Shaun Weien,Consumer,2014-09-10,2014-09-10,1,1,11.49,2.16,112,11.49,5,1,1,511,New / Recent Customers,4,One-time
+SZ-20035,Sam Zeldin,Home Office,2014-07-09,2014-07-09,1,5,145.9,62.74,175,145.9,4,1,3,413,New / Recent Customers,4,One-time
+TA-11385,Tom Ashbrook,Home Office,2013-02-22,2013-02-22,1,4,1743.96,714.96,677,1743.96,2,1,5,215,At Risk,7,One-time
+TB-11175,Thomas Boland,Corporate,2014-05-29,2014-05-29,1,2,48.72,19.44,216,48.72,4,1,2,412,New / Recent Customers,4,One-time
+TB-11250,Tim Brockman,Consumer,2013-02-07,2014-12-30,2,5,383.34,122.37,1,191.67,5,3,4,534,Loyal Customers,2,Repeat
+TB-21190,Thomas Brumley,Home Office,2014-11-11,2014-11-11,1,3,7.8,2.11,50,7.8,5,1,1,511,New / Recent Customers,4,One-time
+TB-21250,Tim Brockman,Consumer,2012-09-24,2012-09-24,1,5,268.5,21.45,828,268.5,2,1,4,214,At Risk,7,One-time
+TB-21280,Toby Braunhardt,Consumer,2011-06-21,2012-12-25,2,9,171.33,26.08,736,85.66,2,3,3,233,At Risk,7,Repeat
+TB-21355,Todd Boyes,Corporate,2014-05-19,2014-06-24,2,8,192.38,71.13,190,96.19,4,3,3,433,Potential Loyalists,3,Repeat
+TB-21400,Tom Boeckenhauer,Consumer,2012-09-01,2014-11-14,5,20,742.66,120.98,47,148.53,5,5,5,555,Champions,1,Repeat
+TB-21520,Tracy Blumstein,Consumer,2014-05-06,2014-05-06,1,5,69.09,-11.46,239,69.09,4,1,2,412,New / Recent Customers,4,One-time
+TB-21595,Troy Blackwell,Consumer,2013-01-01,2013-01-01,1,2,10.08,1.68,729,10.08,2,1,1,211,Hibernating / Lost,9,One-time
+TB-21625,Trudy Brown,Consumer,2011-09-26,2011-09-26,1,1,44.23,-36.74,1192,44.23,1,1,2,112,Hibernating / Lost,9,One-time
+TC-10980,Tamara Chand,Corporate,2014-01-29,2014-01-29,1,3,202.84,-176.93,336,202.84,4,1,3,413,New / Recent Customers,4,One-time
+TC-11145,Theresa Coyne,Corporate,2012-09-21,2012-09-21,1,1,139.77,47.52,831,139.77,2,1,3,213,Hibernating / Lost,9,One-time
+TC-20980,Tamara Chand,Corporate,2013-10-03,2013-10-03,1,7,34.37,16.84,454,34.37,3,1,1,311,About to Sleep,6,One-time
+TC-21145,Theresa Coyne,Corporate,2011-11-07,2011-11-07,1,1,35.08,12.62,1150,35.08,1,1,1,111,Hibernating / Lost,9,One-time
+TD-10995,Tamara Dahlen,Consumer,2014-03-05,2014-03-05,1,6,307.66,-169.34,301,307.66,4,1,4,414,Potential Loyalists,3,One-time
+TG-11640,Trudy Glocke,Consumer,2011-09-20,2011-09-20,1,4,111.84,54.72,1198,111.84,1,1,3,113,Hibernating / Lost,9,One-time
+TG-21310,Toby Gnade,Consumer,2011-08-05,2014-01-21,2,5,493.27,53.83,344,246.64,3,3,4,334,Loyal Customers,2,Repeat
+TG-21640,Trudy Glocke,Consumer,2012-08-16,2014-12-05,4,11,193.51,-22.85,26,48.38,5,5,3,553,Champions,1,Repeat
+TH-11235,Tiffany House,Corporate,2012-10-30,2012-10-30,1,1,11.43,2.73,792,11.43,2,1,1,211,Hibernating / Lost,9,One-time
+TH-21100,Thea Hendricks,Consumer,2014-10-03,2014-10-03,1,2,72.61,19.93,89,72.61,5,1,2,512,New / Recent Customers,4,One-time
+TH-21115,Thea Hudgings,Corporate,2013-04-19,2013-04-19,1,4,344.37,-93.47,621,344.37,2,1,4,214,At Risk,7,One-time
+TH-21235,Tiffany House,Corporate,2013-03-02,2013-03-02,1,5,43.8,20.1,669,43.8,2,1,2,212,Hibernating / Lost,9,One-time
+TM-21010,Tamara Manning,Consumer,2011-08-08,2011-08-08,1,11,423.28,110.05,1241,423.28,1,1,4,114,At Risk,7,One-time
+TM-21490,Tony Molinari,Consumer,2014-03-31,2014-09-25,2,5,398.94,154.22,97,199.47,5,3,4,534,Loyal Customers,2,Repeat
+TP-21130,Theone Pippenger,Consumer,2012-08-09,2013-06-04,2,5,1122.15,63.4,575,561.08,2,3,5,235,Can't Lose Them,8,Repeat
+TP-21565,Tracy Poddar,Corporate,2012-09-19,2012-09-19,1,4,62.76,30.3,833,62.76,2,1,2,212,Hibernating / Lost,9,One-time
+TR-21325,Toby Ritter,Consumer,2011-12-01,2014-04-06,2,7,264.0,79.88,269,132.0,4,3,4,434,Loyal Customers,2,Repeat
+TS-11505,Tony Sayre,Consumer,2014-03-19,2014-03-19,1,4,571.32,-571.32,287,571.32,4,1,5,415,Potential Loyalists,3,One-time
+TS-11655,Trudy Schmidt,Consumer,2014-06-12,2014-06-12,1,1,176.22,45.81,202,176.22,4,1,3,413,New / Recent Customers,4,One-time
+TS-21085,Thais Sissman,Consumer,2012-06-20,2012-06-20,1,9,298.62,35.82,924,298.62,1,1,4,114,At Risk,7,One-time
+TS-21160,Theresa Swint,Corporate,2012-04-20,2012-04-20,1,2,12.96,6.22,985,12.96,1,1,1,111,Hibernating / Lost,9,One-time
+TS-21205,Thomas Seio,Corporate,2012-04-26,2012-04-26,1,1,150.15,-11.7,979,150.15,1,1,3,113,Hibernating / Lost,9,One-time
+TS-21340,Toby Swindell,Consumer,2013-11-13,2014-10-10,2,7,2184.8,388.1,82,1092.4,5,3,5,535,Champions,1,Repeat
+TS-21370,Todd Sumrall,Corporate,2011-10-06,2014-11-25,3,15,3098.17,739.34,36,1032.72,5,5,5,555,Champions,1,Repeat
+TS-21430,Tom Stivers,Corporate,2012-11-29,2012-11-29,1,5,1481.48,417.78,762,1481.48,2,1,5,215,At Risk,7,One-time
+TS-21505,Tony Sayre,Consumer,2012-11-21,2012-11-21,1,6,453.6,-143.64,770,453.6,2,1,4,214,At Risk,7,One-time
+TS-21610,Troy Staebel,Consumer,2011-08-30,2013-09-06,2,11,196.81,-9.17,481,98.41,3,3,3,333,Needs Attention,5,Repeat
+TT-21070,Ted Trevino,Consumer,2013-06-09,2014-11-30,4,8,1452.06,252.1,31,363.02,5,5,5,555,Champions,1,Repeat
+TT-21265,Tim Taslimi,Corporate,2014-11-10,2014-11-10,1,5,16.48,-19.02,51,16.48,5,1,1,511,New / Recent Customers,4,One-time
+TT-21460,Tonja Turnell,Home Office,2014-07-16,2014-07-16,1,5,550.2,241.95,168,550.2,4,1,5,415,Potential Loyalists,3,One-time
+TW-21025,Tamara Willingham,Home Office,2011-10-19,2014-07-22,3,8,311.26,20.41,162,103.75,4,5,4,454,Champions,1,Repeat
+VB-21745,Victoria Brennan,Corporate,2013-05-02,2013-05-02,1,6,171.88,34.36,608,171.88,2,1,3,213,Hibernating / Lost,9,One-time
+VD-11670,Valerie Dominguez,Consumer,2014-02-17,2014-02-17,1,2,63.9,23.64,317,63.9,4,1,2,412,New / Recent Customers,4,One-time
+VG-11805,Vivek Grady,Corporate,2014-08-18,2014-08-18,1,1,13.5,5.4,135,13.5,4,1,1,411,New / Recent Customers,4,One-time
+VM-21835,Vivian Mathis,Consumer,2014-09-11,2014-09-11,1,3,342.79,-30.53,111,342.79,5,1,4,514,Potential Loyalists,3,One-time
+VP-21730,Victor Preis,Home Office,2013-09-10,2013-09-10,1,2,230.88,99.24,477,230.88,3,1,4,314,Needs Attention,5,One-time
+VS-21820,Vivek Sundaresam,Consumer,2011-04-08,2011-04-08,1,6,1666.66,18.4,1363,1666.66,1,1,5,115,At Risk,7,One-time
+VT-11700,Valerie Takahito,Home Office,2012-01-10,2012-01-10,1,6,95.76,5.58,1086,95.76,1,1,3,113,Hibernating / Lost,9,One-time
+VT-21700,Valerie Takahito,Home Office,2012-03-13,2013-07-30,3,14,733.11,-30.32,519,244.37,3,5,5,355,Loyal Customers,2,Repeat
+VW-21775,Victoria Wilson,Corporate,2013-09-26,2013-09-26,1,5,43.65,-23.4,461,43.65,3,1,2,312,About to Sleep,6,One-time
+WB-21850,William Brown,Consumer,2013-12-12,2014-11-12,2,9,255.52,89.7,49,127.76,5,3,4,534,Loyal Customers,2,Repeat
+XP-21865,Xylona Preis,Consumer,2014-08-23,2014-08-23,1,2,227.07,37.83,130,227.07,4,1,4,414,Potential Loyalists,3,One-time
+YS-11880,Yana Sorensen,Corporate,2011-12-03,2011-12-03,1,1,29.85,6.84,1124,29.85,1,1,1,111,Hibernating / Lost,9,One-time
+YS-21880,Yana Sorensen,Corporate,2012-08-10,2014-05-12,2,5,192.96,36.54,233,96.48,4,3,3,433,Potential Loyalists,3,Repeat
+ZC-21910,Zuschuss Carroll,Consumer,2011-09-23,2012-07-30,2,9,159.59,-19.78,884,79.79,2,3,3,233,At Risk,7,Repeat
+ZD-21925,Zuschuss Donatelli,Consumer,2011-12-05,2011-12-05,1,3,324.45,68.13,1122,324.45,1,1,4,114,At Risk,7,One-time

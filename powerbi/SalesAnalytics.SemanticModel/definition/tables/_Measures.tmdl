@@ -1,0 +1,483 @@
+table _Measures
+	lineageTag: 9720fee7-8fb8-58cd-b8aa-39f829ee44dc
+
+	/// Net sales after discount.
+	measure 'Total Sales' = SUM(fact_sales[Sales])
+		formatString: \$#,0
+		displayFolder: 1 Core KPIs
+		lineageTag: 89d5cfc1-675c-5f2b-8d18-ae94849531a9
+
+	/// Profit after cost of goods, discount and shipping.
+	measure 'Total Profit' = SUM(fact_sales[Profit])
+		formatString: \$#,0
+		displayFolder: 1 Core KPIs
+		lineageTag: b7eef798-4dcb-5e14-8a83-137b2ed29f0d
+
+	/// Total Profit / Total Sales.
+	measure 'Profit Margin %' = DIVIDE([Total Profit], [Total Sales])
+		formatString: 0.0%
+		displayFolder: 1 Core KPIs
+		lineageTag: e8de2aa8-ccb6-57ec-8488-0df7809a5ae2
+
+	/// Distinct order IDs.
+	measure 'Total Orders' = DISTINCTCOUNT(fact_sales[Order ID])
+		formatString: #,0
+		displayFolder: 1 Core KPIs
+		lineageTag: b840304e-8fcd-5e0b-9000-9fad6988ac08
+
+	/// Distinct customers who ordered.
+	measure 'Total Customers' = DISTINCTCOUNT(fact_sales[Customer ID])
+		formatString: #,0
+		displayFolder: 1 Core KPIs
+		lineageTag: 7e5d2ed5-be00-56e9-99b2-55325766dff3
+
+	/// Total quantity.
+	measure 'Units Sold' = SUM(fact_sales[Quantity])
+		formatString: #,0
+		displayFolder: 1 Core KPIs
+		lineageTag: 3ab77e96-42ad-5876-b98e-6718c660f6b8
+
+	/// Sales per order (AOV).
+	measure 'Avg Order Value' = DIVIDE([Total Sales], [Total Orders])
+		formatString: \$#,0
+		displayFolder: 1 Core KPIs
+		lineageTag: 46d2e1ed-92c8-58e4-86b5-2b881054547c
+
+	/// Average profit earned per order.
+	measure 'Profit per Order' = DIVIDE([Total Profit], [Total Orders])
+		formatString: \$#,0
+		displayFolder: 1 Core KPIs
+		lineageTag: 6985db01-643e-5b5f-87d4-f90bdc8d99b8
+
+	/// Average revenue per active customer.
+	measure 'Sales per Customer' = DIVIDE([Total Sales], [Total Customers])
+		formatString: \$#,0
+		displayFolder: 1 Core KPIs
+		lineageTag: f0ac8cbb-070f-555a-852a-ec2354e076e5
+
+	/// Order frequency.
+	measure 'Avg Orders per Customer' = DIVIDE([Total Orders], [Total Customers])
+		formatString: 0.00
+		displayFolder: 1 Core KPIs
+		lineageTag: 898f0308-3ca9-58b5-9c08-cdb22c48af88
+
+	/// Net sales per unit.
+	measure 'Avg Selling Price per Unit' = DIVIDE([Total Sales], [Units Sold])
+		formatString: \$#,0.00
+		displayFolder: 1 Core KPIs
+		lineageTag: 81b5d315-522b-5c5f-ae2a-b2a0b65f26af
+
+	/// Sales minus profit.
+	measure 'Total Cost' = SUM(fact_sales[Cost])
+		formatString: \$#,0
+		displayFolder: 1 Core KPIs
+		lineageTag: 8adb2dbf-dbf5-5fa8-96a2-9ca9113dc63a
+
+	/// Distinct products with sales.
+	measure 'Products Sold' = DISTINCTCOUNT(fact_sales[Product Key])
+		formatString: #,0
+		displayFolder: 1 Core KPIs
+		lineageTag: a58255ac-d912-5e40-b422-26a44b16c2d9
+
+	/// Countries with at least one sale in the current filter context.
+	measure 'Countries Served' = COUNTROWS(FILTER(VALUES(dim_geography[Country]), [Total Sales] > 0))
+		formatString: #,0
+		displayFolder: 1 Core KPIs
+		lineageTag: 7f04567a-619b-59a7-9dec-91935a93ed3f
+
+	/// Sales in the same period last year.
+	measure 'Sales PY' = CALCULATE([Total Sales], SAMEPERIODLASTYEAR(dim_date[Date]))
+		formatString: \$#,0
+		displayFolder: 2 Time Intelligence
+		lineageTag: a3147148-87ca-5a74-a0e4-b35adb19c4f0
+
+	/// Profit in the same period last year.
+	measure 'Profit PY' = CALCULATE([Total Profit], SAMEPERIODLASTYEAR(dim_date[Date]))
+		formatString: \$#,0
+		displayFolder: 2 Time Intelligence
+		lineageTag: 45dbbea1-90c9-599b-8f8b-9c5b3dd421d6
+
+	/// Orders in the same period last year.
+	measure 'Orders PY' = CALCULATE([Total Orders], SAMEPERIODLASTYEAR(dim_date[Date]))
+		formatString: #,0
+		displayFolder: 2 Time Intelligence
+		lineageTag: 8b47b8ce-93e7-5ad6-866f-e22b6ff69f66
+
+	/// Customers in the same period last year.
+	measure 'Customers PY' = CALCULATE([Total Customers], SAMEPERIODLASTYEAR(dim_date[Date]))
+		formatString: #,0
+		displayFolder: 2 Time Intelligence
+		lineageTag: a05ef91d-59ef-5ca1-a5e8-eeca2b1e2f77
+
+	/// Average order value last year.
+	measure 'AOV PY' = DIVIDE([Sales PY], [Orders PY])
+		formatString: \$#,0
+		displayFolder: 2 Time Intelligence
+		lineageTag: 1d0d2cc1-7e0b-559c-bbe8-56e4bc3f54a4
+
+	/// Year-over-year sales growth.
+	measure 'Sales YoY %' =
+			VAR _py = [Sales PY]
+			RETURN IF(NOT ISBLANK(_py), DIVIDE([Total Sales] - _py, _py))
+		formatString: ▲ 0.0%;▼ 0.0%;0.0%
+		displayFolder: 2 Time Intelligence
+		lineageTag: 41357025-e448-5c9e-a72b-0415e10e7a60
+
+	/// Year-over-year profit growth (uses |PY| so a negative base does not flip the sign).
+	measure 'Profit YoY %' =
+			VAR _py = [Profit PY]
+			RETURN IF(NOT ISBLANK(_py), DIVIDE([Total Profit] - _py, ABS(_py)))
+		formatString: ▲ 0.0%;▼ 0.0%;0.0%
+		displayFolder: 2 Time Intelligence
+		lineageTag: f0bee801-243d-5d35-b89b-b4ccc7ed2c34
+
+	/// Year-over-year order growth.
+	measure 'Orders YoY %' =
+			VAR _py = [Orders PY]
+			RETURN IF(NOT ISBLANK(_py), DIVIDE([Total Orders] - _py, _py))
+		formatString: ▲ 0.0%;▼ 0.0%;0.0%
+		displayFolder: 2 Time Intelligence
+		lineageTag: 2733d023-ac5c-5c5a-a42a-e9c42b734097
+
+	/// Year-over-year growth in active customers.
+	measure 'Customers YoY %' =
+			VAR _py = [Customers PY]
+			RETURN IF(NOT ISBLANK(_py), DIVIDE([Total Customers] - _py, _py))
+		formatString: ▲ 0.0%;▼ 0.0%;0.0%
+		displayFolder: 2 Time Intelligence
+		lineageTag: 4088820a-be5f-5a62-8d49-a5f9ba145ee7
+
+	/// Year-over-year change in average order value.
+	measure 'AOV YoY %' =
+			VAR _py = [AOV PY]
+			RETURN IF(NOT ISBLANK(_py), DIVIDE([Avg Order Value] - _py, _py))
+		formatString: ▲ 0.0%;▼ 0.0%;0.0%
+		displayFolder: 2 Time Intelligence
+		lineageTag: d11f6a8c-38be-5df5-9a40-0aac4cf38198
+
+	/// Profit-margin change vs last year in percentage points.
+	measure 'Margin Change vs PY (pts)' =
+			VAR _pm = DIVIDE([Profit PY], [Sales PY])
+			RETURN IF(NOT ISBLANK(_pm), [Profit Margin %] - _pm)
+		formatString: ▲ 0.0%;▼ 0.0%;0.0%
+		displayFolder: 2 Time Intelligence
+		lineageTag: d3eef139-1f99-5f3f-b01f-aa983800eb6a
+
+	/// Absolute sales change vs last year.
+	measure 'Sales YoY Change' =
+			VAR _py = [Sales PY]
+			RETURN IF(NOT ISBLANK(_py), [Total Sales] - _py)
+		formatString: \$#,0;-\$#,0
+		displayFolder: 2 Time Intelligence
+		lineageTag: a21918aa-ef16-5003-9edb-906a97048925
+
+	/// Year-to-date sales.
+	measure 'Sales YTD' = TOTALYTD([Total Sales], dim_date[Date])
+		formatString: \$#,0
+		displayFolder: 2 Time Intelligence
+		lineageTag: bd7f77d0-b474-5722-ab03-561420ff5ddd
+
+	/// Year-to-date sales for the prior year.
+	measure 'Sales PY YTD' = CALCULATE([Sales YTD], SAMEPERIODLASTYEAR(dim_date[Date]))
+		formatString: \$#,0
+		displayFolder: 2 Time Intelligence
+		lineageTag: 3831aa0b-f2b9-53ee-ba38-c6937ad75592
+
+	/// Quarter-to-date sales.
+	measure 'Sales QTD' = TOTALQTD([Total Sales], dim_date[Date])
+		formatString: \$#,0
+		displayFolder: 2 Time Intelligence
+		lineageTag: 3f8092c1-32ac-5d63-b068-dfbdb128a0e3
+
+	/// Month-over-month sales growth.
+	measure 'Sales MoM %' =
+			VAR _pm = CALCULATE([Total Sales], DATEADD(dim_date[Date], -1, MONTH))
+			RETURN IF(NOT ISBLANK(_pm), DIVIDE([Total Sales] - _pm, _pm))
+		formatString: ▲ 0.0%;▼ 0.0%;0.0%
+		displayFolder: 2 Time Intelligence
+		lineageTag: 64eaf47f-9dd9-5e9a-be98-b2ca57f531fb
+
+	/// Average monthly sales over the trailing 3 months.
+	measure 'Sales 3M Moving Avg' =
+			VAR _window = DATESINPERIOD(dim_date[Date], MAX(dim_date[Date]), -3, MONTH)
+			VAR _months = CALCULATE(DISTINCTCOUNT(dim_date[Year-Month]), _window)
+			RETURN DIVIDE(CALCULATE([Total Sales], _window), _months)
+		formatString: \$#,0
+		displayFolder: 2 Time Intelligence
+		lineageTag: 8f208e0b-4131-57a8-95f3-e1d47e8f0f62
+
+	/// Trailing-twelve-month sales.
+	measure 'Sales Rolling 12M' = CALCULATE([Total Sales], DATESINPERIOD(dim_date[Date], MAX(dim_date[Date]), -12, MONTH))
+		formatString: \$#,0
+		displayFolder: 2 Time Intelligence
+		lineageTag: b44c189c-2252-52f4-a822-af737bfffbde
+
+	/// Running total of sales across the selected date range.
+	measure 'Cumulative Sales' = CALCULATE([Total Sales], FILTER(ALLSELECTED(dim_date[Date]), dim_date[Date] <= MAX(dim_date[Date])))
+		formatString: \$#,0
+		displayFolder: 2 Time Intelligence
+		lineageTag: 97ae54a9-2846-5720-b419-57254f0612c8
+
+	/// Customers whose very first order falls inside the selected period.
+	measure 'New Customers' =
+			VAR _start = MIN(dim_date[Date])
+			VAR _end = MAX(dim_date[Date])
+			RETURN CALCULATE(DISTINCTCOUNT(fact_sales[Customer ID]), FILTER(dim_customer, dim_customer[First Order Date] >= _start && dim_customer[First Order Date] <= _end))
+		formatString: #,0
+		displayFolder: 3 Customers
+		lineageTag: b1d3d942-dbf4-5275-9053-2be1d1f2ddd1
+
+	/// Active customers who first ordered before the selected period.
+	measure 'Returning Customers' = [Total Customers] - [New Customers]
+		formatString: #,0
+		displayFolder: 3 Customers
+		lineageTag: f605524c-83da-57ab-b69f-a0d697549a78
+
+	/// Customers with more than one order in the whole data set.
+	measure 'Repeat Customers (Lifetime)' = CALCULATE(DISTINCTCOUNT(fact_sales[Customer ID]), dim_customer[Total Orders] > 1)
+		formatString: #,0
+		displayFolder: 3 Customers
+		lineageTag: 05d01dab-8b06-5379-9b00-16c59013a3ff
+
+	/// Share of customers who ordered more than once.
+	measure 'Repeat Customer %' = DIVIDE([Repeat Customers (Lifetime)], [Total Customers])
+		formatString: 0.0%
+		displayFolder: 3 Customers
+		lineageTag: 3712e3e1-8a87-5f07-825a-22465a205f4e
+
+	/// Customers in the RFM Champions segment.
+	measure 'Champion Customers' = CALCULATE([Total Customers], dim_customer[RFM Segment] = "Champions")
+		formatString: #,0
+		displayFolder: 3 Customers
+		lineageTag: 9ae071fa-05e1-5a20-a54c-a36da615ef3c
+
+	/// High-value customers that have not ordered recently.
+	measure 'At-Risk Customers' = CALCULATE([Total Customers], dim_customer[RFM Segment] IN {"At Risk", "Can't Lose Them"})
+		formatString: #,0
+		displayFolder: 3 Customers
+		lineageTag: d3085d7a-82a8-5703-aefb-020e9d0c9c23
+
+	/// Simple average discount per order line.
+	measure 'Avg Discount %' = AVERAGE(fact_sales[Discount])
+		formatString: 0.0%
+		displayFolder: 4 Profit & Discount
+		lineageTag: 7939783e-2d09-576a-b49a-e09bb12d0e5b
+
+	/// List-price sales before discounts.
+	measure 'Gross Sales (Before Discount)' = SUM(fact_sales[Sales Before Discount])
+		formatString: \$#,0
+		displayFolder: 4 Profit & Discount
+		lineageTag: de691729-9ce6-51a4-b114-0942d5db4401
+
+	/// Dollar value of discounts given.
+	measure 'Discount Given ($)' = SUM(fact_sales[Discount Amount])
+		formatString: \$#,0
+		displayFolder: 4 Profit & Discount
+		lineageTag: 1c6b30b1-166a-5d84-8b0c-a32d2fa888c5
+
+	/// Discount dollars as a share of gross sales.
+	measure 'Discount Rate % (Value-Weighted)' = DIVIDE([Discount Given ($)], [Gross Sales (Before Discount)])
+		formatString: 0.0%
+		displayFolder: 4 Profit & Discount
+		lineageTag: 6ac8e761-e2f2-5b51-a814-713295b17e1d
+
+	/// Number of order lines.
+	measure 'Order Lines' = COUNTROWS(fact_sales)
+		formatString: #,0
+		displayFolder: 4 Profit & Discount
+		lineageTag: d05c0a00-7927-5b91-8daa-2abd40895542
+
+	/// Order lines with negative profit.
+	measure 'Loss-Making Lines' = CALCULATE(COUNTROWS(fact_sales), fact_sales[Is Loss Making] = 1)
+		formatString: #,0
+		displayFolder: 4 Profit & Discount
+		lineageTag: 31656727-9e6f-501d-9f3e-d763657e65a2
+
+	/// Share of order lines that lose money.
+	measure 'Loss-Making Line %' = DIVIDE([Loss-Making Lines], [Order Lines])
+		formatString: 0.0%
+		displayFolder: 4 Profit & Discount
+		lineageTag: eba0177c-4109-520f-a869-419f977cfd08
+
+	/// Total profit on loss-making lines (negative number).
+	measure 'Loss Amount' = CALCULATE([Total Profit], fact_sales[Profit] < 0)
+		formatString: \$#,0;-\$#,0
+		displayFolder: 4 Profit & Discount
+		lineageTag: 131780aa-ec5f-53ca-befc-21da15958b2b
+
+	/// Order lines discounted by more than 30%.
+	measure 'Lines Over 30% Discount' = CALCULATE(COUNTROWS(fact_sales), fact_sales[Discount] > 0.3)
+		formatString: #,0
+		displayFolder: 4 Profit & Discount
+		lineageTag: 0b761dff-e757-5f32-a3b0-3eeca1313cae
+
+	/// Profit earned on lines discounted by more than 30%.
+	measure 'Profit on >30% Discount Lines' = CALCULATE([Total Profit], fact_sales[Discount] > 0.3)
+		formatString: \$#,0;-\$#,0
+		displayFolder: 4 Profit & Discount
+		lineageTag: e146fbaf-9e92-5ad6-993d-38d2a4682a4d
+
+	/// Share of total sales in the current selection.
+	measure 'Sales Share %' = DIVIDE([Total Sales], CALCULATE([Total Sales], ALLSELECTED()))
+		formatString: 0.0%
+		displayFolder: 4 Profit & Discount
+		lineageTag: c1094fc6-222e-5122-87d9-05c1ba4d837d
+
+	/// Share of total profit in the current selection.
+	measure 'Profit Share %' = DIVIDE([Total Profit], CALCULATE([Total Profit], ALLSELECTED()))
+		formatString: 0.0%
+		displayFolder: 4 Profit & Discount
+		lineageTag: 6de80835-41a9-5850-986f-ef2cb0c2125c
+
+	/// Countries with negative total profit.
+	measure 'Loss-Making Countries' = COUNTROWS(FILTER(VALUES(dim_geography[Country]), [Total Profit] < 0))
+		formatString: #,0
+		displayFolder: 4 Profit & Discount
+		lineageTag: 5ad072a6-be20-5733-9032-89b1400e5ed4
+
+	/// Average days between order and shipment.
+	measure 'Avg Ship Days' = AVERAGE(fact_sales[Ship Days])
+		formatString: 0.0
+		displayFolder: 5 Shipping
+		lineageTag: 6ed605cd-08f5-5bea-bed3-42e2752ddd1c
+
+	/// Total shipping cost.
+	measure 'Shipping Cost' = SUM(fact_sales[Shipping Cost])
+		formatString: \$#,0
+		displayFolder: 5 Shipping
+		lineageTag: c8593154-a519-58d1-8d84-2bbd05caaabd
+
+	/// Shipping cost as a share of sales.
+	measure 'Shipping Cost % of Sales' = DIVIDE([Shipping Cost], [Total Sales])
+		formatString: 0.0%
+		displayFolder: 5 Shipping
+		lineageTag: 60b31185-0ef3-5db7-b17c-7f395d155e97
+
+	/// Share of lines shipped Same Day or First Class.
+	measure 'Express Share %' = DIVIDE(CALCULATE(COUNTROWS(fact_sales), fact_sales[Ship Mode] IN {"Same Day", "First Class"}), COUNTROWS(fact_sales))
+		formatString: 0.0%
+		displayFolder: 5 Shipping
+		lineageTag: 4663dd6a-a8ca-5fdd-86aa-b32e80f35be6
+
+	/// Rank of the product by sales in the current selection.
+	measure 'Product Rank (Sales)' = RANKX(ALLSELECTED(dim_product[Product Name]), [Total Sales], , DESC, Dense)
+		formatString: 0
+		displayFolder: 6 Rankings (Top-N helpers)
+		lineageTag: 041adaf5-4fbe-5e5b-8e15-232f6390c0d5
+
+	/// Rank of the product by profit, lowest first.
+	measure 'Product Rank (Profit, Worst First)' = RANKX(ALLSELECTED(dim_product[Product Name]), [Total Profit], , ASC, Dense)
+		formatString: 0
+		displayFolder: 6 Rankings (Top-N helpers)
+		lineageTag: 3a6f8f2b-4689-52ca-8159-63dfbc4065d6
+
+	/// Rank of the country by sales.
+	measure 'Country Rank (Sales)' = RANKX(ALLSELECTED(dim_geography[Country]), [Total Sales], , DESC, Dense)
+		formatString: 0
+		displayFolder: 6 Rankings (Top-N helpers)
+		lineageTag: 7d1fb9ae-17ef-518e-9015-65bc0b1bc8a3
+
+	/// Rank of the country by profit, highest first.
+	measure 'Country Rank (Profit)' = RANKX(ALLSELECTED(dim_geography[Country]), [Total Profit], , DESC, Dense)
+		formatString: 0
+		displayFolder: 6 Rankings (Top-N helpers)
+		lineageTag: 489507c0-6c10-551c-a0f8-a79efa98f002
+
+	/// Rank of the country by profit, lowest first.
+	measure 'Country Rank (Profit, Worst First)' = RANKX(ALLSELECTED(dim_geography[Country]), [Total Profit], , ASC, Dense)
+		formatString: 0
+		displayFolder: 6 Rankings (Top-N helpers)
+		lineageTag: 03703181-65c4-564a-80c2-2755308fa951
+
+	/// Rank of the customer by sales.
+	measure 'Customer Rank (Sales)' = RANKX(ALLSELECTED(dim_customer), [Total Sales], , DESC, Dense)
+		formatString: 0
+		displayFolder: 6 Rankings (Top-N helpers)
+		lineageTag: ae765845-35fc-5b46-818b-f8df3866c61f
+
+	/// Sales for the 10 best-selling products only (others BLANK).
+	measure 'Top 10 Product Sales' = IF([Product Rank (Sales)] <= 10, [Total Sales])
+		formatString: \$#,0
+		displayFolder: 6 Rankings (Top-N helpers)
+		lineageTag: 876c40b2-4d95-52d7-a85a-5c4f5e3909ef
+
+	/// Profit for the 10 least profitable products only.
+	measure 'Bottom 10 Product Profit' = IF([Product Rank (Profit, Worst First)] <= 10, [Total Profit])
+		formatString: \$#,0;-\$#,0
+		displayFolder: 6 Rankings (Top-N helpers)
+		lineageTag: 79cc44e4-9633-5737-889d-c58a3046715b
+
+	/// Sales for the 10 best-selling countries only.
+	measure 'Top 10 Country Sales' = IF([Country Rank (Sales)] <= 10, [Total Sales])
+		formatString: \$#,0
+		displayFolder: 6 Rankings (Top-N helpers)
+		lineageTag: 324c08ca-e848-5aca-b087-2054d7eea76c
+
+	/// Profit for the 10 most profitable countries only.
+	measure 'Top 10 Country Profit' = IF([Country Rank (Profit)] <= 10, [Total Profit])
+		formatString: \$#,0;-\$#,0
+		displayFolder: 6 Rankings (Top-N helpers)
+		lineageTag: 13638869-aff1-5f60-9475-b15240575590
+
+	/// Profit for the 10 least profitable countries only.
+	measure 'Bottom 10 Country Profit' = IF([Country Rank (Profit, Worst First)] <= 10, [Total Profit])
+		formatString: \$#,0;-\$#,0
+		displayFolder: 6 Rankings (Top-N helpers)
+		lineageTag: cf2adba7-6331-509b-a670-a0e4a759dd99
+
+	/// Sales for the 10 largest customers only.
+	measure 'Top 10 Customer Sales' = IF([Customer Rank (Sales)] <= 10, [Total Sales])
+		formatString: \$#,0
+		displayFolder: 6 Rankings (Top-N helpers)
+		lineageTag: 1d9e9a86-97ff-5153-bd92-1c919cf866c3
+
+	/// Profit for the 10 largest customers only.
+	measure 'Top 10 Customer Profit' = IF([Customer Rank (Sales)] <= 10, [Total Profit])
+		formatString: \$#,0;-\$#,0
+		displayFolder: 6 Rankings (Top-N helpers)
+		lineageTag: 9089989a-5c59-5fd7-8de7-91d2fc73d6ae
+
+	/// Orders for the 10 largest customers only.
+	measure 'Top 10 Customer Orders' = IF([Customer Rank (Sales)] <= 10, [Total Orders])
+		formatString: #,0
+		displayFolder: 6 Rankings (Top-N helpers)
+		lineageTag: aa0ff59b-c172-5d96-a5b3-3cb3c5804624
+
+	/// Hex colour: coral for losses, teal for profits.
+	measure 'Profit Color' = IF([Total Profit] < 0, "#E4572E", "#13A89E")
+		displayFolder: 7 Conditional Formatting
+		lineageTag: 5f1f5697-eb48-5397-aaa5-ca7438a6bae7
+
+	/// Hex colour by margin band: <0 coral, <10% amber, otherwise teal.
+	measure 'Margin Color' =
+			VAR _m = [Profit Margin %]
+			RETURN IF(ISBLANK(_m), "#8D99AE", IF(_m < 0, "#E4572E", IF(_m < 0.1, "#F5A623", "#13A89E")))
+		displayFolder: 7 Conditional Formatting
+		lineageTag: 12efb2d5-4673-507c-bee5-683c18c9fae5
+
+	/// Five-step teal heat-map colour for the Year x Month matrix.
+	measure 'Sales Heat Color' =
+			VAR _v = [Total Sales]
+			VAR _max = CALCULATE(MAXX(VALUES(dim_date[Year-Month]), [Total Sales]), ALLSELECTED(dim_date))
+			VAR _r = DIVIDE(_v, _max)
+			RETURN SWITCH(TRUE(), ISBLANK(_v), "#FFFFFF", _r >= 0.8, "#2FB0A5", _r >= 0.6, "#5EC4BB", _r >= 0.4, "#8FD6CF", _r >= 0.2, "#BDE7E3", "#E8F6F5")
+		displayFolder: 7 Conditional Formatting
+		lineageTag: 2e34ebab-c905-5c4e-a09b-8d43a5d54e14
+
+	column Dummy
+		dataType: int64
+		isHidden
+		lineageTag: c7a7b42d-8dc6-55e8-83d4-ef5d75ce59b4
+		summarizeBy: none
+		sourceColumn: Dummy
+
+	partition _Measures = m
+		mode: import
+		source =
+				let
+					Source = #table(type table [Dummy = Int64.Type], {{1}})
+				in
+					Source
+
+	annotation PBI_ResultType = Table
+

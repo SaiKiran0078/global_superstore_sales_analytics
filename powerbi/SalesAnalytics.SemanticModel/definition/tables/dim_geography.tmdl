@@ -1,0 +1,93 @@
+table dim_geography
+	lineageTag: c388032a-3fe3-5746-95e2-9238bddea1fb
+
+	column 'Geography Key'
+		dataType: int64
+		isHidden
+		isKey
+		formatString: 0
+		lineageTag: 2aa16513-1213-5986-bb70-081f3a581666
+		summarizeBy: none
+		sourceColumn: geography_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column City
+		dataType: string
+		lineageTag: 0c943be2-264a-502c-8784-38518b20428a
+		dataCategory: City
+		summarizeBy: none
+		sourceColumn: city
+
+		annotation SummarizationSetBy = Automatic
+
+	column State
+		dataType: string
+		lineageTag: f9dc29e6-c807-55c7-b52d-b7acb61124a9
+		dataCategory: StateOrProvince
+		summarizeBy: none
+		sourceColumn: state
+
+		annotation SummarizationSetBy = Automatic
+
+	column Country
+		dataType: string
+		lineageTag: ebb10df8-157e-5e67-bde1-d0677f921ed8
+		dataCategory: Country
+		summarizeBy: none
+		sourceColumn: country
+
+		annotation SummarizationSetBy = Automatic
+
+	column Region
+		dataType: string
+		lineageTag: a6938f4c-08fc-5a0c-a72e-aaf479253feb
+		summarizeBy: none
+		sourceColumn: region
+
+		annotation SummarizationSetBy = Automatic
+
+	column Market
+		dataType: string
+		lineageTag: f80c81c7-7993-5a43-94ed-1c81b21d8f7a
+		summarizeBy: none
+		sourceColumn: market
+
+		annotation SummarizationSetBy = Automatic
+
+	hierarchy 'Geography Hierarchy'
+		lineageTag: 575df598-4cf0-5c35-b24b-314460012c81
+
+		level Market
+			lineageTag: ca8c5dd1-6bab-5b26-81b7-432ebf1ac3e8
+			column: Market
+
+		level Region
+			lineageTag: 90d0fc80-2ae8-56d9-8d7f-f2037a77e785
+			column: Region
+
+		level Country
+			lineageTag: 8d7b774f-2ee2-58b5-928e-d57f4ed03df9
+			column: Country
+
+		level State
+			lineageTag: 588a5a13-4ae1-500d-8d57-7607a296d222
+			column: State
+
+		level City
+			lineageTag: 4038fb3f-e744-5987-bc6a-22e43226a895
+			column: City
+
+	partition dim_geography = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "dim_geography.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+					Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+					Selected = Table.SelectColumns(Headers, {"geography_key", "city", "state", "country", "region", "market"}),
+					Typed = Table.TransformColumnTypes(Selected, {{"geography_key", Int64.Type}, {"city", type text}, {"state", type text}, {"country", type text}, {"region", type text}, {"market", type text}}, "en-US")
+				in
+					Typed
+
+	annotation PBI_ResultType = Table
+

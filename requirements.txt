@@ -1,0 +1,10 @@
+# Python 3.10+  (developed and verified on Python 3.13)
+# Verified with: pandas 3.0, numpy 2.5, matplotlib 3.11, seaborn 0.13, scipy 1.18, scikit-learn 1.9
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+seaborn>=0.12
+scipy>=1.10
+scikit-learn>=1.3
+# Optional - only needed to open/re-run the notebook in Jupyter
+# jupyterlab>=4.0

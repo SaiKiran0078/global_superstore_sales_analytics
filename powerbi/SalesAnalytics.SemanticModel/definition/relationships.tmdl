@@ -1,0 +1,31 @@
+relationship b509bd98-014d-57c8-bd0b-dfa8fe0c9aa6
+	fromColumn: fact_sales.'Order Date'
+	toColumn: dim_date.Date
+
+relationship 721bfef9-8ecd-5a15-9ed3-80b8bdd97abb
+	fromColumn: fact_sales.'Customer ID'
+	toColumn: dim_customer.'Customer ID'
+
+relationship 5c13ca2b-a2e1-5abb-b57a-6b599dbe1d9a
+	fromColumn: fact_sales.'Product Key'
+	toColumn: dim_product.'Product Key'
+
+relationship 0d708138-1e99-5e55-a3e3-92bfc17cf45a
+	fromColumn: fact_sales.'Geography Key'
+	toColumn: dim_geography.'Geography Key'
+
+relationship dbcce895-e55d-4758-b9ce-04ab5fceb0dd
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dim_customer.'First Order Date'
+	toColumn: LocalDateTable_c54ea0da-7fd5-492e-bf5e-4318f4579cc1.Date
+
+relationship 2bd554d9-526d-45b5-9294-de26935c783a
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dim_customer.'Last Order Date'
+	toColumn: LocalDateTable_aa4da0d9-0434-422f-8053-8eeb208a987a.Date
+
+relationship 85629b04-2f8f-4a84-b7c0-72a031dcc739
+	joinOnDateBehavior: datePartOnly
+	fromColumn: fact_sales.'Ship Date'
+	toColumn: LocalDateTable_23974ace-effe-4821-9887-cb393e33391a.Date
+

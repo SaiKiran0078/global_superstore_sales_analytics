@@ -1,0 +1,237 @@
+table fact_sales
+	lineageTag: db7f8207-ad56-52cf-a3b8-872099d4fbbc
+
+	column 'Row ID'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 3fa92d8c-7410-5f52-b12a-6962d9314e06
+		summarizeBy: count
+		sourceColumn: row_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Order ID'
+		dataType: string
+		lineageTag: 8380f02a-1e66-50e0-8a17-b0a468f1046c
+		summarizeBy: none
+		sourceColumn: order_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Order Date'
+		dataType: dateTime
+		formatString: dd-mmm-yyyy
+		lineageTag: 56a6cbd0-6fd4-5fc4-94ae-7dac5bc6b4c9
+		summarizeBy: none
+		sourceColumn: order_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Ship Date'
+		dataType: dateTime
+		formatString: dd-mmm-yyyy
+		lineageTag: 33b2fe17-cefc-57c9-a69c-8e3da61af598
+		summarizeBy: none
+		sourceColumn: ship_date
+
+		variation Variation
+			isDefault
+			relationship: 85629b04-2f8f-4a84-b7c0-72a031dcc739
+			defaultHierarchy: LocalDateTable_23974ace-effe-4821-9887-cb393e33391a.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Customer ID'
+		dataType: string
+		isHidden
+		lineageTag: 5a617114-c278-5f3b-b2bb-76fe1714597b
+		summarizeBy: none
+		sourceColumn: customer_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product Key'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: aa14e5d3-5fc8-54e2-945a-5f070ad97539
+		summarizeBy: none
+		sourceColumn: product_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Geography Key'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: f2cdb1bf-058d-56c4-9ce8-2165a2880b57
+		summarizeBy: none
+		sourceColumn: geography_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Ship Mode'
+		dataType: string
+		lineageTag: 525b8259-ff8c-512a-b086-fe10ff3045d7
+		summarizeBy: none
+		sourceColumn: ship_mode
+		sortByColumn: 'Ship Mode Order'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Ship Mode Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 77e812ac-f8cf-53cc-b432-393b8300f33d
+		summarizeBy: sum
+		sourceColumn: ship_mode_order
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Order Priority'
+		dataType: string
+		lineageTag: 7f6e49d8-8fc7-57f9-9338-f88bdb367809
+		summarizeBy: none
+		sourceColumn: order_priority
+		sortByColumn: 'Order Priority Order'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Order Priority Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 94bdb1ed-fcfc-582f-9288-7c1f17f997b4
+		summarizeBy: sum
+		sourceColumn: order_priority_order
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sales
+		dataType: double
+		formatString: \$#,0.00
+		lineageTag: 28ed03e0-aead-5cbf-977e-c537742b113b
+		summarizeBy: sum
+		sourceColumn: sales
+
+		annotation SummarizationSetBy = Automatic
+
+	column Quantity
+		dataType: int64
+		formatString: #,0
+		lineageTag: 6a81d383-8696-5ef1-b71f-faeab807c79e
+		summarizeBy: sum
+		sourceColumn: quantity
+
+		annotation SummarizationSetBy = Automatic
+
+	column Discount
+		dataType: double
+		formatString: 0%
+		lineageTag: 8abfb602-b3fa-54b3-9623-0bc9a64de24b
+		summarizeBy: sum
+		sourceColumn: discount
+
+		annotation SummarizationSetBy = Automatic
+
+	column Profit
+		dataType: double
+		formatString: \$#,0.00
+		lineageTag: 14da5b6f-7c56-50c7-acdf-79dcac966f9b
+		summarizeBy: sum
+		sourceColumn: profit
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Shipping Cost'
+		dataType: double
+		formatString: \$#,0.00
+		lineageTag: 856b4082-0c0f-56ec-b8d2-3fd22f3f9724
+		summarizeBy: sum
+		sourceColumn: shipping_cost
+
+		annotation SummarizationSetBy = Automatic
+
+	column Cost
+		dataType: double
+		formatString: \$#,0.00
+		lineageTag: 58443e0d-7739-5893-bd8d-3f6003a29b7c
+		summarizeBy: sum
+		sourceColumn: cost
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Sales Before Discount'
+		dataType: double
+		formatString: \$#,0.00
+		lineageTag: c98613c0-e108-5b27-81de-cafeafa61f2c
+		summarizeBy: sum
+		sourceColumn: sales_before_discount
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Discount Amount'
+		dataType: double
+		formatString: \$#,0.00
+		lineageTag: 1a29ae8c-2187-5a28-847e-6edfd07154d3
+		summarizeBy: sum
+		sourceColumn: discount_amount
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Ship Days'
+		dataType: int64
+		formatString: 0
+		lineageTag: cb3f2625-470d-59df-ac58-b64ecca7e854
+		summarizeBy: sum
+		sourceColumn: ship_days
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Discount Band'
+		dataType: string
+		lineageTag: 30392e64-baff-5989-bd2b-fb43238bfd10
+		summarizeBy: none
+		sourceColumn: discount_band
+		sortByColumn: 'Discount Band Order'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Discount Band Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 60cdf29a-f551-5fab-ac55-748ed2a1e33c
+		summarizeBy: sum
+		sourceColumn: discount_band_order
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Is Loss Making'
+		dataType: int64
+		formatString: 0
+		lineageTag: 8f496409-3195-5e78-a367-a8e787e0dfab
+		summarizeBy: sum
+		sourceColumn: is_loss_making
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_sales = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "fact_sales.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+					Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+					Selected = Table.SelectColumns(Headers, {"row_id", "order_id", "order_date", "ship_date", "customer_id", "product_key", "geography_key", "ship_mode", "ship_mode_order", "order_priority", "order_priority_order", "sales", "quantity", "discount", "profit", "shipping_cost", "cost", "sales_before_discount", "discount_amount", "ship_days", "discount_band", "discount_band_order", "is_loss_making"}),
+					Typed = Table.TransformColumnTypes(Selected, {{"row_id", Int64.Type}, {"order_id", type text}, {"order_date", type date}, {"ship_date", type date}, {"customer_id", type text}, {"product_key", Int64.Type}, {"geography_key", Int64.Type}, {"ship_mode", type text}, {"ship_mode_order", Int64.Type}, {"order_priority", type text}, {"order_priority_order", Int64.Type}, {"sales", type number}, {"quantity", Int64.Type}, {"discount", type number}, {"profit", type number}, {"shipping_cost", type number}, {"cost", type number}, {"sales_before_discount", type number}, {"discount_amount", type number}, {"ship_days", Int64.Type}, {"discount_band", type text}, {"discount_band_order", Int64.Type}, {"is_loss_making", Int64.Type}}, "en-US")
+				in
+					Typed
+
+	annotation PBI_ResultType = Table
+
